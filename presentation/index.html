@@ -1103,7 +1103,7 @@ function goTo(y){
   y=Math.max(0,Math.min(maxY(),y)); target=y; stopTween();
   if(reduce){window.scrollTo(0,y);return;}
   var y0=window.pageYOffset, d=y-y0; if(Math.abs(d)<2) return;
-  var dur=Math.max(5000,Math.min(7000,4000+Math.abs(d)*.85)), t0=performance.now();  /* 5-7 s per step */  /* slower glide for keys and the clicker */
+  var dur=Math.max(4000,Math.min(6000,3000+Math.abs(d)*.85)), t0=performance.now();  /* 4-6 s per step */  /* slower glide for keys and the clicker */
   (function step(now){
     var t=cl((now-t0)/dur); window.scrollTo(0,y0+d*io(t));
     tw=t<1?requestAnimationFrame(step):0;
