@@ -65,6 +65,13 @@
     "ko": "2027학년도 전기 글로벌인재특별전형 대학원 모집안내"
    },
    "url": "https://en.snu.ac.kr/webdata/uploads/eng/file/2026/06/2027Spring_graduate_eng.pdf"
+  },
+  "herald": {
+   "name": {
+    "en": "Herald Economy, 22 April 2026",
+    "ko": "헤럴드경제, 2026년 4월 22일"
+   },
+   "url": "https://www.heraldk.com/article/2026042218370753145"
   }
  },
  "figures": {
@@ -76,7 +83,10 @@
   "college_fund_billion_won": 1,
   "colleges_funded": 27,
   "new_division_year": 2027,
-  "new_division_students": 36
+  "new_division_students": 36,
+  "intl_students_snu": 1383,
+  "intl_students_yonsei": 4740,
+  "intl_students_korea": 4471
  },
- "figures_note": "college_fund_billion_won, colleges_funded, new_division_year and new_division_students are from the 'colleges' source (read again 12 Nov 2026): a total of 1 billion won shared among 27 colleges and professional schools since April 2026 to recruit international students and support their settlement; a new undergraduate division for international students passed the University Senate on 22 April 2026, to start in September 2027 with about 36 new students expected. Every source was read again on 17 Nov 2026. The two admission guides (added 17 Nov) ask for proof of Korean or English; only five graduate programs must submit TOPIK (Business Administration and Art Management level 6, three Design majors level 5)."
+ "figures_note": "college_fund_billion_won, colleges_funded, new_division_year and new_division_students are from the 'colleges' source (read again 12 Nov 2026): a total of 1 billion won shared among 27 colleges and professional schools since April 2026 to recruit international students and support their settlement; a new undergraduate division for international students passed the University Senate on 22 April 2026, to start in September 2027 with about 36 new students expected. Every source was read again on 17 Nov 2026. The two admission guides (added 17 Nov) ask for proof of Korean or English; only five graduate programs must submit TOPIK (Business Administration and Art Management level 6, three Design majors level 5). intl_students_snu, intl_students_yonsei and intl_students_korea are from the 'herald' source (read 30 Nov 2026), which takes them from the 2025 university disclosure (대학알리미)."
 }

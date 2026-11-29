@@ -709,11 +709,12 @@ function renderAbout() {
           el("span", { class: "links" }, src("summit"), src("edu"))))),
 
     el("section", { class: "block" }, el("div", { class: "barhead", "data-reveal": "" }, el("h2", null, B("The figures behind it"))),
-      el("div", { class: "figs", "data-reveal": "" },
+      el("div", { class: "figs four", "data-reveal": "" },
         fig(String(ctx.figures.qs_rank), "", B("SNU's place in the 2026 and 2027 QS World University Rankings. It was {n} in the 2025 edition.", { n: ctx.figures.qs_rank_before })),
         fig(num(ctx.figures.qs_student_ratio_rank), "", B("SNU's place for share of international students in the 2026 edition. The university named the international indicators as the main cause of its fall in rank.")),
-        fig(num(ctx.figures.students_in_korea), "", B("international students in Korea in 2026. The Ministry of Education says its focus now moves from numbers to the quality of education and support."))),
-      el("p", { class: "aboutnote" }, B("The first two newspapers below reported the ranking figures."), el("span", { class: "links" }, src("qs_2026"), src("qs_2027"), src("ministry")))),
+        fig(num(ctx.figures.students_in_korea), "", B("international students in Korea in 2026. The Ministry of Education says its focus now moves from numbers to the quality of education and support.")),
+        fig(num(ctx.figures.intl_students_snu), "", B("international students at SNU in 2025, against {yonsei} at Yonsei and {korea} at Korea University, in the university disclosure data.", { yonsei: num(ctx.figures.intl_students_yonsei), korea: num(ctx.figures.intl_students_korea) }))),
+      el("p", { class: "aboutnote" }, B("The first two newspapers below reported the ranking figures."), el("span", { class: "links" }, src("qs_2026"), src("qs_2027"), src("ministry"), src("herald")))),
 
     el("section", { class: "block" }, el("div", { class: "barhead", "data-reveal": "" }, el("h2", null, B("Where this project stands"))),
       el("ul", { class: "plain" },
