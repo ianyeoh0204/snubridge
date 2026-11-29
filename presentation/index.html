@@ -1,0 +1,1009 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SNU Bridge</title>
+<style>
+:root{--blue:#002c84;--grey:#6b6b6b;--h:clamp(30px,3vw,60px);--sup:clamp(16px,1.25vw,24px);--tiny:clamp(14px,.95vw,18px);--lab:clamp(18px,1.5vw,30px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:hidden;background:#fff}
+body{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;color:#000;background:#fff;line-height:1.2;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+.h{font-size:var(--h);line-height:1.1;font-weight:700;letter-spacing:-.02em}
+.sup{font-size:var(--sup);line-height:1.3;color:var(--grey)}
+.tiny{font-size:var(--tiny);line-height:1.3;color:var(--grey)}
+.dk .sup,.dk .tiny,.bl .sup,.bl .tiny{color:rgba(255,255,255,.72)}
+.fig{font-weight:700;letter-spacing:-.045em;line-height:.9;white-space:nowrap}
+.ko{word-break:keep-all}
+.w{display:inline}
+#bg{display:none}
+.sc{position:relative}
+.sc.dk{background:#000;color:#fff}
+.sc.bl{background:var(--blue);color:#fff}
+.st{position:relative;min-height:100vh;padding:6vh 5vw;display:flex;flex-direction:column;justify-content:center;gap:2.2vh}
+
+html.anim body{background:none}
+html.anim #bg{display:block;position:fixed;inset:0;background:#fff}
+html.anim .sc{position:fixed;inset:0;overflow:hidden;visibility:hidden;background:none}
+html.anim .st{position:absolute;inset:0;min-height:0}
+#space{height:0}
+
+/* progress + timer */
+#prog{position:fixed;left:0;top:0;height:10px;width:100%;background:var(--blue);border-top:2px solid #fff;border-bottom:2px solid #fff;transform-origin:0 50%;transform:scaleX(0);z-index:50}
+#clock{position:fixed;right:12px;bottom:12px;z-index:60;padding:4px 12px;background:#000;color:#fff;font-size:24px;line-height:1.2;font-variant-numeric:tabular-nums;border:2px solid #fff}
+#clock[hidden]{display:none}
+
+/* 0 hero */
+#hero{background:var(--blue);color:#fff}
+html.anim #hero{background:none}
+.hpanel{position:absolute;inset:0;background:var(--blue);transform-origin:50% 0}
+.comp{position:absolute;left:5vw;top:5vh;font-size:clamp(14px,1.05vw,20px);font-weight:500}
+.hin{width:100%}
+#h1{font-size:min(14vw,24vh);font-weight:700;line-height:.95;letter-spacing:-.045em;margin-left:-.04em;transform-origin:0 100%;white-space:nowrap}
+.bridge{position:relative;width:min(88vw,159vh);aspect-ratio:1328/200;margin:2.5vh 0 2vh}
+.bridge svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.bridge svg path,.bridge svg line{fill:none;stroke:#fff;stroke-width:5}
+.bridge svg .sus{stroke-width:3}
+.dr{stroke-dasharray:1;stroke-dashoffset:0}
+.bx{position:absolute;top:75%;transform:translateY(-50%);border:3px solid #fff;background:var(--blue);padding:.25em .5em;font-size:clamp(16px,1.6vw,34px);font-weight:700;line-height:1.1}
+.bx.l{left:0}.bx.r{right:0}
+.tag{font-size:var(--sup);line-height:1.3;color:#fff}
+.who{margin-top:2vh;font-size:clamp(14px,1.05vw,20px);line-height:1.3}
+.cue{position:absolute;left:5vw;bottom:4vh;font-size:clamp(14px,1.05vw,20px);font-weight:700;display:flex;align-items:center;gap:1vw}
+.cue i{display:block;width:2px;height:5vh;background:#fff;transform-origin:50% 0;animation:cue 1.6s ease-in-out infinite}
+@keyframes cue{0%{transform:scaleY(0)}60%{transform:scaleY(1);opacity:1}100%{transform:scaleY(1);opacity:0}}
+
+/* 1 more students */
+#more .st{justify-content:flex-start}
+html.anim #more .mh{position:absolute;left:5vw;top:7vh;right:5vw}
+.mv{display:flex;flex-direction:column;gap:6vh;margin-top:3vh}
+html.anim .mv{position:absolute;left:5vw;right:5vw;top:22vh;bottom:15vh;margin:0}
+.mp{display:flex;flex-direction:column;justify-content:center}
+html.anim .mp{position:absolute;inset:0}
+.mA .row,.mB .row{display:flex;align-items:center;gap:5vw}
+.mbig{font-size:min(11vw,22vh);font-weight:700;letter-spacing:-.045em;line-height:.9;color:var(--blue);white-space:nowrap}
+.mbig small{font-size:var(--sup);letter-spacing:0;font-weight:400;color:#000;margin-left:.8vw}
+.sqs{display:grid;grid-template-columns:repeat(9,var(--c));gap:var(--g);--c:min(2.8vw,5.2vh);--g:min(.6vw,1.1vh);flex:none}
+.sqs i{display:flex;align-items:center;justify-content:center;width:var(--c);height:var(--c);border-radius:50%;background:var(--blue);color:#fff;font-style:normal;font-weight:700;font-size:calc(var(--c)*.56);line-height:1}
+.sqs i::before{content:'\20A9'}
+.dots{display:grid;grid-template-columns:repeat(12,var(--c));gap:var(--g);--c:min(2.4vw,4.6vh);--g:min(.5vw,.9vh);flex:none}
+.dots i{display:block;width:var(--c);height:var(--c);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='6.3' r='4.6' fill='%23002c84'/%3E%3Cpath d='M3.2 24v-3.6c0-4.7 3.9-8.4 8.8-8.4s8.8 3.7 8.8 8.4V24z' fill='%23002c84'/%3E%3C/svg%3E") center/contain no-repeat}
+.mp .sup{margin-top:2.2vh;color:inherit;opacity:.72;max-width:70vw}
+.tags{display:flex;flex-wrap:wrap;gap:.8vw;margin-top:2vh}
+.tags span{border:2px solid var(--blue);color:var(--blue);padding:.3em .9em;border-radius:999px;font-size:var(--sup);font-weight:700;line-height:1.2}
+.mp .src{margin-top:1.6vh;font-size:var(--tiny);color:var(--grey)}
+.rk .rt{font-size:var(--lab);font-weight:700;margin-bottom:2.4vh}
+.rk .rt small{font-size:var(--sup);font-weight:400;opacity:.7;margin-left:.6vw}
+.rr{display:grid;grid-template-columns:24vw 1fr 13vw;align-items:center;column-gap:2vw;height:8.4vh;border-bottom:1px solid #333;font-size:var(--lab);line-height:1.1}
+.rr .tk{position:relative;height:100%}
+.rr .tk::before{content:'';position:absolute;left:0;right:0;top:50%;height:4px;margin-top:-2px;background:#3a3a3a}
+.rr .dot{position:absolute;top:50%;left:0;width:2.6vh;height:2.6vh;margin:-1.3vh 0 0 -1.3vh;border-radius:50%;background:#fff}
+.rr b{text-align:right;font-weight:700}
+.rr.hl{margin:0 -1.2vw;padding:0 1.2vw;background:var(--blue);border-bottom:0;height:10vh;font-size:calc(var(--lab)*1.25)}
+.rr.hl .tk::before{background:rgba(255,255,255,.35)}
+.rr.hl b{font-size:min(3.8vw,7vh);letter-spacing:-.03em}
+.rr.ax{height:4.4vh;border-bottom:0;font-size:var(--sup);opacity:.7}
+.rr.ax .tk{display:flex;justify-content:space-between;align-items:center}
+.rr.ax .tk::before{display:none}
+.mline{margin-top:3vh}
+html.anim .mline{position:absolute;left:5vw;right:5vw;bottom:5vh;margin:0}
+#more .mline .sup{color:inherit}
+#more .mline .tiny{color:inherit;opacity:.7;margin-top:.4vh}
+
+/* 2 canvas */
+#cvs .st{justify-content:flex-start;gap:0}
+#cvs .h{margin-bottom:2vh}
+.figs{display:flex;gap:5vw;align-items:flex-end}
+#cvs .fig{font-size:min(10vw,17vh)}
+#cvs .fig.b{color:var(--blue)}
+#cvs .figs .sup{margin-top:1vh;max-width:30vw}
+.cvwrap{position:relative;height:50vh;margin-top:2vh}
+html.anim .cvwrap{flex:1;height:auto;min-height:0}
+#cv{position:absolute;left:0;top:0;width:100%;height:100%;display:block}
+#cvs .tiny{margin-top:1.4vh}
+
+/* bars */
+#bars .rows{margin-top:1vh}
+:root{--bf:clamp(20px,1.6vw,34px)}
+.drow{display:grid;grid-template-columns:36% 1fr 17%;align-items:center;column-gap:2vw;height:5.5vh;border-bottom:1px solid #bbb;font-size:var(--bf);line-height:1.05}
+.drow .bw{display:flex;align-items:center;gap:1vw}
+.drow .bw i{display:block;height:2.4vh;background:#000;width:calc(var(--p)*.8%);flex:none}
+.drow .bw b{font-weight:700}
+.drow u{text-decoration:none;font-weight:700;text-align:right}
+.drow.head{height:8vh;align-items:end;border-bottom:2px solid #000;font-size:var(--sup);padding-bottom:.6vh}
+.drow.head span.r{text-align:right}
+.drow.own{margin:0 -1.2vw;padding:0 1.2vw;background:var(--blue);color:#fff;border-bottom:0;height:6vh}
+.drow.own .bw i{background:#fff}
+.box5{margin-top:2vh;padding:1.4vh 2vw;background:var(--blue);color:#fff;font-size:var(--sup);font-weight:700;line-height:1.25}
+html.anim .rv{opacity:0;transform:translateY(5vh);transition:opacity .6s ease,transform .7s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--i,0)*140ms)}
+html.anim .in .rv{opacity:1;transform:none}
+html.anim .rb{transform:scaleX(0);transform-origin:0 50%;transition:transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--i,0)*90ms + .2s)}
+html.anim .in .rb{transform:none}
+
+/* 3 proof */
+#proof .st{justify-content:flex-start;gap:0}
+.pview{position:relative;margin:3vh 0}
+html.anim .pview{flex:1;min-height:0;margin:3vh -5vw 0}
+.ptrack{display:flex;flex-direction:column;gap:5vh}
+html.anim .ptrack{position:absolute;left:0;top:0;bottom:0;align-items:center;flex-direction:row;gap:0;padding-left:5vw;will-change:transform}
+.pc{width:min(80vw,100%)}
+html.anim .pc{width:min(66vw,108vh);margin-right:3vw;flex:none}
+.pc .t{font-size:var(--sup);font-weight:700;margin-bottom:1vh;color:#fff}
+.crop{position:relative;width:100%;overflow:hidden;background:#fff}
+html.anim .crop{aspect-ratio:2/1}
+.crop img{display:block;width:100%}
+html.anim .crop img{position:absolute;max-width:none;width:auto}
+.pc .lk{display:block;margin-top:1vh;font-size:var(--sup);font-weight:700;color:#fff;text-decoration:underline}
+.pchips{display:grid;grid-template-columns:1fr 1fr;gap:2vw;margin-top:4vh}
+html.anim .pchips{position:absolute;left:5vw;right:5vw;top:50%;margin:0;transform:translateY(-50%)}
+.pchips{pointer-events:none}
+.chip{background:#fff;color:#000;padding:2.6vh 2.4vw 1.4vh}
+.chip .ct{font-size:var(--lab);font-weight:700;line-height:1.15;padding-bottom:1.6vh;border-bottom:3px solid #000}
+.chip .ct small{display:block;font-size:var(--sup);font-weight:400;color:var(--grey);margin-top:.5vh}
+.pr{display:flex;align-items:center;justify-content:space-between;gap:2vw;height:11vh;border-bottom:1px solid #ccc;font-size:var(--lab);font-weight:700;line-height:1.15}
+.pr:last-child{border-bottom:0}
+.pr .lb small{display:block;font-size:var(--sup);font-weight:400;color:var(--grey);margin-top:.3vh}
+.pr b{font-size:min(5.6vw,10vh);line-height:1;letter-spacing:-.03em;min-width:1.6em;text-align:right}
+.pr.bad{margin:0 -2.4vw;padding:0 2.4vw;background:#d70015;color:#fff;border-bottom:0}
+.pr.bad .lb small{color:rgba(255,255,255,.85)}
+.pkey{grid-column:1/-1;font-size:var(--lab);font-weight:700;color:#fff;margin-top:1vh}
+#proof .tiny{margin-top:1.4vh}
+html.anim #proof .tiny{position:absolute;left:5vw;bottom:3vh;margin:0}
+
+/* 4a handbook */
+#hb .st{flex-direction:row;align-items:center;gap:3vw}
+#hb .txt{flex:0 0 40%;min-width:0;display:flex;flex-direction:column;gap:2.4vh}
+.hrow{display:flex;align-items:baseline;gap:1.4vw}
+.hrow .fig{font-size:min(9vw,16vh);color:var(--blue)}
+.hrow .u{font-size:var(--lab);font-weight:700;line-height:1.1}
+.fan{position:relative;flex:1;height:84vh}
+.pg{position:absolute;left:50%;bottom:4vh;height:68vh;width:calc(68vh*.7121);margin-left:calc(-68vh*.356);transform-origin:50% 100%;background:#fff;border:2px solid #000}
+.pg img{position:absolute;inset:0;width:100%;height:100%;display:block}
+.pg.pick{z-index:100}
+#hb .pg:not(.pick){display:none}
+html.anim #hb .pg:not(.pick){display:block}
+
+/* 4b maze */
+#maze .st{justify-content:flex-start;gap:0}
+.maze{position:relative;width:min(86vw,150vh);aspect-ratio:1000/430;margin-top:4vh}
+.mz{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.mz path{fill:none;stroke:#000;stroke-width:5}
+.mc{position:absolute;width:27%;height:32.6%;border:4px solid #000;background:#fff;padding:1.1vh 1vw;display:flex;flex-direction:column;justify-content:space-between;font-size:clamp(15px,1.35vw,26px);line-height:1.15}
+.mc b{font-weight:700}
+.mc span{color:var(--blue);font-weight:700}
+.mc.a{left:0;top:32.56%}.mc.b{left:36.5%;top:32.56%}.mc.c{left:73%;top:0}.mc.d{left:73%;top:67.44%}
+.mcap{margin-top:2.4vh}
+
+/* 5 compare */
+#cmp .q{font-size:clamp(20px,1.9vw,36px);font-weight:500;line-height:1.2;margin-top:1.6vh;max-width:70vw}
+.cols{display:grid;grid-template-columns:repeat(4,1fr);gap:1.6vw;margin-top:4vh}
+html.anim .cols{flex:1;min-height:0;margin-bottom:2vh}
+.col{align-self:start;border-top:5px solid #000;padding-top:2vh;display:flex;flex-direction:column}
+.col .rt{font-size:var(--sup);font-weight:700;line-height:1.2;min-height:2.5em}
+.col .res{font-size:min(11vw,20vh);font-weight:700;letter-spacing:-.045em;line-height:1;margin:3vh 0 1.4vh;white-space:nowrap}
+.col .res.red{color:#d00}
+.col .res.dash{color:var(--grey)}
+.col .res.m{font-size:min(6.2vw,12vh);color:#fff;letter-spacing:-.03em;line-height:1.05;white-space:normal;margin-top:calc(3vh + min(2.4vw,4.4vh))}
+.col .res.m small{display:block;font-size:var(--sup);font-weight:700;letter-spacing:0;margin-top:.5vh}
+.col .cp{font-size:clamp(15px,1.15vw,22px);line-height:1.3;color:var(--grey)}
+.col.me{background:var(--blue);color:#fff;border-top:0;padding:2.4vh 1.4vw}
+.col.me .cp{color:rgba(255,255,255,.85)}
+
+/* 6 product */
+html.anim #prod .ph{position:absolute;left:5vw;top:7vh;right:5vw}
+.fwrap{position:relative;margin:4vh 5vw}
+html.anim .fwrap{position:absolute;inset:0;margin:0}
+.frame{position:relative;border:3px solid #000;background:#fff;overflow:hidden;display:flex;flex-direction:column}
+html.anim .frame{position:absolute;inset:0;display:block}
+.base{display:none}
+html.anim .base{display:block;position:absolute;left:-9%;right:-9%;top:100%;height:2.4%;background:#000}
+.fl{position:relative}
+html.anim .fl{position:absolute;left:0;top:0;width:100%;transform-origin:50% 0}
+.fl>img{display:block;width:100%;height:auto}
+html.anim #fl0>img,html.anim #fl1>img{min-height:100vh;object-fit:cover;object-position:50% 0}
+.co{position:absolute}
+.cof{display:flex;align-items:center;margin-top:-.95em;font-size:var(--sup)}
+.cof::before{content:"";width:.9vw;height:.9vw;background:var(--blue);margin-left:-.45vw;margin-right:-.45vw;flex:none}
+.cof i{display:block;height:3px;background:var(--blue)}
+.cof b{background:var(--blue);color:#fff;padding:.3em .7em;font-weight:700;white-space:nowrap;line-height:1.3}
+.cnt{display:grid;grid-template-columns:repeat(4,1fr);gap:2vw;padding:2.4vh 5vw 3.4vh;border-top:3px solid #000;background:#fff;margin-top:2vh}
+html.anim .cnt{position:absolute;left:0;right:0;bottom:0;height:20.5vh;margin:0;align-content:start}
+.cnt .cn{font-size:clamp(28px,3.2vw,60px);font-weight:700;color:var(--blue);letter-spacing:-.03em;line-height:1}
+.cnt .cn.t{font-size:clamp(20px,2vw,38px);padding-top:.35em}
+.cnt p{font-size:var(--sup);color:var(--grey);margin-top:.4vh;line-height:1.2}
+.cnt .tiny{position:absolute;right:5vw;bottom:.7vh;margin:0}
+#prod .st{min-height:0}
+#prod .pfig{margin:1vh 5vw}
+html.anim #prod .pfig{display:none}
+
+/* 7 updates */
+#upd .urow{display:grid;grid-template-columns:1.7fr 1fr;gap:4vw;align-items:end;margin-top:2vh}
+.chart{display:grid;grid-template-columns:repeat(18,1fr);gap:.5vw}
+.bt{position:relative;height:28vh}
+.bb{position:absolute;left:12%;right:12%;bottom:0;height:calc(var(--v)/7*100%);min-height:3px;background:#fff;transform-origin:50% 100%}
+.bb.z{background:#555}
+.bv{position:absolute;left:0;right:0;text-align:center;bottom:calc(var(--v)/7*100% + .6vh);font-size:var(--sup);font-weight:700;line-height:1}
+.bd{display:block;text-align:center;font-size:var(--tiny);margin-top:.8vh;color:rgba(255,255,255,.72)}
+.utot .fig{font-size:min(10vw,19vh);color:#fff}
+.utot .sup{margin-top:1vh}
+.udept{display:grid;grid-template-columns:repeat(4,1fr);gap:2vw;margin-top:3vh}
+.ud{border-top:4px solid #fff;padding-top:1.2vh}
+.ud span{display:block;font-size:var(--sup);color:rgba(255,255,255,.8)}
+.ud b{display:block;font-size:min(4.6vw,8.4vh);font-weight:700;letter-spacing:-.03em;line-height:1.05}
+.ud b small{font-size:var(--sup);font-weight:400;letter-spacing:0;margin-left:.5vw}
+.ud .tiny{margin-top:.4vh}
+.ure{margin-top:2.4vh;color:#fff}
+
+/* 8 pipeline */
+.flow{position:relative;display:grid;grid-template-columns:repeat(6,1fr);column-gap:3vw;margin-top:8vh}
+.fline{position:absolute;left:0;right:0;top:calc(50% - 3px);height:6px;background:#444}
+.fline i{position:absolute;inset:0;background:#fff;transform-origin:0 50%}
+.nd{position:relative;z-index:2;border:4px solid #fff;background:var(--blue);color:#fff;text-align:center;padding:2.2vh .4vw;font-size:clamp(16px,1.5vw,28px);font-weight:700;min-height:13vh;display:flex;flex-direction:column;justify-content:center;line-height:1.1}
+.nd small{display:block;font-weight:400;margin-top:.5vh;font-size:var(--tiny)}
+html.anim .nd:not(.lit){border-color:#555;background:#000;color:#8a8a8a}
+html.anim .nd{transition:background .3s,border-color .3s,color .3s}
+.pk{position:absolute;left:0;top:calc(50% - 11px);width:22px;height:22px;background:#fff;z-index:1;opacity:0}
+.badges{display:flex;gap:5vw;margin-top:9vh;align-items:center}
+.bg{display:flex;align-items:center;gap:1.4vw;border-top:4px solid #fff;padding-top:2vh}
+.bg .bt2{font-size:clamp(22px,2.4vw,46px);font-weight:700;line-height:1.05;letter-spacing:-.02em}
+.bg svg{width:min(5vw,8vh);height:min(5vw,8vh);flex:none;fill:none;stroke:#fff;stroke-width:4;stroke-linecap:square}
+.mini{display:grid;grid-template-columns:repeat(2,min(2vw,3.4vh));gap:.5vw;flex:none}
+.mini i{display:block;width:min(2vw,3.4vh);height:min(2vw,3.4vh);background:#fff}
+
+/* 9 rings */
+.rg{display:grid;grid-template-columns:repeat(3,1fr);gap:3vw;margin-top:4vh;--r:min(22vw,34vh)}
+.ring{position:relative;width:var(--r);height:var(--r);margin:0 auto}
+.ring svg{width:100%;height:100%;display:block}
+.ring circle{fill:none;stroke-width:34}
+.ring .bgc{stroke:#e2e2e2}
+.ring .fg{stroke:var(--blue);stroke-dasharray:1 3}
+.ring .c{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.ring .c .fig{font-size:calc(var(--r)*.27);color:#000}
+.ring .c i{font-style:normal;font-size:var(--sup);color:var(--grey);margin-top:.6vh}
+.rg .sup{margin-top:2vh;text-align:center}
+#rings .tiny{margin-top:2.4vh}
+
+/* 10 extends */
+.deps{display:flex;gap:1.6vw;margin-top:5vh;flex-wrap:wrap}
+.dchip{border:4px solid #fff;padding:3vh 2vw;font-size:min(3.8vw,7vh);font-weight:700;line-height:1.1;text-align:center}
+.dchip.first{background:#fff;color:var(--blue)}
+.dsent{margin-top:4vh;color:#fff!important}
+
+/* 11 try */
+.try{display:flex;justify-content:space-between;align-items:center;gap:4vw}
+.go{display:inline-block;padding:3vh 3.5vw;background:#000;color:#fff;font-size:min(4.2vw,7.4vh);font-weight:700;text-decoration:none;line-height:1.1}
+.go:hover,.go:focus{background:var(--blue)}
+.off{display:inline-block;margin-top:3vh;font-size:var(--sup);color:var(--grey)}
+.addr{margin-top:3vh;font-size:clamp(20px,2vw,40px);font-weight:700;line-height:1.1}
+.qr{flex:none;text-align:center}
+.qr svg{display:block;width:min(28vw,46vh);height:min(28vw,46vh);border:3px solid #000}
+.foot{margin-top:5vh;padding-top:2.4vh;border-top:3px solid #000}
+
+@media (prefers-reduced-motion:reduce){.cue i{animation:none}}
+
+.blds{display:flex;justify-content:space-between;margin-top:5vh;width:100%;max-width:90vw}
+.blds b{display:block;width:min(2.7vw,5vh);height:min(2.7vw,5vh);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cg fill='none' stroke='%23002c84' stroke-width='2.6' stroke-linejoin='round'%3E%3Cpath d='M4 15L20 6l16 9z'/%3E%3Cpath d='M5 35h30M7 31h26'/%3E%3Cpath d='M10 18v12M17 18v12M23 18v12M30 18v12'/%3E%3C/g%3E%3C/svg%3E") center/contain no-repeat;opacity:0}
+#sqs{position:relative;z-index:2}
+
+/* peers: international students at three universities */
+.prs{margin-top:6vh}
+.pr2{display:grid;grid-template-columns:30vw 1fr 11vw;align-items:center;column-gap:2vw;height:13vh;border-bottom:1px solid #333;font-size:calc(var(--lab)*1.15);font-weight:700;line-height:1.1}
+.pr2 .pbw{height:100%;display:flex;align-items:center}
+.pr2 .pbw i{display:block;height:4.4vh;width:calc(var(--p)*1%);background:#fff;transform-origin:0 50%}
+.pr2 b{text-align:right;font-size:min(4vw,7.4vh);letter-spacing:-.03em}
+.pr2.me{margin:0 -1.2vw;padding:0 1.2vw;background:var(--blue);border-bottom:0;height:15vh}
+#peers .sup{margin-top:3vh}
+#peers .tiny{margin-top:1vh}
+/* sources on the last screen */
+.srcs{margin-top:5vh;border-top:2px solid #000;padding-top:1.6vh;columns:2;column-gap:4vw;font-size:clamp(12px,.78vw,15px);line-height:1.45;color:var(--grey)}
+.srcs b{display:block;color:#000;margin-bottom:.4vh;column-span:all}
+.srcs a{color:inherit;text-decoration:none;display:block;break-inside:avoid}
+.srcs a span{color:#000}
+/* Korean under the English */
+[data-ko]::after{content:attr(data-ko);display:block;font-size:.8em;font-weight:500;letter-spacing:0;opacity:.78;margin-top:.3em;line-height:1.3}
+.h[data-ko]::after{font-size:.5em;margin-top:.45em;opacity:.7}
+h2.h{font-feature-settings:normal}
+.kos{display:block;font-size:.8em;font-weight:500;opacity:.78;margin-top:.2em}
+/* handbook -> card */
+#hb .txt{gap:3vh}
+.ecard{background:#fff;border:3px solid #000;padding:2.4vh 1.8vw;max-width:36vw}
+.ecard .et{font-size:var(--lab);font-weight:700;line-height:1.15}
+.ecard .ek{font-size:min(4.4vw,8vh);font-weight:700;color:var(--blue);letter-spacing:-.03em;line-height:1.05;margin:.6vh 0 1.2vh}
+.ecard .es{font-size:var(--tiny);color:var(--grey)}
+.ecard .eq{margin-top:.8vh;background:#f0f0f0;padding:1vh .8vw;font-size:var(--sup)}
+#hb .hl{position:absolute;left:13.6%;top:76.4%;width:26.5%;height:2.4%;border:3px solid #d70015;background:rgba(215,0,21,.08);opacity:0;z-index:2}
+/* maze answer */
+.mans{margin-top:2.4vh;padding:1.4vh 1.6vw;background:var(--blue);color:#fff;font-size:var(--sup);font-weight:700;line-height:1.25;max-width:86vw}
+.mc b[data-ko]::after{font-size:.72em;font-weight:500}
+/* extends: zoom out */
+html.anim #ext .st{justify-content:flex-start}
+.xw{position:relative;height:56vh;margin-top:4vh}
+html.anim .xw{position:absolute;left:5vw;right:5vw;top:20vh;height:56vh;margin:0}
+.world{position:absolute;left:0;top:0;width:100%;height:100%;display:grid;grid-template-columns:repeat(6,1fr);grid-template-rows:repeat(4,1fr);gap:.7vw;transform-origin:0 0}
+.ctile{border:2px solid rgba(255,255,255,.55);padding:.7vh .6vw;font-size:.95vw;font-weight:700;line-height:1.15;color:#fff;display:flex;flex-direction:column;justify-content:flex-end}
+.ctile i{font-style:normal;font-weight:500;font-size:.78vw;opacity:.8;margin-top:.2vh}
+.ctile.eng{grid-column:3/5;grid-row:2/4;border:3px solid #fff;padding:1vh .7vw;justify-content:flex-start;background:var(--blue)}
+.ctile.eng>p{font-size:1vw;font-weight:700;margin-bottom:.8vh}
+.eg{flex:1;display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(3,1fr);gap:.45vw}
+.dp{border:2px solid #fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-size:.82vw;font-weight:700;line-height:1.1;padding:.2vw}
+.dp i{font-style:normal;font-weight:500;font-size:.6vw;opacity:.85;margin-top:.15vw}
+.dp.on{background:#fff;color:var(--blue)}
+.dp.nx{border-style:dashed;border-color:rgba(255,255,255,.75)}
+.xcap{position:relative;margin-top:3vh}
+html.anim .xcap{position:absolute;left:5vw;right:5vw;bottom:5vh;height:11vh;margin:0}
+html.anim .xcap p{position:absolute;left:0;right:0;bottom:0}
+#ext .xcap .sup{color:#fff}
+</style></head>
+<body>
+<div id="bg"></div>
+<div id="prog"></div>
+<div id="clock" hidden>00:00</div>
+<div id="space"></div>
+<main id="main">
+
+<!-- 0 hero -->
+<section class="sc" id="hero"><div class="hpanel" id="hpanel"></div><div class="st" id="hst">
+<p class="comp">The 2nd SNU Generative AI Competition</p>
+<div class="hin" id="hin">
+<h1 id="h1">SNU Bridge</h1>
+<div id="rest">
+<div class="bridge" aria-hidden="true"><svg viewBox="0 0 1328 200">
+<line class="dr" data-a="0" data-b=".4" pathLength="1" x1="130" y1="150" x2="1198" y2="150"/>
+<path class="dr" data-a=".15" data-b=".65" pathLength="1" d="M190 150 Q664 -40 1138 150"/>
+<line class="sus dr" data-a=".6" data-b=".72" pathLength="1" x1="295.3" y1="112.5" x2="295.3" y2="150"/>
+<line class="sus dr" data-a=".64" data-b=".76" pathLength="1" x1="400.7" y1="84.3" x2="400.7" y2="150"/>
+<line class="sus dr" data-a=".68" data-b=".8" pathLength="1" x1="506" y1="65.6" x2="506" y2="150"/>
+<line class="sus dr" data-a=".72" data-b=".84" pathLength="1" x1="611.3" y1="56.2" x2="611.3" y2="150"/>
+<line class="sus dr" data-a=".76" data-b=".88" pathLength="1" x1="716.7" y1="56.2" x2="716.7" y2="150"/>
+<line class="sus dr" data-a=".8" data-b=".92" pathLength="1" x1="822" y1="65.6" x2="822" y2="150"/>
+<line class="sus dr" data-a=".84" data-b=".96" pathLength="1" x1="927.3" y1="84.3" x2="927.3" y2="150"/>
+<line class="sus dr" data-a=".88" data-b="1" pathLength="1" x1="1032.7" y1="112.5" x2="1032.7" y2="150"/>
+</svg><span class="bx l" id="bxl" lang="ko">한국어</span><span class="bx r" id="bxr">English</span></div>
+<p class="who" id="who">M.S. student, Electrical and Computer Engineering<span class="kos">전기·정보공학부 석사과정</span></p>
+</div></div>
+<p class="cue" id="cue">Scroll<i></i></p>
+</div></section>
+
+<!-- 1 more students -->
+<section class="sc" id="more"><div class="st" id="mst">
+<h2 class="h mh" id="mh" data-ko="더 많은 외국인 학생이 서울대학교에 오고 있습니다."><span class="w">More</span> <span class="w">international</span> <span class="w">students</span> <span class="w">are</span> <span class="w">coming.</span></h2>
+<div class="mv" id="mv">
+<div class="mp mA" id="mA"><div class="row"><div class="mbig"><span id="mnA">₩1 billion</span></div><div class="sqs" id="sqs"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><div class="blds" id="blds"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div><p class="sup" id="mlA" data-ko="2026년 4월부터 27개 단과대학·전문대학원에 균등 지원하고, 계획이 우수한 곳에 추가 지원합니다.">From April 2026, shared equally by 27 colleges and graduate schools. More goes to the strongest plans for:</p><div class="tags" id="tgA"><span>Recruiting students · 유학생 유치</span><span>Study support · 학습 지원</span><span>Settling in · 생활·정착 지원</span></div><p class="src">News1, 27 April 2026</p></div>
+<div class="mp mB" id="mB"><div class="row"><div class="mbig"><span id="mnB">~36</span><small>entrants</small></div><div class="dots" id="dots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><p class="sup" id="mlB" data-ko="외국인 대상 신설 학부의 첫 신입생입니다.">First students of a new undergraduate division for international students.</p><div class="tags" id="tgB"><span>Approved 22 April 2026 · 평의원회 통과</span><span>Classes from September 2027 · 2027년 9월 개강</span><span>On top of the usual intake · 정원 외</span></div><p class="src">News1, 27 April 2026</p></div>
+<div class="mp mC" id="mC"><div class="rk">
+<p class="rt">SNU in QS 2026, rank by indicator<small>1st is best · QS 2026 지표별 서울대 순위 (1위가 최고)</small></p>
+<div class="rr ax"><span></span><span class="tk"><span>1st</span><span>1,000th</span></span><span></span></div>
+<div class="rr" data-r="6"><span>Graduates' employment<span class="kos">취업 성과</span></span><span class="tk"><i class="dot"></i></span><b>6th</b></div>
+<div class="rr" data-r="20"><span>Academic reputation<span class="kos">학계 평가</span></span><span class="tk"><i class="dot"></i></span><b>20th</b></div>
+<div class="rr" data-r="801"><span>International faculty<span class="kos">외국인 교수 비율</span></span><span class="tk"><i class="dot"></i></span><b>801st</b></div>
+<div class="rr hl" data-r="622"><span>International students<span class="kos">외국인 학생 비율</span></span><span class="tk"><i class="dot"></i></span><b>622nd</b></div>
+</div><p class="sup" id="qcap">As reported by News1 (27 April 2026) and the SNU Alumni Association newspaper.</p></div>
+</div>
+<div class="mline" id="mline"><p class="sup" data-ko="한국어 성적 없이도 입학할 수 있습니다.">Entry is possible without a Korean certificate.</p></div>
+</div></section>
+
+<!-- 1b peers -->
+<section class="sc dk" id="peers"><div class="st">
+<h2 class="h" data-ko="서울대학교의 외국인 학생은 다른 주요 대학보다 적습니다.">Fewer international students than its peers.</h2>
+<div class="prs">
+<div class="pr2" data-n="4740"><span>Yonsei University<span class="kos">연세대학교</span></span><span class="pbw"><i style="--p:100"></i></span><b>4,740</b></div>
+<div class="pr2" data-n="4471"><span>Korea University<span class="kos">고려대학교</span></span><span class="pbw"><i style="--p:94.3"></i></span><b>4,471</b></div>
+<div class="pr2 me" data-n="1383"><span>Seoul National University<span class="kos">서울대학교</span></span><span class="pbw"><i style="--p:29.2"></i></span><b>1,383</b></div>
+</div>
+<p class="sup" id="pcap" data-ko="2025년 외국인 학생 수, 대학알리미 공시 기준">International students in 2025, from the university disclosure data.</p>
+<p class="tiny" id="psrc">Herald Economy, 22 April 2026</p>
+</div></section>
+
+<!-- 2 canvas -->
+<section class="sc" id="cvs"><div class="st">
+<h2 class="h" data-ko="공지사항은 한국어로 게시됩니다.">The notices are in Korean.</h2>
+<div class="figs"><div><div class="fig" id="n8477">8,477</div><p class="sup" data-ko="공과대학 10개 학과의 한국어 게시판에 올라온 공지">notices on the Korean boards of 10 engineering departments</p></div>
+<div id="g25"><div class="fig b">25</div><p class="sup" data-ko="이 중 영어 제목인 공지">of them have a title in English</p></div></div>
+<div class="cvwrap" id="cvwrap"><canvas id="cv" aria-label="8,477 squares, 25 highlighted"></canvas></div>
+<p class="tiny">1 Jan 2025 – 31 Oct 2026</p>
+</div></section>
+
+<!-- bars -->
+<section class="sc" id="bars"><div class="st">
+<div class="rows"><div class="drow head rv" style="--i:0"><span></span><span>Korean board<span class="kos">한국어 게시판의 공지</span></span><span class="r">Separate English board posts<span class="kos">별도 영문 게시판 게시물</span></span></div><div class="drow rv" style="--i:1"><span>Computer Science and Engineering</span><span class="bw"><i class="rb" style="--p:100.0;--i:1"></i><b data-count="1251" data-delay="390">1,251</b></span><u data-count="0" data-delay="390">0</u></div><div class="drow rv" style="--i:2"><span>Civil, Urban and Environmental Engineering</span><span class="bw"><i class="rb" style="--p:78.7;--i:2"></i><b data-count="985" data-delay="480">985</b></span><u data-count="0" data-delay="480">0</u></div><div class="drow rv" style="--i:3"><span>Aerospace Engineering</span><span class="bw"><i class="rb" style="--p:77.5;--i:3"></i><b data-count="969" data-delay="570">969</b></span><u data-count="0" data-delay="570">0</u></div><div class="drow rv" style="--i:4"><span>Naval Architecture and Ocean Engineering</span><span class="bw"><i class="rb" style="--p:75.9;--i:4"></i><b data-count="949" data-delay="660">949</b></span><u data-count="0" data-delay="660">0</u></div><div class="drow own rv" style="--i:5"><span>Electrical and Computer Engineering</span><span class="bw"><i class="rb" style="--p:71.2;--i:5"></i><b data-count="891" data-delay="750">891</b></span><u data-count="39" data-delay="750">39</u></div><div class="drow rv" style="--i:6"><span>Nuclear Engineering</span><span class="bw"><i class="rb" style="--p:63.4;--i:6"></i><b data-count="793" data-delay="840">793</b></span><u data-count="1" data-delay="840">1</u></div><div class="drow rv" style="--i:7"><span>Chemical and Biological Engineering</span><span class="bw"><i class="rb" style="--p:58.9;--i:7"></i><b data-count="737" data-delay="930">737</b></span><u data-count="6" data-delay="930">6</u></div><div class="drow rv" style="--i:8"><span>Industrial Engineering</span><span class="bw"><i class="rb" style="--p:58.0;--i:8"></i><b data-count="726" data-delay="1020">726</b></span><u data-count="33" data-delay="1020">33</u></div><div class="drow rv" style="--i:9"><span>Energy Resources Engineering</span><span class="bw"><i class="rb" style="--p:52.8;--i:9"></i><b data-count="661" data-delay="1110">661</b></span><u data-count="0" data-delay="1110">0</u></div><div class="drow rv" style="--i:10"><span>Mechanical Engineering</span><span class="bw"><i class="rb" style="--p:41.2;--i:10"></i><b data-count="515" data-delay="1200">515</b></span><u data-count="1" data-delay="1200">1</u></div></div>
+<p class="box5 rv" style="--i:11">Separate English boards of 7 departments: 80 posts, 36 with an English title.<span class="kos">7개 학과의 별도 영문 게시판에는 같은 기간 게시물이 80건 있었고, 이 중 36건이 영어 제목이었습니다.</span></p>
+</div></section>
+
+<!-- 3 proof -->
+<section class="sc dk" id="proof"><div class="st">
+<h2 class="h" data-ko="공식 영문 안내가 한국어 안내와 다릅니다.">The official English disagrees.</h2>
+<div class="pview" id="pview">
+<div class="ptrack" id="ptrack">
+<div class="pc" id="pc0"><p class="t">Korean requirements page · 한국어 졸업요건 페이지</p><div class="crop"><img src="proof/ko.jpg" alt="Korean requirements page with the master's and doctoral registration cells marked"></div><a class="lk" href="https://ece.snu.ac.kr/academics/graduate/requirements" target="_blank" rel="noopener">Open this page ↗</a></div>
+<div class="pc" id="pc1"><p class="t">English requirements page · 영문 졸업요건 페이지</p><div class="crop"><img src="proof/en.jpg" alt="English requirements page with both Over 4 to 16 cells marked"></div><a class="lk" href="https://ece.snu.ac.kr/en/academics/graduate/requirements" target="_blank" rel="noopener">Open this page ↗</a></div>
+<div class="pc" id="pc2"><p class="t">Graduate handbook 2026, p. 8 · 2026 대학원 학사안내서 8쪽</p><div class="crop"><img src="proof/hb8.jpg" alt="Graduate handbook 2026 page 8, registrations 4 to 8 boxed"></div><a class="lk" href="https://ece.snu.ac.kr/community/academics?md=v&amp;bbsidx=56747" target="_blank" rel="noopener">Notice with the handbook ↗</a></div>
+</div>
+<div class="pchips" id="pchips">
+<div class="chip" id="ch0"><p class="ct">Master's: at most how many semesters?<small>석사과정: 최대 몇 학기까지 등록할 수 있나요?</small></p>
+<div class="pr"><span class="lb">Korean website<small>한국어 홈페이지</small></span><b>8</b></div>
+<div class="pr"><span class="lb">Graduate handbook 2026<small>학사안내서 8쪽</small></span><b>8</b></div>
+<div class="pr bad"><span class="lb">English website<small>영문 홈페이지</small></span><b>16</b></div></div>
+<div class="chip" id="ch1"><p class="ct">Ph.D.: at most how many semesters?<small>박사과정: 최대 몇 학기까지 등록할 수 있나요?</small></p>
+<div class="pr"><span class="lb">Korean website<small>한국어 홈페이지</small></span><b>12</b></div>
+<div class="pr"><span class="lb">Graduate handbook 2026<small>학사안내서 10쪽</small></span><b>12</b></div>
+<div class="pr bad"><span class="lb">English website<small>영문 홈페이지</small></span><b>16</b></div></div>
+<p class="pkey" id="pk" data-ko="같은 규정, 같은 학과인데 영문 페이지만 숫자가 다릅니다.">Same rule, same department: the English page gives a different limit.</p>
+</div>
+</div>
+<p class="tiny" id="pfine">Checked on the department's site, 29 November 2026. Marks added.</p>
+</div></section>
+
+<!-- 4a handbook -->
+<section class="sc" id="hb"><div class="st">
+<div class="txt">
+<h2 class="h" data-ko="졸업 요건은 스캔된 한국어 학사안내서에 있습니다.">The rules sit in a scanned Korean handbook.</h2>
+<div class="ecard" id="ecard"><p class="et">Number of registered semesters</p><p class="ek">4 to 8 semesters</p><p class="es">Source. Graduate handbook 2026, page 8</p><p class="eq" lang="ko">(1) 등록 횟수: 4회 이상 8회까지</p></div>
+<p class="sup" id="hcap" data-ko="SNU Bridge가 규정을 한 번 읽고 검수해, 쪽 번호와 한국어 원문을 붙여 영어로 보여 줍니다.">SNU Bridge reads each rule once, checks it, and shows it in English with its page and Korean line.</p>
+<p class="tiny" id="hlab" data-ko="스캔본 38쪽: 브라우저 번역기에는 글자가 아닌 그림입니다.">38 scanned pages: to a browser's translate button they are pictures, not text.</p>
+</div>
+<div class="fan" id="fan"><div class="pg"></div><div class="pg"></div><div class="pg"></div><div class="pg"></div><div class="pg"></div><div class="pg"></div><div class="pg"></div><div class="pg"></div><div class="pg"></div><div class="pg"></div><div class="pg"></div><div class="pg"></div><div class="pg"></div><div class="pg"></div><div class="pg"></div><div class="pg"></div><div class="pg"></div><div class="pg"></div><div class="pg pick"><img src="proof/hb_page8.jpg" alt="A page of the graduate handbook, a scanned image"><i class="hl" id="hbox"></i></div><div class="pg"></div><div class="pg"></div><div class="pg"></div><div class="pg"></div><div class="pg"></div><div class="pg"></div><div class="pg"></div><div class="pg"></div><div class="pg"></div><div class="pg"></div><div class="pg"></div><div class="pg"></div><div class="pg"></div><div class="pg"></div><div class="pg"></div><div class="pg"></div><div class="pg"></div><div class="pg"></div><div class="pg"></div></div>
+</div></section>
+
+<!-- 4b maze -->
+<section class="sc" id="maze"><div class="st">
+<h2 class="h" data-ko="한 가지 주제가 공지 4개에 나뉘어 있습니다.">One topic, four linked notices.</h2>
+<div class="maze">
+<svg class="mz" viewBox="0 0 1000 430" aria-hidden="true">
+<path class="dr" pathLength="1" d="M275 210H360M348 200L360 210L348 220"/>
+<path class="dr" pathLength="1" d="M640 185H685V70H725M713 60L725 70L713 80"/>
+<path class="dr" pathLength="1" d="M640 235H685V360H725M713 350L725 360L713 370"/>
+<path class="dr" pathLength="1" d="M865 285V146M855 158L865 146L875 158"/>
+</svg>
+<div class="mc a"><b data-ko="★[대학원 필독] 학점, 수료, 졸업 등 주요사항">Graduate must-read notice</b><span>26 Feb 2026</span></div>
+<div class="mc b"><b data-ko="2025학년도 1학기 타학과 및 학사과정 교과목 이수 승인">Spring 2025 approval of other-department and undergraduate courses</b><span>4 Mar 2025</span></div>
+<div class="mc c"><b data-ko="논문연구 및 타전공 교과목 이수 (2021학번부터)">Thesis research and other-major courses (entrants from 2021)</b><span>29 Jan 2021</span></div>
+<div class="mc d"><b data-ko="[2021학번부터] 수강신청 관련 안내">Course registration notes (entrants from 2021)</b><span>27 Jul 2022</span></div>
+</div>
+<p class="mans" id="mcap" data-ko="SNU Bridge에서는 카드 한 장: 논문연구 6학점을 들었다면 타학과 교과목은 9학점까지 인정.">On SNU Bridge it is one card: with 6 thesis research credits, other-department courses count up to 9 credits.</p>
+</div></section>
+
+
+<!-- 6 product -->
+<section class="sc" id="prod">
+<div class="st" id="pst"><h2 class="h ph" id="ph" data-ko="모든 정보를 한눈에."><span class="w">All</span> <span class="w">the</span> <span class="w">information</span> <span class="w">at</span> <span class="w">a</span> <span class="w">glance.</span></h2></div>
+<div class="fwrap" id="fwrap"><div class="frame" id="frame">
+<div class="fl" id="fl0"><img src="shots/home.jpg" alt="SNU Bridge home page"></div>
+<div class="fl" id="fl1"><img src="shots/card.jpg" alt="A requirement card with its source page and Korean line"><div class="co" style="left:64.5%;top:51.7%"><div class="cof"><i style="width:14.5vw"></i><b data-ko="출처 쪽">Source page</b></div></div><div class="co" style="left:71.4%;top:58%"><div class="cof"><i style="width:7.5vw"></i><b data-ko="한국어 원문">Korean line</b></div></div></div>
+<div class="fl" id="fl2"><img src="shots/notice.jpg" alt="A notice with its dates and the Korean beside each date"><div class="co" style="left:71.4%;top:48.3%"><div class="cof"><i style="width:5vw"></i><b data-ko="날짜마다 한국어 원문">Dates beside the Korean</b></div></div></div>
+</div><div class="base" id="base"></div></div>
+<div class="cnt" id="cnt">
+<div><div class="cn" data-n="279">279</div><p data-ko="졸업 요건">requirements</p></div>
+<div><div class="cn" data-n="339">339</div><p data-ko="공지">notices</p></div>
+<div><div class="cn" data-n="149">149</div><p data-ko="캘린더 일정">calendar dates</p></div>
+<div><div class="cn t">ChatGPT Edu</div><p data-ko="추가 질문은 ChatGPT Edu로">for further questions</p></div>
+<p class="tiny">Site figures as of 30 November 2026</p>
+</div>
+</section>
+
+<!-- 7 updates -->
+<section class="sc dk" id="upd"><div class="st">
+<h2 class="h" data-ko="11월 12일부터 매일 실제로 운영하고 있습니다.">Running live, every day since 12 November.</h2>
+<div class="urow">
+<div><div class="chart" id="chart"><div class="bc"><div class="bt"><span class="bv">1</span><i class="bb" style="--v:1"></i></div><span class="bd">12</span></div><div class="bc"><div class="bt"><span class="bv">1</span><i class="bb" style="--v:1"></i></div><span class="bd">13</span></div><div class="bc"><div class="bt"><i class="bb z" style="--v:0"></i></div><span class="bd">14</span></div><div class="bc"><div class="bt"><i class="bb z" style="--v:0"></i></div><span class="bd">15</span></div><div class="bc"><div class="bt"><span class="bv">1</span><i class="bb" style="--v:1"></i></div><span class="bd">16</span></div><div class="bc"><div class="bt"><span class="bv">6</span><i class="bb" style="--v:6"></i></div><span class="bd">17</span></div><div class="bc"><div class="bt"><i class="bb z" style="--v:0"></i></div><span class="bd">18</span></div><div class="bc"><div class="bt"><span class="bv">6</span><i class="bb" style="--v:6"></i></div><span class="bd">19</span></div><div class="bc"><div class="bt"><span class="bv">1</span><i class="bb" style="--v:1"></i></div><span class="bd">20</span></div><div class="bc"><div class="bt"><span class="bv">6</span><i class="bb" style="--v:6"></i></div><span class="bd">21</span></div><div class="bc"><div class="bt"><i class="bb z" style="--v:0"></i></div><span class="bd">22</span></div><div class="bc"><div class="bt"><span class="bv">3</span><i class="bb" style="--v:3"></i></div><span class="bd">23</span></div><div class="bc"><div class="bt"><span class="bv">7</span><i class="bb" style="--v:7"></i></div><span class="bd">24</span></div><div class="bc"><div class="bt"><span class="bv">5</span><i class="bb" style="--v:5"></i></div><span class="bd">25</span></div><div class="bc"><div class="bt"><span class="bv">4</span><i class="bb" style="--v:4"></i></div><span class="bd">26</span></div><div class="bc"><div class="bt"><span class="bv">5</span><i class="bb" style="--v:5"></i></div><span class="bd">27</span></div><div class="bc"><div class="bt"><i class="bb z" style="--v:0"></i></div><span class="bd">28</span></div><div class="bc"><div class="bt"><i class="bb z" style="--v:0"></i></div><span class="bd">29</span></div></div><p class="tiny" style="margin-top:.6vh">November 2026: new notices translated by the daily job, per day<span class="kos">2026년 11월: 매일 자동 작업이 번역한 새 공지 수</span></p></div>
+<div class="utot"><div class="fig" id="u46">46</div><p class="sup" data-ko="자동으로 번역된 새 공지">new notices translated automatically</p></div>
+</div>
+<div class="udept" id="udept">
+<div class="ud"><span>Aerospace<span class="kos">항공우주공학과</span></span><b data-n="17">17</b></div>
+<div class="ud"><span>Naval<span class="kos">조선해양공학과</span></span><b data-n="17">17</b></div>
+<div class="ud"><span>Nuclear<span class="kos">원자핵공학과</span></span><b data-n="12">12</b></div>
+<div class="ud"><span>ECE<span class="kos">전기·정보공학부</span></span><b data-n="0">0<small>new</small></b><p class="tiny" data-ko="11월 6일 이후 새 공지 없음">its board posted no notice after 6 Nov</p></div>
+</div>
+<p class="sup ure" id="ure" data-ko="학과가 수정한 공지 3건은 다시 번역했습니다.">3 notices re-translated after the department edited them.</p>
+<p class="tiny" id="usrc">Counted from the repository's history, 30 November 2026. The runs of 28 and 29 November found nothing new. 339 notices on record today.</p>
+</div></section>
+
+<!-- 8 pipeline -->
+<section class="sc dk" id="pipe"><div class="st">
+<h2 class="h" data-ko="작동 방식">How it works</h2>
+<div class="flow" id="flow">
+<div class="fline"><i id="fl"></i></div>
+<div class="nd" data-ko="한국어 게시판">Korean board</div><div class="nd" data-ko="수집">Collect</div><div class="nd" data-ko="번역">Translate<small>(AI)</small></div><div class="nd" data-ko="날짜 확인">Check dates<small>(code)</small></div><div class="nd" data-ko="게시">Publish<small>(GitHub)</small></div><div class="nd" data-ko="웹사이트">Website</div>
+<i class="pk"></i><i class="pk"></i><i class="pk"></i><i class="pk"></i><i class="pk"></i>
+</div>
+<div class="badges">
+<div class="bg" id="bgd"><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="27"/><path d="M32 32V19"/><path id="hand" d="M32 32V10"/></svg><span class="bt2" data-ko="매일">Daily</span></div>
+<div class="bg" id="bga"><div class="mini"><i></i><i></i><i></i><i></i></div><span class="bt2" data-ko="모든 학과를 한 번에">All departments, one job</span></div>
+</div>
+</div></section>
+
+<!-- 9 rings -->
+<section class="sc" id="rings"><div class="st">
+<h2 class="h" data-ko="검수 결과">Checked.</h2>
+<div class="rg">
+<div><div class="ring"><svg viewBox="0 0 440 440"><circle class="bgc" cx="220" cy="220" r="190"/><circle class="fg" pathLength="1" cx="220" cy="220" r="190" transform="rotate(-90 220 220)" style="stroke-dashoffset:.06452"/></svg><div class="c"><div class="fig">261</div><i>of 279</i></div></div><p class="sup" data-ko="4개 학과 요건 중 2차 AI 검수자가 동의한 요건, 18개는 작성자가 판단">requirements, 4 departments, agreed by the second AI reader; 18 settled by the author</p></div>
+<div><div class="ring"><svg viewBox="0 0 440 440"><circle class="bgc" cx="220" cy="220" r="190"/><circle class="fg" pathLength="1" cx="220" cy="220" r="190" transform="rotate(-90 220 220)" style="stroke-dashoffset:0"/></svg><div class="c"><div class="fig">11</div><i>of 11</i></div></div><p class="sup" data-ko="전기·정보공학부 검수에서 적발한 일부러 넣은 오류">planted errors caught, in the ECE readings</p></div>
+<div><div class="ring"><svg viewBox="0 0 440 440"><circle class="bgc" cx="220" cy="220" r="190"/><circle class="fg" pathLength="1" cx="220" cy="220" r="190" transform="rotate(-90 220 220)" style="stroke-dashoffset:.00698"/></svg><div class="c"><div class="fig">854</div><i>of 860</i></div></div><p class="sup" data-ko="4개 학과, 한국어 공지에서 그대로 확인된 인용 날짜 (번역이 아닌 인용문 확인)">quoted dates, 4 departments, found word for word in the Korean notice (the quote, not the translation)</p></div>
+</div>
+<p class="tiny">Site figures as of 18 November 2026</p>
+</div></section>
+
+<!-- 10 extends -->
+<section class="sc bl" id="ext"><div class="st">
+<h2 class="h" data-ko="다른 학과로, 다른 단과대학으로 넓힐 수 있습니다.">It extends.</h2>
+<div class="xw" id="xw"><div class="world" id="world"><div class="ctile eng" id="xeng"><p data-ko="공과대학">College of Engineering</p><div class="eg"><div class="dp on">ECE<i>전기·정보</i></div><div class="dp on">Aerospace<i>항공우주</i></div><div class="dp on">Naval<i>조선해양</i></div><div class="dp on">Nuclear<i>원자핵</i></div><div class="dp nx">Computer Sci.<i>컴퓨터공학</i></div><div class="dp nx">Mechanical<i>기계공학</i></div><div class="dp nx">Civil &amp; Env.<i>건설환경</i></div><div class="dp nx">Chem. &amp; Bio.<i>화학생물</i></div><div class="dp nx">Materials<i>재료공학</i></div><div class="dp nx">Industrial<i>산업공학</i></div><div class="dp nx">Energy Res.<i>에너지자원</i></div><div class="dp nx">Architecture<i>건축학</i></div></div></div><div class="ctile cl">Humanities<i>인문대학</i></div><div class="ctile cl">Social Sciences<i>사회과학대학</i></div><div class="ctile cl">Natural Sciences<i>자연과학대학</i></div><div class="ctile cl">Business<i>경영대학</i></div><div class="ctile cl">Agriculture &amp; Life Sci.<i>농업생명과학대학</i></div><div class="ctile cl">Fine Arts<i>미술대학</i></div><div class="ctile cl">Education<i>사범대학</i></div><div class="ctile cl">Human Ecology<i>생활과학대학</i></div><div class="ctile cl">Nursing<i>간호대학</i></div><div class="ctile cl">Veterinary Medicine<i>수의과대학</i></div><div class="ctile cl">Pharmacy<i>약학대학</i></div><div class="ctile cl">Music<i>음악대학</i></div><div class="ctile cl">Medicine<i>의과대학</i></div><div class="ctile cl">Law<i>법학전문대학원</i></div><div class="ctile cl">Dentistry<i>치의학대학원</i></div><div class="ctile cl">Public Health<i>보건대학원</i></div><div class="ctile cl">Public Administration<i>행정대학원</i></div><div class="ctile cl">International Studies<i>국제대학원</i></div><div class="ctile cl">Environmental Studies<i>환경대학원</i></div><div class="ctile cl">Data Science<i>데이터사이언스대학원</i></div></div></div>
+<div class="xcap">
+<p class="sup" id="xc0" data-ko="이 프로젝트는 전기·정보공학부에서 시작했습니다. 항공우주공학과, 조선해양공학과, 원자핵공학과는 같은 절차로 추가했습니다.">ECE first. Aerospace, Naval and Nuclear Engineering were added by the same steps.</p>
+<p class="sup" id="xc1" data-ko="다음은 공과대학의 모든 학과입니다. 각 학과의 허락을 받아서.">Next, every engineering department, with each department's permission.</p>
+<p class="sup" id="xc2" data-ko="그다음은 게시판이 있는 모든 단과대학. 학교는 이미 27개 단과대학·전문대학원의 유학생 지원에 예산을 쓰고 있습니다.">Then any college with a notice board. The university already funds 27 colleges and graduate schools to welcome international students.</p>
+</div>
+</div></section>
+
+<!-- 11 try -->
+<section class="sc" id="try"><div class="st">
+<div class="try">
+<div><a class="go" href="https://ianyeoh0204.github.io/snubridge/" target="_blank" rel="noopener">Open the live site</a><br>
+<a class="off" href="../">Back to the site</a>
+<p class="addr">ianyeoh0204.github.io/snubridge</p></div>
+
+<div class="qr"><svg viewBox="0 0 33 33" class="segno"><path fill="#fff" d="M0 0h33v33h-33z"/><path class="qrline" stroke="#000" d="M2 2.5h7m1 0h1m1 0h5m2 0h1m4 0h7m-29 1h1m5 0h1m1 0h1m1 0h1m2 0h1m2 0h1m2 0h1m2 0h1m5 0h1m-29 1h1m1 0h3m1 0h1m1 0h3m1 0h2m1 0h2m1 0h2m2 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m2 0h2m1 0h2m1 0h3m1 0h2m1 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m1 0h3m3 0h1m1 0h1m1 0h2m2 0h1m1 0h3m1 0h1m-29 1h1m5 0h1m2 0h2m1 0h3m1 0h3m1 0h1m1 0h1m5 0h1m-29 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-20 1h2m1 0h2m1 0h1m2 0h1m-19 1h1m2 0h6m3 0h1m1 0h2m1 0h1m1 0h1m1 0h1m2 0h1m1 0h3m-29 1h2m2 0h1m3 0h4m2 0h2m3 0h1m3 0h2m1 0h2m-28 1h2m2 0h3m1 0h1m1 0h1m4 0h1m1 0h1m2 0h1m3 0h1m1 0h1m-27 1h1m1 0h3m2 0h1m2 0h1m1 0h1m1 0h4m1 0h5m1 0h1m2 0h1m-29 1h1m1 0h1m2 0h3m1 0h1m2 0h1m1 0h3m3 0h1m1 0h1m5 0h1m-29 1h4m3 0h2m3 0h1m1 0h3m1 0h1m1 0h1m1 0h7m-29 1h1m2 0h2m1 0h1m1 0h1m3 0h1m1 0h2m1 0h3m6 0h1m1 0h1m-20 1h1m8 0h1m2 0h1m1 0h1m2 0h1m1 0h1m-29 1h3m2 0h2m1 0h1m1 0h1m3 0h3m1 0h1m4 0h1m1 0h1m-26 1h2m2 0h2m5 0h1m3 0h1m2 0h2m4 0h1m1 0h2m-28 1h2m1 0h1m2 0h4m1 0h1m1 0h4m2 0h3m2 0h2m2 0h1m-29 1h4m1 0h1m3 0h1m1 0h1m1 0h4m1 0h3m3 0h3m-27 1h3m2 0h2m1 0h1m1 0h4m2 0h2m1 0h9m-20 1h3m1 0h4m1 0h4m3 0h2m-26 1h7m1 0h2m1 0h3m1 0h6m1 0h1m1 0h2m-26 1h1m5 0h1m1 0h6m1 0h3m2 0h1m3 0h1m3 0h1m-29 1h1m1 0h3m1 0h1m1 0h1m2 0h1m1 0h1m1 0h1m3 0h7m1 0h1m-28 1h1m1 0h3m1 0h1m1 0h2m4 0h6m8 0h1m-29 1h1m1 0h3m1 0h1m3 0h2m2 0h2m1 0h1m1 0h1m3 0h2m1 0h3m-29 1h1m5 0h1m2 0h3m2 0h2m3 0h1m2 0h5m1 0h1m-29 1h7m1 0h2m2 0h3m3 0h1m1 0h2m1 0h1"/></svg></div>
+</div>
+<div class="srcs"><b>Sources · 출처</b>
+<a href="https://www.news1.kr/society/education/6150362" target="_blank" rel="noopener"><span>News1, 27 April 2026</span> · ₩1 billion to 27 colleges; new division; QS indicators (6, 20, 801, 622)</a>
+<a href="https://www.heraldk.com/article/2026042218370753145" target="_blank" rel="noopener"><span>Herald Economy, 22 April 2026</span> · 글로벌인재학부 in 학부대학; 1,383 / 4,740 / 4,471 international students</a>
+<a href="https://www.koreaherald.com/article/10930758" target="_blank" rel="noopener"><span>Korea Herald</span> · first intake of about 30</a>
+<a href="https://www.snua.or.kr/magazine?md=v&amp;seqidx=12577" target="_blank" rel="noopener"><span>SNU Alumni Association newspaper, July 2025</span> · QS 622 for share of international students</a>
+<a href="https://en.snu.ac.kr/webdata/uploads/eng/file/2026/06/2027Spring_graduate_eng.pdf" target="_blank" rel="noopener"><span>SNU graduate admissions guide, Spring 2027</span> · proof of Korean or English</a>
+<a href="https://ece.snu.ac.kr/academics/graduate/requirements" target="_blank" rel="noopener"><span>ECE requirements page (Korean)</span> · 8 and 12 registrations</a>
+<a href="https://ece.snu.ac.kr/en/academics/graduate/requirements" target="_blank" rel="noopener"><span>ECE requirements page (English)</span> · 16 and 16</a>
+<a href="https://ece.snu.ac.kr/community/academics?md=v&amp;bbsidx=56747" target="_blank" rel="noopener"><span>ECE notice 56747</span> · graduate handbook 2026; start of the four linked notices</a>
+<a href="https://ianyeoh0204.github.io/snubridge/#about" target="_blank" rel="noopener"><span>SNU Bridge, About</span> · board counts (8,477 and 25), checks, method</a>
+</div>
+</div></section>
+
+</main>
+
+<script>
+(function(){
+'use strict';
+var doc=document, root=doc.documentElement;
+var reduce=false; try{reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;}catch(e){}
+var anim=!reduce;
+function $(s,c){return (c||doc).querySelector(s);}
+function $$(s,c){return [].slice.call((c||doc).querySelectorAll(s));}
+function cl(x){return x<0?0:x>1?1:x;}
+function seg(p,a,b){return cl((p-a)/(b-a));}
+function sm(t){return t*t*(3-2*t);}
+function eo(t){return 1-Math.pow(1-t,3);}
+function io(t){return t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;}
+function fmt(n){return Math.round(n).toLocaleString('en-US');}
+function op(el,v){el.style.opacity=v;}
+function tf(el,v){el.style.transform=v;}
+var H=window.innerHeight, X=H*.5, total=0;
+
+/* preload every picture */
+['proof/ko.jpg','proof/en.jpg','proof/hb8.jpg','proof/hb_page8.jpg','shots/home.jpg','shots/card.jpg','shots/notice.jpg'].forEach(function(u){var i=new Image();i.src=u;});
+
+var SC=[];
+function scene(id,len,beats,bg,init,fn,o){SC.push({id:id,el:doc.getElementById(id),len:len,beats:beats,bg:bg,init:init,fn:fn,o:o||{},key:''});}
+var WH=[255,255,255],BK=[0,0,0],BL=[0,44,132];
+function mix(a,b,t){return [a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t,a[2]+(b[2]-a[2])*t];}
+function bgOf(d,p){return typeof d.bg==='function'?d.bg(p):d.bg;}
+
+/* ---- 0 hero ---- */
+scene('hero',240,[0,.92],WH,function(){
+  var h1=$('#h1'),rest=$('#rest');
+  return {h1:h1,hin:$('#hin'),st:$('#hst'),pan:$('#hpanel'),who:$('#who'),cue:$('#cue'),bxl:$('#bxl'),bxr:$('#bxr'),
+    parts:$$('#hero .dr').map(function(e){return {el:e,a:+e.getAttribute('data-a'),b:+e.getAttribute('data-b')};}),
+    h1H:h1.offsetHeight,restH:rest.offsetHeight,bar:10/H};
+},function(p,s,ein,eout){
+  var d=seg(p,.08,.7);
+  s.parts.forEach(function(x){x.el.style.strokeDashoffset=1-seg(d,x.a,x.b);});
+  var e=sm(seg(p,0,.55)), sc=1-.42*e, gap=(1-sc)*s.h1H;
+  tf(s.hin,'translateY('+(-gap/2)+'px)');
+  tf(s.h1,'translateY('+((1-e)*s.restH/2)+'px) scale('+sc+')');
+  op(s.bxl,seg(p,.02,.15)); op(s.bxr,seg(d,.85,1));
+  var t=seg(p,.7,.88); op(s.who,t); tf(s.who,'translateY('+((1-t)*3)+'vh)');
+  op(s.cue,1-seg(p,0,.08));
+  var ex=1-eout, q=io(seg(ex,.05,1));
+  tf(s.pan,'scaleY('+(1-q*(1-s.bar))+')');
+  op(s.st,1-seg(ex,0,.4));
+},{own:true});
+
+/* ---- 1 more students ---- */
+function moreP2(o){return .64+(o-.54)*.36/.46;}
+function moreP(p){return p<.64?p*.54/.64:.54+(p-.64)*.46/.36;}
+function moreFly(){
+  var q=[].slice.call(doc.querySelectorAll('#sqs i')), b=[].slice.call(doc.querySelectorAll('#blds b'));
+  q.forEach(function(e){e.style.transform='none';});
+  return q.map(function(e,i){var r=e.getBoundingClientRect(), t=b[i].getBoundingClientRect();
+    return {x:(t.left+t.width/2)-(r.left+r.width/2), y:(t.top-r.height*.6/2-2)-(r.top+r.height/2)};});
+}
+scene('more',560,[.14,.585,moreP2(.72),.997],function(p){return mix(WH,BK,sm(seg(moreP(p),.78,.84)));},function(){
+  return {st:$('#mst'),w:$$('#mh .w'),h:$('#mh'),A:$('#mA'),B:$('#mB'),C:$('#mC'),nA:$('#mnA'),nB:$('#mnB'),
+    sq:$$('#sqs i'),dt:$$('#dots i'),lA:$('#mlA'),lB:$('#mlB'),cap:$('#qcap'),line:$('#mline'),
+    tA:$$('#tgA span'),tB:$$('#tgB span'),bl:$$('#blds b'),fly:moreFly(),rt:$('#mC .rt'),ax:$('#mC .ax'),
+    rr:$$('#mC .rr[data-r]').map(function(el){return {el:el,dot:$('.dot',el),b:$('b',el),v:+el.getAttribute('data-r')};})};
+},function(p,s){
+  s.w.forEach(function(w,i){op(w,.16+.84*seg(p,i*.026,i*.026+.04));});
+  var m=sm(seg(p,.16,.26)); tf(s.h,'translateY('+((1-m)*38)+'vh)');
+  var P=p; p=moreP(P);
+  var v=Math.round(255*sm(seg(p,.78,.84))); s.st.style.color='rgb('+v+','+v+','+v+')';
+  /* A: 1 billion -> 27 coins -> the coins spread to 27 colleges (uses P) */
+  var ai=eo(seg(P,.22,.3)), ao=seg(P,.6,.64), c=seg(P,.22,.34);
+  s.nA.textContent=c>=1?'₩1 billion':'₩'+c.toFixed(1)+' billion';
+  op(s.A,ai*(1-ao)); tf(s.A,'translateX('+((1-ai)*-4-ao*6)+'vw)');
+  s.bl.forEach(function(b,i){op(b,seg(P,.42+i*.0015,.45+i*.0015));});
+  s.sq.forEach(function(q,i){var a=sm(seg(P,.3+i*.004,.33+i*.004)), f=s.fly[i]||{x:0,y:0}, u=io(seg(P,.45+i*.0012,.51+i*.0012)), arc=Math.sin(Math.PI*u)*H*.06;
+    tf(q,'translate('+(f.x*u)+'px,'+(f.y*u-arc)+'px) scale('+(a*(1-.4*u))+')');});
+  op(s.lA,seg(P,.52,.55));
+  s.tA.forEach(function(t,i){var u=eo(seg(P,.54+i*.012,.565+i*.012));op(t,u);tf(t,'translateY('+((1-u)*1.5)+'vh)');});
+  /* B: 36 dots */
+  var bi=eo(seg(p,.54,.62)), bo=seg(p,.76,.8);
+  s.nB.textContent='~'+Math.round(36*seg(p,.54,.64));
+  op(s.B,bi*(1-bo)); tf(s.B,'translateX('+((1-bi)*6-bo*3)+'vw)');
+  s.dt.forEach(function(q,i){tf(q,'scale('+sm(seg(p,.6+i*.0022,.625+i*.0022))+')');});
+  op(s.lB,seg(p,.63,.66));
+  s.tB.forEach(function(t,i){var u=eo(seg(p,.655+i*.013,.68+i*.013));op(t,u);tf(t,'translateY('+((1-u)*1.5)+'vh)');});
+  /* C: ranks by indicator, the dot travels from 1st to its place */
+  var ci=eo(seg(p,.82,.85));
+  op(s.C,ci); tf(s.C,'translateY('+((1-ci)*5)+'vh)');
+  op(s.ax,seg(p,.83,.85));
+  var st=[.845,.865,.885,.91], du=[.02,.02,.025,.04];
+  s.rr.forEach(function(r,i){
+    var a=st[i], u=eo(seg(p,a,a+du[i])), n=Math.max(1,Math.round(r.v*u)), m=n%100, sf=(m>10&&m<14)?'th':(['th','st','nd','rd'][n%10]||'th');
+    op(r.el,seg(p,a-.01,a+.005)); r.dot.style.left=(r.v/1000*100*u)+'%'; r.b.textContent=n+sf;
+  });
+  op(s.cap,seg(p,.94,.96));
+  var l=seg(p,.96,.985); op(s.line,l); tf(s.line,'translateY('+((1-l)*2)+'vh)');
+});
+
+/* ---- 1b peers ---- */
+scene('peers',240,[.72],BK,function(){
+  return {r:$$('#peers .pr2').map(function(el){return {el:el,bar:$('.pbw i',el),b:$('b',el),v:+el.getAttribute('data-n')};}),cap:$('#pcap'),src:$('#psrc')};
+},function(p,s){
+  s.r.forEach(function(r,i){var a=.08+i*.17, u=eo(seg(p,a,a+.2)); op(r.el,seg(p,a-.05,a+.02)); tf(r.bar,'scaleX('+u+')'); r.b.textContent=fmt(r.v*u);});
+  op(s.cap,seg(p,.6,.66)); op(s.src,seg(p,.64,.7));
+});
+
+/* ---- 2 canvas ---- */
+var NT=8477, LIT=[];
+(function(){var s=20261118,seen={};while(LIT.length<25){s=(s*1103515245+12345)%2147483648;var k=Math.floor(s/2147483648*NT);if(!seen[k]){seen[k]=1;LIT.push(k);}}LIT.sort(function(a,b){return a-b;});})();
+var cv=$('#cv'), cx=cv.getContext?cv.getContext('2d'):null, cg={cols:1,pitch:1,ox:0,oy:0,w:0,h:0,dpr:1}, cvN=-1, cvL=-1;
+function cvLayout(){
+  if(!cx) return;
+  var wrap=$('#cvwrap'), w=wrap.clientWidth, h=wrap.clientHeight, dpr=window.devicePixelRatio||1;
+  cv.width=Math.max(1,Math.round(w*dpr)); cv.height=Math.max(1,Math.round(h*dpr));
+  var best=0,bc=1,c;
+  for(c=1;c<=600;c++){var pt=Math.min(w/c,h/Math.ceil(NT/c)); if(pt>best){best=pt;bc=c;}}
+  var rows=Math.ceil(NT/bc);
+  cg={cols:bc,pitch:best,ox:(w-bc*best)/2,oy:(h-rows*best)/2,w:w,h:h,dpr:dpr};
+  cvN=-1;
+}
+function cvDraw(n,lit){
+  if(!cx) return; cvN=n; cvL=lit;
+  var g=cg; cx.setTransform(g.dpr,0,0,g.dpr,0,0); cx.clearRect(0,0,g.w,g.h);
+  var sz=g.pitch*.7, off=(g.pitch-sz)/2, i, x, y;
+  cx.fillStyle='#c4c4c4';
+  for(i=0;i<n;i++){x=g.ox+(i%g.cols)*g.pitch+off; y=g.oy+Math.floor(i/g.cols)*g.pitch+off; cx.fillRect(x,y,sz,sz);}
+  var ls=Math.max(g.pitch*1.7,10), hs=ls+4;
+  for(i=0;i<lit;i++){
+    var k=LIT[i]; x=g.ox+(k%g.cols)*g.pitch+g.pitch/2; y=g.oy+Math.floor(k/g.cols)*g.pitch+g.pitch/2;
+    cx.fillStyle='#fff'; cx.fillRect(x-hs/2,y-hs/2,hs,hs);
+    cx.fillStyle='#002c84'; cx.fillRect(x-ls/2,y-ls/2,ls,ls);
+  }
+}
+scene('cvs',300,[0,.78,1],WH,function(){return {n:$('#n8477'),g:$('#g25')};},function(p,s){
+  var n=Math.round(NT*seg(p,0,.78)), lit=Math.round(25*seg(p,.8,.93));
+  if(n!==cvN||lit!==cvL) cvDraw(n,lit);
+  s.n.textContent=fmt(n);
+  var t=seg(p,.82,.95); op(s.g,t); tf(s.g,'translateY('+((1-t)*3)+'vh)');
+});
+
+/* ---- bars (time-triggered reveal, as before) ---- */
+var tokens=new WeakMap();
+function setCount(el,v,fin){
+  var dec=+el.getAttribute('data-dec')||0, pre=el.getAttribute('data-pre')||'', suf=el.getAttribute('data-suf')||'';
+  el.textContent=pre+((!fin&&dec)?v.toFixed(dec):fmt(v))+suf;
+}
+function runCounts(sec){
+  $$('[data-count]',sec).forEach(function(el){
+    var to=+el.getAttribute('data-count'), delay=+el.getAttribute('data-delay')||0, tk={};
+    tokens.set(el,tk); setCount(el,0,false);
+    var t0=performance.now()+delay;
+    (function step(now){
+      if(tokens.get(el)!==tk) return;
+      var t=cl((now-t0)/1200);
+      setCount(el,to*eo(t),t>=1);
+      if(t<1) requestAnimationFrame(step);
+    })(t0);
+  });
+}
+function resetCounts(sec){$$('[data-count]',sec).forEach(function(el){tokens.set(el,{});setCount(el,+el.getAttribute('data-count'),true);});}
+function setIn(sec,on){
+  var has=sec.classList.contains('in');
+  if(on&&!has){sec.classList.add('in');runCounts(sec);}
+  else if(!on&&has){sec.classList.remove('in');resetCounts(sec);}
+}
+scene('bars',170,[.5],WH,function(){return {};},function(p,s,ein,eout){setIn($('#bars'),ein>.7&&eout>.5);});
+
+/* ---- 3 proof: sideways track ---- */
+var ZM=[{id:'pc0',w:2720,h:1600,fx:.38,fy:.525,z0:1,z1:2.3},{id:'pc1',w:2720,h:1280,fx:.495,fy:.72,z0:1,z1:2.3},{id:'pc2',w:1666,h:269,fx:.24,fy:.6,z0:1.3,z1:2.5}];
+function zoomImg(c,z,t){
+  var cw=c.cw,ch=c.ch, ar=c.h/c.w, base=Math.max(1,ch/(cw*ar)), zz=Math.max(base,c.z0+(c.z1-c.z0)*t);
+  zz=c.z0+(c.z1-c.z0)*t; if(zz<base) zz=base;
+  var W=zz*cw, Hh=W*ar, l=cw/2-c.fx*W, tp=ch/2-c.fy*Hh;
+  l=W>=cw?Math.min(0,Math.max(cw-W,l)):(cw-W)/2;
+  tp=Hh>=ch?Math.min(0,Math.max(ch-Hh,tp)):(ch-Hh)/2;
+  var s=c.img.style; s.width=W+'px'; s.height=Hh+'px'; s.left=l+'px'; s.top=tp+'px';
+}
+scene('proof',520,[.1,.28,.58,.82,.98],BK,function(){
+  var cards=ZM.map(function(z){var el=$('#'+z.id),cr=$('.crop',el);return {el:el,img:$('img',cr),cw:cr.clientWidth,ch:cr.clientHeight,w:z.w,h:z.h,fx:z.fx,fy:z.fy,z0:z.z0,z1:z.z1};});
+  var step=cards[0].el.offsetWidth+parseFloat(getComputedStyle(cards[0].el).marginRight);
+  return {cards:cards,tr:$('#ptrack'),step:step,ch:[$('#ch0'),$('#ch1')],pr:[$$('#ch0 .pr'),$$('#ch1 .pr')],pk:$('#pk'),f:$('#pfine')};
+},function(p,s){
+  var e0=eo(seg(p,0,.08)); op(s.cards[0].el,e0);
+  var s1=sm(seg(p,.3,.4)), s2=sm(seg(p,.6,.7)), out=seg(p,.83,.87);
+  var gate=1-out;
+  tf(s.tr,'translate('+(-(s1+s2)*s.step+(1-e0)*30*window.innerWidth/100)+'px,'+(-out*4*H/100)+'px)');
+  op(s.tr,gate);
+  s.cards[1].el.style.opacity=1; s.cards[2].el.style.opacity=1;
+  zoomImg(s.cards[0],0,sm(seg(p,.08,.28)));
+  zoomImg(s.cards[1],0,sm(seg(p,.4,.58)));
+  zoomImg(s.cards[2],0,sm(seg(p,.7,.82)));
+  s.cards.forEach(function(c){c.el.style.pointerEvents=gate>.9?'auto':'none';});
+  var cw=[.845,.885];
+  s.ch.forEach(function(el,i){
+    var a=cw[i], t=eo(seg(p,a,a+.03)); op(el,t); tf(el,'translateY('+((1-t)*5)+'vh)');
+    s.pr[i].forEach(function(r,k){var u=eo(seg(p,a+.012+k*.013,a+.03+k*.013)); op(r,u); tf(r,'translateX('+((1-u)*3)+'vw)');});
+  });
+  op(s.pk,seg(p,.935,.96));
+  op(s.f,seg(p,.9,.96));
+});
+
+/* ---- 4a handbook fan ---- */
+scene('hb',360,[.4,.7,.93],WH,function(){
+  return {pg:$$('#fan .pg'),img:$('#fan .pick img'),box:$('#hbox'),card:$('#ecard'),cap:$('#hcap'),lab:$('#hlab')};
+},function(p,s){
+  var f=sm(seg(p,.14,.38)), pk=sm(seg(p,.42,.56));
+  s.pg.forEach(function(el,i){
+    var ap=seg(p,.02+i*.0012,.07+i*.0012), ang=(i-18.5)*1.2*f, dx=(i-18.5)*(.14*(1-f)+.05*f);
+    if(el.classList.contains('pick')){
+      tf(el,'translate('+dx+'vw,'+(-pk*3)+'vh) rotate('+(ang*(1-pk))+'deg) scale('+(1+.17*pk)+')');
+      op(el,ap); op(s.img,seg(pk,.3,.9));
+    } else {
+      tf(el,'translate('+dx+'vw,'+(-i*.06)+'vh) rotate('+ang+'deg)');
+      op(el,ap*(1-.9*pk));
+    }
+  });
+  op(s.box,seg(p,.58,.63));
+  var c=eo(seg(p,.64,.74)); op(s.card,c); tf(s.card,'translateX('+((1-c)*22)+'vw) scale('+(.85+.15*c)+')');
+  var t=seg(p,.76,.84); op(s.cap,t); tf(s.cap,'translateY('+((1-t)*2)+'vh)');
+  op(s.lab,seg(p,.86,.92));
+});
+
+/* ---- 4b maze ---- */
+scene('maze',380,[.46,.66,.98],WH,function(){
+  var m=$('#maze');
+  return {c:$$('.mc',m),a:$$('.mz path',m),cap:$('#mcap')};
+},function(p,s){
+  var ct=[[.04,.14],[.24,.34],[.44,.54],[.64,.74]];
+  s.c.forEach(function(el,i){var t=eo(seg(p,ct[i][0],ct[i][1]));op(el,t);tf(el,'translateY('+((1-t)*5)+'vh)');});
+  var at=[[.14,.26],[.34,.46],[.54,.66],[.74,.88]];
+  s.a.forEach(function(el,i){el.style.strokeDashoffset=1-seg(p,at[i][0],at[i][1]);});
+  var mc=eo(seg(p,.88,.96)); op(s.cap,mc); tf(s.cap,'translateY('+((1-mc)*3)+'vh)');
+});
+
+/* ---- 5 compare ---- */
+/* scene "cmp" removed on 30 Nov: it repeated the 8 vs 16 scene */
+
+/* ---- 6 product ---- */
+scene('prod',700,[.04,.5,.7,.93],WH,function(){
+  var cn=$$('#cnt .cn[data-n]');
+  return {fw:$('#fwrap'),fr:$('#frame'),base:$('#base'),ph:$('#ph'),w:$$('#ph .w'),l0:$('#fl0'),l1:$('#fl1'),l2:$('#fl2'),
+    cnt:$('#cnt'),cn:cn,pan:H*.04,
+    co:[[$('#fl1 .co:nth-of-type(1)'),.56],[$('#fl1 .co:nth-of-type(2)'),.63],[$('#fl2 .co'),.86]]};
+},function(p,s){
+  var m=sm(seg(p,.05,.36)), k=.42+.58*m;
+  tf(s.fw,'translateY('+((1-m)*7)+'vh) scale('+k+')');
+  s.fr.style.borderWidth=(3/k*(1-seg(k,.92,1)))+'px';
+  op(s.base,1-seg(m,.5,.9));
+  s.w.forEach(function(w,i){op(w,.16+.84*seg(p,i*.012,i*.012+.03));});
+  op(s.ph,1-seg(p,.15,.25)); tf(s.ph,'translateY('+(-seg(p,.12,.25)*5)+'vh)');
+  op(s.l1,seg(p,.44,.54)); op(s.l2,seg(p,.74,.82));
+  tf(s.l0,'scale('+(1+.05*seg(p,.3,.5))+')');
+  tf(s.l1,'scale('+(1+.03*seg(p,.5,.74))+')');
+  tf(s.l2,'translateY('+(-seg(p,.84,.97)*s.pan)+'px)');
+  s.co.forEach(function(c){var t=eo(seg(p,c[1],c[1]+.06)); op(c[0],t); tf(c[0].firstChild,'translateX('+((1-t)*4)+'vw)');});
+  var c=sm(seg(p,.36,.44)); tf(s.cnt,'translateY('+((1-c)*100)+'%)');
+  var k2=eo(seg(p,.38,.5));
+  s.cn.forEach(function(el){el.textContent=fmt(+el.getAttribute('data-n')*k2);});
+});
+
+/* ---- 7 updates ---- */
+var DAYV=[1,1,0,0,1,6,0,6,1,6,0,3,7,5,4,5,0,0];
+scene('upd',420,[.55,.87,1],BK,function(){
+  var cols=$$('#chart .bc');
+  return {bb:$$('#chart .bb'),bv:$$('#chart .bv'),bd:$$('#chart .bd'),n:$('#u46'),dept:$$('#udept .ud'),re:$('#ure'),src:$('#usrc')};
+},function(p,s){
+  var run=0;
+  s.bb.forEach(function(b,i){
+    var k=eo(seg(p,.05+i*.027,.12+i*.027)); tf(b,'scaleY('+k+')'); run+=DAYV[i]*k;
+    if(s.bv[i]) op(s.bv[i],seg(k,.9,1));
+    op(s.bd[i],.2+.8*k);
+  });
+  s.n.textContent=Math.round(run+1e-6);
+  s.dept.forEach(function(d,j){
+    var a=.58+j*.06, t=eo(seg(p,a,a+.06)); op(d,t); tf(d,'translateY('+((1-t)*3)+'vh)');
+    var b=$('b',d), n=+b.getAttribute('data-n'), v=Math.round(n*eo(seg(p,a+.02,a+.1)));
+    b.firstChild.nodeValue=String(v);
+  });
+  var t=seg(p,.8,.86); op(s.re,t); tf(s.re,'translateY('+((1-t)*2)+'vh)');
+  op(s.src,seg(p,.86,.9));
+});
+
+/* ---- 8 pipeline ---- */
+scene('pipe',330,[.6,.9],BK,function(){
+  var f=$('#flow');
+  return {nd:$$('.nd',f),pk:$$('.pk',f),fl:$('#fl'),lw:f.clientWidth-22,d:$('#bgd'),a:$('#bga'),hand:$('#hand'),mini:$$('#bga .mini i')};
+},function(p,s){
+  tf(s.fl,'scaleX('+seg(p,.03,.58)+')');
+  s.nd.forEach(function(n,k){n.classList.toggle('lit',p>=.05+k*.1);});
+  var front=seg(p,.03,.58);
+  s.pk.forEach(function(el,i){
+    var x=(((p*2.2-i*.18)%1)+1)%1;
+    el.style.opacity=(p>.03&&x<=front)?1:0;
+    tf(el,'translateX('+(x*s.lw)+'px)');
+  });
+  var t=seg(p,.62,.72); op(s.d,t); tf(s.d,'translateY('+((1-t)*3)+'vh)');
+  s.hand.setAttribute('transform','rotate('+(p*2160)+' 32 32)');
+  t=seg(p,.76,.88); op(s.a,t); tf(s.a,'translateY('+((1-t)*3)+'vh)');
+  s.mini.forEach(function(el,i){var u=seg(p,.78+i*.025,.82+i*.025);tf(el,'scale('+u+')');});
+});
+
+/* ---- 9 rings ---- */
+scene('rings',220,[.9],WH,function(){
+  var r=$$('#rings .ring'), d=[[261,.93548],[11,1],[854,854/860]];
+  return {r:r.map(function(el,i){return {fg:$('.fg',el),num:$('.fig',el),n:d[i][0],f:d[i][1]};}),lab:$$('#rings .rg .sup')};
+},function(p,s){
+  var k=eo(seg(p,.05,.75));
+  s.r.forEach(function(x){x.fg.style.strokeDashoffset=1-x.f*k;x.num.textContent=Math.round(x.n*k);});
+  s.lab.forEach(function(el,i){op(el,seg(p,.3+i*.1,.5+i*.1));});
+});
+
+/* ---- 10 extends ---- */
+scene('ext',520,[.2,.58,.97],BL,function(){
+  var w=$('#world'), xw=$('#xw'); w.style.transform='none';
+  var W=xw.clientWidth, Hh=xw.clientHeight, wr=w.getBoundingClientRect();
+  function rel(el){var r=el.getBoundingClientRect();return {x:r.left-wr.left,y:r.top-wr.top,w:r.width,h:r.height};}
+  var on=$$('#world .dp.on'), a=rel(on[0]), b=rel(on[3]);
+  var R0={x:a.x,y:a.y,w:b.x+b.w-a.x,h:a.h}, R1=rel($('#xeng')), R2={x:0,y:0,w:W,h:Hh};
+  function st(R,f){var k=Math.min(W*f/R.w,Hh*f/R.h);return {k:k,cx:R.x+R.w/2,cy:R.y+R.h/2};}
+  return {w:w,W:W,H:Hh,z:[st(R0,.96),st(R1,.94),st(R2,1)],on:on,nx:$$('#world .dp.nx'),hd:$('#xeng>p'),cl:$$('#world .cl'),
+    c:[$('#xc0'),$('#xc1'),$('#xc2')]};
+},function(p,s){
+  var t1=sm(seg(p,.3,.5)), t2=sm(seg(p,.64,.86)), A=t2>0?s.z[1]:s.z[0], B=t2>0?s.z[2]:s.z[1], t=t2>0?t2:t1;
+  var k=Math.exp(Math.log(A.k)*(1-t)+Math.log(B.k)*t), cx=A.cx+(B.cx-A.cx)*t, cy=A.cy+(B.cy-A.cy)*t;
+  tf(s.w,'translate('+(s.W/2-k*cx)+'px,'+(s.H/2-k*cy)+'px) scale('+k+')');
+  s.on.forEach(function(c,i){var u=eo(seg(p,.02+i*.03,.08+i*.03)); op(c,u);});
+  op(s.hd,seg(p,.36,.46));
+  $('#xeng').style.borderColor='rgba(255,255,255,'+seg(p,.36,.46)+')';
+  s.nx.forEach(function(c,i){op(c,eo(seg(p,.4+i*.012,.46+i*.012)));});
+  s.cl.forEach(function(c,i){op(c,eo(seg(p,.68+i*.008,.76+i*.008)));});
+  var ca=[[.12,.2,.3,.35],[.5,.56,.62,.66],[.86,.93,2,3]];
+  s.c.forEach(function(el,i){var q=ca[i], v=seg(p,q[0],q[1])*(1-seg(p,q[2],q[3])); op(el,v); tf(el,'translateY('+((1-seg(p,q[0],q[1]))*2)+'vh)');});
+});
+
+/* ---- 11 try ---- */
+scene('try',130,[.5],WH,function(){return {};},function(){});
+
+/* ---------- timeline ---------- */
+var N=SC.length, spacer=$('#space'), bgEl=$('#bg'), lastBg='';
+function layout(){
+  H=window.innerHeight; X=H*.5;
+  var y=0; SC.forEach(function(d){d.B=y;y+=d.len*H/100;}); total=y;
+  SC.forEach(function(d,i){d.a=i?d.B+X/2:0; d.b=i<N-1?d.B+d.len*H/100-X/2:total;});
+  if(anim) spacer.style.height=(total+H)+'px';
+}
+function measure(){
+  layout();
+  SC.forEach(function(d){d.key=''; if(anim&&d.init) d.s=d.init();});
+  cvLayout();
+  if(!anim) cvDraw(NT,25);
+}
+function bgAt(y){
+  for(var i=0;i<N;i++){
+    var d=SC[i];
+    if(y<=d.b||i===N-1) return bgOf(d,seg(y,d.a,d.b));
+    var nx=SC[i+1];
+    if(y<nx.a){return mix(bgOf(d,1),bgOf(nx,0),sm(seg(y,d.b,nx.a)));}
+  }
+  return WH;
+}
+var raf=0, lastBar=-1;
+function frame(){
+  raf=0;
+  var sy=Math.max(0,Math.min(total,window.pageYOffset));
+  if(anim){
+    SC.forEach(function(d,i){
+      var ein=i?seg(sy,d.a-X,d.a):1, eout=i<N-1?1-seg(sy,d.b,d.b+X):1;
+      var p=seg(sy,d.a,d.b), oi=cl((ein-.45)/.35), oo=cl((eout-.45)/.35);
+      var vis=ein>0&&eout>0&&(d.o.own||oi*oo>.002);
+      d.el.style.visibility=vis?'visible':'hidden';
+      if(!vis){d.key='';return;}
+      d.el.style.opacity=d.o.own?1:oi*oo;
+      var st=d.el.firstElementChild; if(st&&!d.o.own&&st.classList.contains('st')){tf(st,'translateY('+((1-oi)*6-(1-oo)*3)+'vh)');}
+      var key=p+'|'+ein+'|'+eout;
+      if(key!==d.key){d.key=key; d.fn(p,d.s,ein,eout);}
+    });
+    var c=bgAt(sy), cs='rgb('+Math.round(c[0])+','+Math.round(c[1])+','+Math.round(c[2])+')';
+    if(cs!==lastBg){lastBg=cs;bgEl.style.background=cs;}
+  }
+  var b=cl(window.pageYOffset/Math.max(1,anim?total:root.scrollHeight-H)); if(b!==lastBar){lastBar=b;$('#prog').style.transform='scaleX('+b+')';}
+}
+function req(){if(!raf)raf=requestAnimationFrame(frame);}
+
+var started=false;
+try{
+  if(anim){ root.classList.add('anim'); }
+  measure();
+  window.addEventListener('scroll',req,{passive:true});
+  window.addEventListener('resize',function(){try{measure();req();}catch(e){}});
+  frame();
+  if(doc.fonts&&doc.fonts.ready) doc.fonts.ready.then(function(){measure();req();});
+  window.addEventListener('load',function(){measure();req();});
+  started=true;
+}catch(err){
+  root.classList.remove('anim'); if(window.console)console.error(err);
+}
+window.__snu={SC:SC,frame:frame,measure:measure,get total(){return total;}};
+
+/* ---------- presenter controls ---------- */
+var tw=0, target=0;
+function maxY(){return anim?total:Math.max(0,root.scrollHeight-window.innerHeight);}
+function beatYs(){
+  var ys=[];
+  if(anim){SC.forEach(function(d){d.beats.forEach(function(b){ys.push(d.a+b*(d.b-d.a));});});}
+  else{SC.forEach(function(d){ys.push(d.el.getBoundingClientRect().top+window.pageYOffset);});}
+  ys=ys.map(function(y){return Math.max(0,Math.min(maxY(),Math.round(y)));}).sort(function(a,b){return a-b;});
+  return ys.filter(function(y,i){return i===0||y-ys[i-1]>4;});
+}
+function stopTween(){if(tw){cancelAnimationFrame(tw);tw=0;}}
+function goTo(y){
+  y=Math.max(0,Math.min(maxY(),y)); target=y; stopTween();
+  if(reduce){window.scrollTo(0,y);return;}
+  var y0=window.pageYOffset, d=y-y0; if(Math.abs(d)<2) return;
+  var dur=Math.min(1400,450+Math.abs(d)*.3), t0=performance.now();
+  (function step(now){
+    var t=cl((now-t0)/dur); window.scrollTo(0,y0+d*io(t));
+    tw=t<1?requestAnimationFrame(step):0;
+  })(t0);
+}
+function stepBeat(dir){
+  var ys=beatYs(), base=tw?target:window.pageYOffset, y, c;
+  if(dir>0){ c=ys.filter(function(v){return v>base+6;}); y=c.length?c[0]:maxY(); }
+  else { c=ys.filter(function(v){return v<base-6;}); y=c.length?c[c.length-1]:0; }
+  goTo(y);
+}
+['wheel','touchstart','mousedown'].forEach(function(ev){window.addEventListener(ev,stopTween,{passive:true});});
+var t0c=0,timer=0,clock=$('#clock');
+function tick(){var s=Math.floor((Date.now()-t0c)/1000),m=Math.floor(s/60);clock.textContent=(m<10?'0':'')+m+':'+(s%60<10?'0':'')+(s%60);}
+function toggleClock(){
+  if(clock.hidden){if(!t0c)t0c=Date.now();tick();clock.hidden=false;timer=setInterval(tick,500);}
+  else{clock.hidden=true;clearInterval(timer);}
+}
+function toggleFull(){
+  try{
+    if(doc.fullscreenElement||doc.webkitFullscreenElement){(doc.exitFullscreen||doc.webkitExitFullscreen).call(doc);}
+    else{(root.requestFullscreen||root.webkitRequestFullscreen).call(root);}
+  }catch(e){}
+}
+doc.addEventListener('keydown',function(e){
+  if(e.ctrlKey||e.metaKey||e.altKey) return;
+  var k=e.key;
+  switch(k){
+    case 'PageDown':case 'ArrowDown':case 'ArrowRight':e.preventDefault();stepBeat(1);break;
+    case ' ':case 'Spacebar':e.preventDefault();stepBeat(e.shiftKey?-1:1);break;
+    case 'PageUp':case 'ArrowUp':case 'ArrowLeft':e.preventDefault();stepBeat(-1);break;
+    case 'Home':e.preventDefault();goTo(0);break;
+    case 'End':e.preventDefault();goTo(maxY());break;
+    case 'f':case 'F':e.preventDefault();toggleFull();break;
+    case 't':case 'T':e.preventDefault();toggleClock();break;
+  }
+});
+})();
+</script>
+</body></html>

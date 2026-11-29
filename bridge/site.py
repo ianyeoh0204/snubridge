@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import datetime
 import json
+import shutil
 import re
 from pathlib import Path
 
@@ -127,4 +128,6 @@ def build() -> Path:
     (site / "cards.json").write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
     for file, text in calendars.items():
         (site / file).write_bytes(text.encode("utf-8"))  # bytes, so the CRLF line ends the format requires are kept
+    if (ROOT / "presentation").is_dir():  # the booth slides, served as they are at presentation/
+        shutil.copytree(ROOT / "presentation", site / "presentation", dirs_exist_ok=True)
     return site / "index.html"
