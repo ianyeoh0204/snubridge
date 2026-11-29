@@ -112,36 +112,6 @@
     "quote": "(1) 등록 횟수: 4회 이상 12회까지",
     "card": "registration-count-phd"
    }
-  },
-  {
-   "item": {
-    "en": "Integrated MS-PhD program, in the notice on the Korean test for international students",
-    "ko": "석박사통합과정: 외국인 학생 한국어시험 공지의 표기"
-   },
-   "korean": {
-    "quote": "석박통합과정은 박사과정 응시대상임",
-    "url": "https://ece.snu.ac.kr/community/academics?md=v&bbsidx=57938",
-    "label": {
-     "en": "Korean wording",
-     "ko": "한국어 원문"
-    }
-   },
-   "english": {
-    "quote": "The integrated stone foil course is subject to the Ph.D. program",
-    "url": "https://ece.snu.ac.kr/community/academics?md=v&bbsidx=57938",
-    "label": {
-     "en": "English wording in the same notice",
-     "ko": "같은 공지의 영문 표기"
-    }
-   },
-   "also": {
-    "label": {
-     "en": "SNU Bridge translation (AI)",
-     "ko": "SNU Bridge 번역(AI)"
-    },
-    "quote": "Students in the integrated master's-doctoral programme take the examination as doctoral students.",
-    "notice": 57938
-   }
   }
  ],
  "chain": {
