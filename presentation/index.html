@@ -388,6 +388,19 @@ html.narrow .try{flex-direction:column;align-items:flex-start;gap:24px}
 html.narrow .go{font-size:24px;padding:16px 20px}
 html.narrow .qr svg{width:180px;height:180px}
 html.narrow .srcs{columns:1;font-size:13px}
+/* product: laptop and phone */
+.iph{position:relative;aspect-ratio:390/844;border:1.1vh solid #111;border-radius:4.6vh;background:#fff;overflow:hidden;padding-top:3.6vh}
+.iph::before{content:"";position:absolute;z-index:2;top:.7vh;left:50%;width:32%;height:2.2vh;margin-left:-16%;background:#111;border-radius:1.2vh}
+.iph img{display:block;width:100%;height:auto}
+.iphs{display:none}
+html.anim .iphs{display:block;position:absolute;right:19vw;bottom:20.5vh;height:40vh;z-index:3}
+html.anim .iph{height:100%}
+html.anim .iph.x{display:none}
+html.narrow .fwrap{display:none}
+html.narrow .iphs{display:flex;flex-direction:column;align-items:center;gap:22px;margin:8px 0 20px}
+html.narrow .iph{width:min(74%,330px);border-width:9px;border-radius:38px}
+html.narrow .iph::before{top:6px;height:18px;border-radius:10px}
+html.narrow .iph{padding-top:30px}
 /* Korean under the English */
 [data-ko]::after{content:attr(data-ko);display:block;font-size:.8em;font-weight:500;letter-spacing:0;opacity:.78;margin-top:.3em;line-height:1.3}
 .h[data-ko]::after{font-size:.5em;margin-top:.45em;opacity:.7}
@@ -560,6 +573,7 @@ html.anim .xcap p{position:absolute;left:0;right:0;bottom:0}
 <div class="fl" id="fl1"><img src="shots/card.jpg" alt="A requirement card with its source page and Korean line"><div class="co" style="left:64.5%;top:51.7%"><div class="cof"><i style="width:14.5vw"></i><b data-ko="출처 쪽">Source page</b></div></div><div class="co" style="left:71.4%;top:58%"><div class="cof"><i style="width:7.5vw"></i><b data-ko="한국어 원문">Korean line</b></div></div></div>
 <div class="fl" id="fl2"><img src="shots/notice.jpg" alt="A notice with its dates and the Korean beside each date"><div class="co" style="left:71.4%;top:48.3%"><div class="cof"><i style="width:5vw"></i><b data-ko="날짜마다 한국어 원문">Dates beside the Korean</b></div></div></div>
 </div><div class="base" id="base"></div></div>
+<div class="iphs" id="iphs"><div class="iph"><img src="shots/m-home.jpg" alt="SNU Bridge home page on a phone"></div><div class="iph x"><img src="shots/m-card.jpg" alt="A requirement on a phone: 4 to 8 semesters, with its source and Korean line"></div><div class="iph x"><img src="shots/m-notice.jpg" alt="A notice on a phone"></div></div>
 <div class="cnt" id="cnt">
 <div><div class="cn" data-n="279">279</div><p data-ko="졸업 요건">requirements</p></div>
 <div><div class="cn" data-n="339">339</div><p data-ko="공지">notices</p></div>
@@ -651,7 +665,8 @@ html.anim .xcap p{position:absolute;left:0;right:0;bottom:0}
 'use strict';
 var doc=document, root=doc.documentElement;
 var reduce=false; try{reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;}catch(e){}
-var narrow=false; try{narrow=window.innerWidth<760||matchMedia('(max-width: 759px)').matches;}catch(e){}
+function isNarrow(){var w=window.innerWidth,h=window.innerHeight;return w<1000||h<560||w/h<1.25;}
+var narrow=false; try{narrow=isNarrow();}catch(e){}
 var anim=!reduce&&!narrow;
 if(narrow) root.classList.add('narrow');
 if(!(!reduce&&!narrow)) doc.addEventListener('DOMContentLoaded',function(){[].forEach.call(doc.querySelectorAll('#mC .rr[data-r]'),function(r){var d=r.querySelector('.dot');if(d)d.style.left=(+r.getAttribute('data-r')/10)+'%';});});
@@ -886,12 +901,13 @@ scene('maze',380,[.46,.66,.98],WH,function(){
 /* ---- 6 product ---- */
 scene('prod',700,[.04,.5,.7,.93],WH,function(){
   var cn=$$('#cnt .cn[data-n]');
-  return {fw:$('#fwrap'),fr:$('#frame'),base:$('#base'),ph:$('#ph'),w:$$('#ph .w'),l0:$('#fl0'),l1:$('#fl1'),l2:$('#fl2'),
+  return {ip:$('#iphs'),fw:$('#fwrap'),fr:$('#frame'),base:$('#base'),ph:$('#ph'),w:$$('#ph .w'),l0:$('#fl0'),l1:$('#fl1'),l2:$('#fl2'),
     cnt:$('#cnt'),cn:cn,pan:H*.04,
     co:[[$('#fl1 .co:nth-of-type(1)'),.56],[$('#fl1 .co:nth-of-type(2)'),.63],[$('#fl2 .co'),.86]]};
 },function(p,s){
   var m=sm(seg(p,.05,.36)), k=.42+.58*m;
-  tf(s.fw,'translateY('+((1-m)*7)+'vh) scale('+k+')');
+  tf(s.fw,'translate('+(-(1-m)*9)+'vw,'+((1-m)*7)+'vh) scale('+k+')');
+  var q=seg(m,.12,.42); op(s.ip,1-q); tf(s.ip,'translateX('+(q*12)+'vw)');
   s.fr.style.borderWidth=(3/k*(1-seg(k,.92,1)))+'px';
   op(s.base,1-seg(m,.5,.9));
   s.w.forEach(function(w,i){op(w,.16+.84*seg(p,i*.012,i*.012+.03));});
@@ -1034,7 +1050,7 @@ try{
   if(anim){ root.classList.add('anim'); }
   measure();
   window.addEventListener('scroll',req,{passive:true});
-  window.addEventListener('resize',function(){try{measure();req();}catch(e){}});
+  window.addEventListener('resize',function(){try{if(isNarrow()!==narrow){location.reload();return;}measure();req();}catch(e){}});
   frame();
   if(doc.fonts&&doc.fonts.ready) doc.fonts.ready.then(function(){measure();req();});
   window.addEventListener('load',function(){measure();req();});
