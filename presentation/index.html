@@ -393,7 +393,7 @@ html.narrow .srcs{columns:1;font-size:13px}
 .iph::before{content:"";position:absolute;z-index:2;top:.7vh;left:50%;width:32%;height:2.2vh;margin-left:-16%;background:#111;border-radius:1.2vh}
 .iph img{display:block;width:100%;height:auto}
 .iphs{display:none}
-html.anim .iphs{display:block;position:absolute;right:19vw;bottom:20.5vh;height:40vh;z-index:3}
+html.anim .iphs{display:block;position:absolute;right:19vw;bottom:20.5vh;height:min(40vh,30vw);z-index:3}
 html.anim .iph{height:100%}
 html.anim .iph.x{display:none}
 html.narrow .fwrap{display:none}
@@ -401,6 +401,16 @@ html.narrow .iphs{display:flex;flex-direction:column;align-items:center;gap:22px
 html.narrow .iph{width:min(74%,330px);border-width:9px;border-radius:38px}
 html.narrow .iph::before{top:6px;height:18px;border-radius:10px}
 html.narrow .iph{padding-top:30px}
+
+/* stacked layout: parts rise into view as you scroll */
+html.narrow.rv-on .rvl{opacity:0;transform:translateY(28px);transition:opacity .6s ease,transform .75s cubic-bezier(.2,.7,.2,1)}
+html.narrow.rv-on .rvl.seen{opacity:1;transform:none}
+html.narrow.rv-on .rvl .pbw i,html.narrow.rv-on .rvl .rb{transform:scaleX(0);transform-origin:0 50%;transition:transform 1s cubic-bezier(.2,.7,.2,1) .25s}
+html.narrow.rv-on .rvl.seen .pbw i,html.narrow.rv-on .rvl.seen .rb{transform:none}
+html.narrow.rv-on .rvl .bb{transform:scaleY(0);transform-origin:50% 100%;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+html.narrow.rv-on .rvl.seen .bb{transform:none}
+html.narrow.rv-on .rvl .sqs i,html.narrow.rv-on .rvl .dots i{transform:scale(0);transition:transform .45s cubic-bezier(.2,.7,.2,1)}
+html.narrow.rv-on .rvl.seen .sqs i,html.narrow.rv-on .rvl.seen .dots i{transform:none}
 /* Korean under the English */
 [data-ko]::after{content:attr(data-ko);display:block;font-size:.8em;font-weight:500;letter-spacing:0;opacity:.78;margin-top:.3em;line-height:1.3}
 .h[data-ko]::after{font-size:.5em;margin-top:.45em;opacity:.7}
@@ -665,7 +675,7 @@ html.anim .xcap p{position:absolute;left:0;right:0;bottom:0}
 'use strict';
 var doc=document, root=doc.documentElement;
 var reduce=false; try{reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;}catch(e){}
-function isNarrow(){var w=window.innerWidth,h=window.innerHeight;return w<1000||h<560||w/h<1.25;}
+function isNarrow(){var f=/[?&]motion=(on|off)/.exec(location.search);if(f)return f[1]==='off';var w=window.innerWidth,h=window.innerHeight;return w<760||h<480||w/h<1.15;}
 var narrow=false; try{narrow=isNarrow();}catch(e){}
 var anim=!reduce&&!narrow;
 if(narrow) root.classList.add('narrow');
@@ -1059,6 +1069,24 @@ try{
   root.classList.remove('anim'); if(window.console)console.error(err);
 }
 window.__snu={SC:SC,frame:frame,measure:measure,get total(){return total;}};
+/* ---------- stacked layout: reveal on scroll ---------- */
+if(narrow && !reduce && 'IntersectionObserver' in window){
+  try{
+    var RV='.st>h2,.st>p,.st>.txt>*,.mv>.mp,.mv>.mline,.rk>.rr,.rk>.rt,.prs>.pr2,.figs>*,.cvwrap,.rows>.drow,.box5,.pc,.pchips>*,.ecard,.fan,'+
+      '.maze>.mc,.mans,.iphs>.iph,.cnt>div,.urow>*,.udept>.ud,.ure,.flow>.nd,.badges>*,.rg>div,.ctile.eng,.world>.cl,.xcap>p,.try,.srcs';
+    var els=$$(RV);
+    els.forEach(function(e,i){e.classList.add('rvl'); var sib=e.parentNode?[].indexOf.call(e.parentNode.children,e):0; e.style.transitionDelay=Math.min(sib,6)*70+'ms';});
+    [].forEach.call(doc.querySelectorAll('.sqs i,.dots i'),function(q,i){q.style.transitionDelay=(i%36)*18+'ms';});
+    var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('seen');io.unobserve(en.target);}});},{rootMargin:'0px 0px -8% 0px',threshold:.08});
+    els.forEach(function(e){io.observe(e);});
+    /* backstop: a fast flick can skip the observer, so anything above the bottom of the screen is shown */
+    var sw=0; function sweep(){sw=0; var lim=window.innerHeight*.96; els.forEach(function(e){if(!e.classList.contains('seen')&&e.getBoundingClientRect().top<lim) e.classList.add('seen');});}
+    window.addEventListener('scroll',function(){if(!sw) sw=requestAnimationFrame(sweep);},{passive:true});
+    setTimeout(sweep,50);
+    root.classList.add('rv-on');
+  }catch(e){root.classList.remove('rv-on');}
+}
+
 
 /* ---------- presenter controls ---------- */
 var tw=0, target=0;

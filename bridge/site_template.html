@@ -149,7 +149,8 @@ details.done .title { color:var(--muted); }
 .notice .full summary { min-height:0; padding:8px 0; font-size:14px; font-weight:700; color:var(--blue); }
 .notice .full summary::after { font-size:18px; }
 .notice .full p { margin:0 0 10px; white-space:pre-wrap; }
-.notice .body :is(p, li, td) { overflow-wrap:anywhere; }  /* a long address in a notice wraps instead of running off a phone screen */
+.notice .body :is(p, li) { overflow-wrap:anywhere; }  /* a long address in a notice wraps instead of running off a phone screen */
+.notice .body td { overflow-wrap:break-word; }  /* "anywhere" let a table column shrink below one word ("Septembe/r" on a phone) */
 .links { display:flex; flex-wrap:wrap; gap:8px 20px; margin-top:12px; font-size:14px; }
 
 
