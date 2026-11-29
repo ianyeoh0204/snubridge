@@ -1010,11 +1010,11 @@ scene('ext',520,[.2,.58,.97],BL,function(){
 scene('try',130,[.5],WH,function(){return {};},function(){});
 
 /* ---------- timeline ---------- */
-var N=SC.length, spacer=$('#space'), bgEl=$('#bg'), lastBg='';
+var SLOW=1.4, N=SC.length, spacer=$('#space'), bgEl=$('#bg'), lastBg='';
 function layout(){
   H=window.innerHeight; X=H*.5;
-  var y=0; SC.forEach(function(d){d.B=y;y+=d.len*H/100;}); total=y;
-  SC.forEach(function(d,i){d.a=i?d.B+X/2:0; d.b=i<N-1?d.B+d.len*H/100-X/2:total;});
+  var y=0; SC.forEach(function(d){d.B=y;y+=d.len*SLOW*H/100;}); total=y;  /* SLOW: more scrolling per scene, so a trackpad plays it slower */
+  SC.forEach(function(d,i){d.a=i?d.B+X/2:0; d.b=i<N-1?d.B+d.len*SLOW*H/100-X/2:total;});
   if(anim) spacer.style.height=(total+H)+'px';
 }
 function measure(){
@@ -1103,7 +1103,7 @@ function goTo(y){
   y=Math.max(0,Math.min(maxY(),y)); target=y; stopTween();
   if(reduce){window.scrollTo(0,y);return;}
   var y0=window.pageYOffset, d=y-y0; if(Math.abs(d)<2) return;
-  var dur=Math.min(1400,450+Math.abs(d)*.3), t0=performance.now();
+  var dur=Math.min(2600,800+Math.abs(d)*.32), t0=performance.now();  /* slower glide for keys and the clicker */
   (function step(now){
     var t=cl((now-t0)/dur); window.scrollTo(0,y0+d*io(t));
     tw=t<1?requestAnimationFrame(step):0;
