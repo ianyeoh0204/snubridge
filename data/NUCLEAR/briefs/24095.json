@@ -1,0 +1,29 @@
+{
+ "title_en": "Lecture and Open Discussion with the ITER Director-General for Nuclear Engineering Students",
+ "summary": "The ITER Director-General will give a lecture to students of the Department of Nuclear Engineering, followed by an open discussion with free questions and answers. Attendance is voluntary, and all students are welcome. The event takes place on 7 December from 15:00 to 16:30 in the large lecture hall, Building 39, Room B103.",
+ "applies_to": "Students of the Department of Nuclear Engineering. Attendance is voluntary, not mandatory. The notice states no other limits.",
+ "dates": [
+  {
+   "what": "Lecture and open discussion with the ITER Director-General",
+   "when": "7 December (year not stated in the notice), 15:00–16:30",
+   "original_ko": "12/7, 15:00 - 16:30",
+   "verified": true
+  }
+ ],
+ "conditions": [
+  "Attendance is voluntary; the department encourages as many students as possible to attend."
+ ],
+ "steps": [
+  "Attend the lecture and open discussion on 7 December at 15:00 in the large lecture hall, Building 39, Room B103 (39 - B103 대형강의실)."
+ ],
+ "translation": "Title: Lecture and Open Discussion with the ITER Director-General for Students of the Department of Nuclear Engineering\n\nA lecture by the ITER Director-General for students of the Department of Nuclear Engineering has been arranged, followed by an open discussion at which you may freely ask questions. All students are warmly encouraged to attend.\n\nSchedule: 7 December (12/7), 15:00–16:30\n\nVenue: Building 39, Room B103, large lecture hall (39 - B103 대형강의실)\n\n(The Director-General's personal name, given in the original title, has been omitted here.)",
+ "id": 24095,
+ "text_hash": "d0c2a7e47c6f8439",
+ "images": 0,
+ "attachments": [],
+ "model": "claude-opus-5-5",
+ "written": "2026-11-30",
+ "prompt": 2,
+ "titles": 0,
+ "revised": false
+}

@@ -1,0 +1,36 @@
+{
+ "title_en": "Winter Session 2026 Course Offerings to Be Imported into eTL",
+ "summary": "The course offering information for the 2026 Winter Session, including course registration information, will be imported into the eTL system on Tuesday, 15 December 2026, from 10:00 to 18:00. Students may check the course offering information on eTL (https://etl.snu.ac.kr) from 18:00 on 15 December 2026. No action is required, and all eTL services remain available during the work.",
+ "applies_to": "Not stated. The notice is for information about the 2026 Winter Session courses in eTL; no student is required to take any action.",
+ "dates": [
+  {
+   "what": "Import of 2026 Winter Session course offering information (including course registration information) into eTL; the time may change depending on circumstances",
+   "when": "Tuesday, 15 December 2026, 10:00–18:00",
+   "original_ko": "2026. 12. 15.(화) 10:00~18:00",
+   "verified": true
+  },
+  {
+   "what": "Course offering information can be checked on eTL from this time",
+   "when": "From Tuesday, 15 December 2026, 18:00",
+   "original_ko": "2026. 12. 15.(화) 18:00~",
+   "verified": true
+  }
+ ],
+ "conditions": [
+  "The work time may change depending on circumstances.",
+  "The system will not be shut down, and all services remain available during the work."
+ ],
+ "steps": [
+  "From 18:00 on Tuesday, 15 December 2026, check the 2026 Winter Session course offering information on eTL (https://etl.snu.ac.kr)."
+ ],
+ "translation": "Notice of Import of 2026 Winter Session Course Offerings into eTL\n\nTo support the operation of the 2026 Winter Session, the course offering information will be imported into the eTL system. Please take note of this when using the system.\n\n1. Content: All course offering information for the 2026 Winter Session (including course registration [수강신청] information)\n\n2. Schedule: Tuesday, 15 December 2026, 10:00–18:00\n   ※ The work time may change depending on circumstances.\n\n3. Administrative matters\n   - Course offering information can be checked on eTL (https://etl.snu.ac.kr) from Tuesday, 15 December 2026, 18:00.\n   - The system will not be shut down; all services remain available.",
+ "id": 58258,
+ "text_hash": "75c92b0245148a0e",
+ "images": 0,
+ "attachments": [],
+ "model": "claude-opus-5-5",
+ "written": "2026-11-30",
+ "prompt": 2,
+ "titles": 0,
+ "revised": false
+}
