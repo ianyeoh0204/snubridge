@@ -1,0 +1,42 @@
+{
+ "title_en": "Spring 2027 KOSAF Student Aid Income Bracket Assessment Application (Including Graduate Students)",
+ "summary": "Undergraduate and graduate students of Korean nationality who are enrolled, newly admitted or transferring in Spring 2027 are asked to have their Korea Student Aid Foundation (KOSAF) student aid income bracket assessed. To do so, they must apply for at least one KOSAF student aid program and have their household members give consent. Because the assessment takes up to 8 weeks, students should complete both steps as early as possible; the notice gives no specific deadline.",
+ "applies_to": "Korean nationals who, in Spring 2027, are enrolled undergraduate or graduate students, or new or transfer undergraduate or graduate students. The notice does not say the application is mandatory. The university uses the income bracket to judge financial need when selecting recipients for the scholarships listed in the notice.",
+ "dates": [
+  {
+   "what": "Time KOSAF may take to calculate each student's income bracket after the student applies and household members consent. No application deadline is stated.",
+   "when": "Up to 8 weeks",
+   "original_ko": "최대 8주",
+   "verified": true
+  }
+ ],
+ "conditions": [
+  "Only Korean nationals are covered by this notice.",
+  "The income bracket is calculated only if you apply for at least one of the KOSAF student aid programs.",
+  "The calculation can take up to 8 weeks, so complete your application and your household members' consent early.",
+  "If you apply for a student loan but do not complete the separate loan execution (대출실행) step, no loan is actually made.",
+  "You may apply for more than one of the three KOSAF programs.",
+  "The income bracket cannot replace income documents for scholarships that separately require them."
+ ],
+ "steps": [
+  "Read the attached KOSAF application manuals, provided as zip files. Their content was not read. The student loan manual is the Fall 2026 version because the Spring 2027 manual had not yet been released.",
+  "Apply through KOSAF, on its website or mobile app, for at least one of its student aid programs. The list of programs referred to as 'below' is not in the notice text. The attachments cover the student loan, the 1st-round National Scholarship and the 1st-round National Work-Study Scholarship for Spring 2027.",
+  "Make sure your household members complete their consent on the KOSAF system as early as possible.",
+  "If you applied for a student loan and want to receive it, complete the separate loan execution (대출실행) step.",
+  "For questions about using the KOSAF application system, contact the KOSAF customer service center. The contact details are in the original notice."
+ ],
+ "translation": "Spring 2027 Korea Student Aid Foundation Student Aid Income Bracket Assessment Application (Including Graduate Students)\n\nOur university uses the Korea Student Aid Foundation (KOSAF) student aid income bracket (학자금 지원구간) data to judge more objectively the 'financial circumstances' that are an important factor in selecting recipients of internal and external scholarships. We therefore announce the Spring 2027 KOSAF student aid income bracket assessment application as follows.\n\nA. Eligible students: Korean nationals among Spring 2027 enrolled undergraduate and graduate students and new or transfer students.\n\nB. How to apply for the income bracket assessment: Apply for one or more of the KOSAF student aid programs below. [The list of programs is not included in the notice text. It may have been in an image or table that was not read. The attachments cover the student loan, the 1st-round National Scholarship and the 1st-round National Work-Study Scholarship.]\n- Calculating each student's income bracket takes up to 8 weeks, so please complete both your application and your household members' consent early.\n- After you complete a student loan application, no loan is actually made unless you carry out the loan execution (대출실행) procedure.\n- You may apply for more than one of the 3 programs.\n\nC. Scholarships that use the income bracket\n- Scholarships with a high degree of financial need, such as the internal Customized (맞춤형), Overseas Study (해외수학), Teaching and Research Support (강의연구지원) and Good Talent (선한인재) scholarships, and the scholarship newly created in Spring 2027 for low-income graduate students. (However, the income bracket cannot replace documents for scholarships that separately require income-related documents.)\n\nD. Questions about using the application system: KOSAF Customer Service Center (contact numbers are given in the original notice).\n\nAttached: one application manual for each program (website and mobile app).\n\nAttachments (3) [contents not read]:\n1. Student loan application and execution manual (the Fall 2026 manual is provided for reference because the Spring 2027 manual has not yet been released).zip (14 MB)\n2. Spring 2027 1st-round National Scholarship student application manual.zip (6 MB)\n3. Spring 2027 1st-round National Work-Study Scholarship student application manual.zip (3 MB)",
+ "id": 21647,
+ "text_hash": "2c0add1bf5d78e94",
+ "images": 1,
+ "attachments": [
+  "1. 학자금대출 신청 및 실행 매뉴얼(2027-1학기 매뉴얼 배포 전으로 2026-2학기 매뉴얼 참고).zip",
+  "2. 2027학년도 1학기 1차 국가장학금 학생 신청 매뉴얼.zip",
+  "3. 2027학년도 1학기 1차 국가근로장학금 학생 신청 매뉴얼.zip"
+ ],
+ "model": "claude-opus-5-5",
+ "written": "2026-12-01",
+ "prompt": 2,
+ "titles": 0,
+ "revised": false
+}

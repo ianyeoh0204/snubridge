@@ -1,0 +1,43 @@
+{
+ "title_en": "Call for Applications: 2027–2028 Chinese Government Scholarship",
+ "summary": "Interested students may apply for the 2027–2028 Chinese Government Scholarship for degree programs (bachelor's, master's, doctoral) or short-term training programs. Applicants must first complete the online application at http://www.campuschina.org and then email the required documents to the National Institute for International Education (NIIED). The deadline is Friday, 5 February 2027, 24:00 Korea time.",
+ "applies_to": "Any interested student who wishes to apply; the application is voluntary. The notice itself states no further eligibility limits; the eligibility requirements are in the selection guidelines (Attachment 1), which were not read for this translation.",
+ "dates": [
+  {
+   "what": "Application deadline (online application and emailed documents), Korea time",
+   "when": "Friday, 5 February 2027, 24:00 (Korea time)",
+   "original_ko": "2027. 2. 5.(금) 24:00 까지 (한국 시간 기준)",
+   "verified": true
+  }
+ ],
+ "conditions": [
+  "You must read the selection guidelines (Attachment 1) carefully before applying.",
+  "You must complete the online application before emailing your documents; both are required.",
+  "The deadline is based on Korea time.",
+  "The scholarship covers tuition, living allowance, insurance, dormitory fees and similar costs, but airfare is paid by the student.",
+  "Only 25 scholars will be selected.",
+  "Details such as eligibility, required documents and selection procedure are in the attachments, whose contents were not read for this translation."
+ ],
+ "steps": [
+  "Read the selection guidelines in Attachment 1 (2027-2028 중국 정부초청 장학생 모집요강.pdf) before applying.",
+  "Read Attachment 2 (중국유학관리정보시스템 이용안내.pdf), the guide to using the China study-abroad information system.",
+  "Complete the online application at http://www.campuschina.org.",
+  "Prepare the required documents using the list in Attachment 3 (2027-2028 지원자 제출 자료 목록.pdf) and the designated forms 1–4 in Attachment 4 (제출서류 지정서식(서식 1~4).zip).",
+  "Email the required documents to the National Institute for International Education (국립국제교육원) by Friday, 5 February 2027, 24:00 Korea time; the email address is in the original notice."
+ ],
+ "translation": "We announce the recruitment for the 2027–2028 Chinese Government Scholarship as follows. Interested students are encouraged to apply.\n\nA. Programs: regular degree programs (bachelor's, master's and doctoral programs) and short-term training programs\n\nB. Number of scholars to be selected: 25\n\nC. Scholarship coverage: tuition, living allowance, insurance, dormitory fees, etc.\n* Airfare is at the student's own expense.\n\nD. How to apply: after completing the online application, send the required documents by email to the National Institute for International Education (국립국제교육원).\n1) Online application: http://www.campuschina.org\n2) Email: [the address is given in the original notice]\n3) Application deadline: by Friday, 5 February 2027, 24:00 (Korea time)\n※ For details such as the selection guidelines, refer to the attached documents [붙임].\n※ You must read the selection guidelines thoroughly before applying.\n\nAttachments (4):\n(Attachment 1) 2027-2028 Chinese Government Scholarship Recruitment Guidelines (2027-2028 중국 정부초청 장학생 모집요강.pdf, 360 KB)\n(Attachment 2) Guide to Using the China Study-Abroad Management Information System (중국유학관리정보시스템 이용안내.pdf, 82 KB)\n(Attachment 3) 2027-2028 List of Documents to Be Submitted by Applicants (2027-2028 지원자 제출 자료 목록.pdf, 185 KB)\n(Attachment 4) Designated Forms for Required Documents, Forms 1–4 (제출서류 지정서식(서식 1~4).zip, 268 KB)\n\n[Note: the contents of the attachments were not read for this translation.]",
+ "id": 24096,
+ "text_hash": "42d2b7b0cfe4fac1",
+ "images": 0,
+ "attachments": [
+  "(붙임 1) 2027-2028 중국 정부초청 장학생 모집요강.pdf",
+  "(붙임 2) 중국유학관리정보시스템 이용안내.pdf",
+  "(붙임 3) 2027-2028 지원자 제출 자료 목록.pdf",
+  "(붙임 4) 제출서류 지정서식(서식 1~4).zip"
+ ],
+ "model": "claude-opus-5-5",
+ "written": "2026-12-01",
+ "prompt": 2,
+ "titles": 0,
+ "revised": false
+}

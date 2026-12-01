@@ -1,0 +1,55 @@
+{
+ "title_en": "Special Examination for 2027 Incoming Undergraduate Students",
+ "summary": "Undergraduate students entering in the 2027 academic year are informed of the schedule for the 2027 Special Examination for Incoming Undergraduate Students. English and Mathematics will be held on 13 February 2027 at 11 designated test sites nationwide, Physics and Chemistry on 18 February 2027 at Gwanak Campus, and Writing online on either 22 or 25 February 2027 (14:00–16:30), taken once on one chosen day. Students should read the attached information document for full details; the notice does not say whether the examination is mandatory.",
+ "applies_to": "Incoming undergraduate students (freshmen) of the 2027 academic year. The notice does not state whether taking the examination is mandatory or whether any students are exempt; this may be explained in the attached document, which was not read.",
+ "dates": [
+  {
+   "what": "English and Mathematics examinations (at Seoul Dangsan West Middle School and other designated test sites, 11 nationwide)",
+   "when": "Saturday, 13 February 2027",
+   "original_ko": "2027. 2. 13.(토)",
+   "verified": true
+  },
+  {
+   "what": "Physics and Chemistry examinations (Gwanak Campus)",
+   "when": "Thursday, 18 February 2027",
+   "original_ko": "2027. 2. 18.(목)",
+   "verified": true
+  },
+  {
+   "what": "Writing examination, online, first possible date (take the exam once, on one of the two dates)",
+   "when": "Monday, 22 February 2027, 14:00–16:30",
+   "original_ko": "2027. 2. 22.(월) 14:00~16:30",
+   "verified": true
+  },
+  {
+   "what": "Writing examination, online, second possible date (take the exam once, on one of the two dates)",
+   "when": "Thursday, 25 February 2027, 14:00–16:30",
+   "original_ko": "2027. 2. 25.(목) 14:00~16:30",
+   "verified": true
+  }
+ ],
+ "conditions": [
+  "The Writing examination is held online, and each student takes it only once, choosing either 22 February or 25 February 2027.",
+  "English and Mathematics are taken in person at one of 11 designated test sites nationwide, including Seoul Dangsan West Middle School.",
+  "Physics and Chemistry are taken in person at Gwanak Campus; the notice does not give a building or room.",
+  "The notice does not state whether the examination is mandatory, how to register, or how test sites are assigned; the attached information document may contain these details but was not read for this translation."
+ ],
+ "steps": [
+  "Read the attached document '[붙임] 2027학년도 학부 신입생 특별시험 안내_최종.pdf' (2027 Special Examination for Incoming Undergraduate Students – Information) for full details; its content was not read for this translation.",
+  "On Saturday, 13 February 2027, take the English and Mathematics examinations at your designated test site (Seoul Dangsan West Middle School or one of the other designated sites, 11 nationwide).",
+  "On Thursday, 18 February 2027, take the Physics and Chemistry examinations at Gwanak Campus.",
+  "Choose either Monday, 22 February 2027 or Thursday, 25 February 2027, and take the online Writing examination once, from 14:00 to 16:30 on the chosen day."
+ ],
+ "translation": "Title: Notice on the 2027 Special Examination for Incoming Undergraduate Students\n\nWe inform you of the administration of the 2027 Special Examination for Incoming Undergraduate Students as follows.\n\n1. Examination: 2027 Special Examination for Incoming Undergraduate Students [2027학년도 학부 신입생 특별시험]\n\n2. Subjects: English, Mathematics, Physics, Chemistry, Writing\n\n3. Examination dates and test sites\n- English, Mathematics: Saturday, 13 February 2027 / Seoul Dangsan West Middle School [서울 당산서중] and other designated test sites, 11 nationwide\n- Physics, Chemistry: Thursday, 18 February 2027 / Gwanak Campus\n- Writing: Monday, 22 February 2027, 14:00–16:30, and Thursday, 25 February 2027, 14:00–16:30 (online examination; choose one of the two days and take the examination once)\n\nAttachment: 2027 Special Examination for Incoming Undergraduate Students – Information\nAttached file (1): [붙임] 2027학년도 학부 신입생 특별시험 안내_최종.pdf (380 KB) — the content of this attachment was not read for this translation.",
+ "id": 58274,
+ "text_hash": "5a5a0d3a273bc48d",
+ "images": 0,
+ "attachments": [
+  "[붙임] 2027학년도 학부 신입생 특별시험 안내_최종.pdf"
+ ],
+ "model": "claude-opus-5-5",
+ "written": "2026-12-01",
+ "prompt": 2,
+ "titles": 0,
+ "revised": false
+}

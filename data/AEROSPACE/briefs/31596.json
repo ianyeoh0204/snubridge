@@ -1,7 +1,7 @@
 {
- "title_en": "ANCHOR Project 2026: Research Support and Academic Excellence Scholarships for Foreign STEM Graduate Students",
- "summary": "Foreign graduate students (master's, doctoral and integrated master's-doctoral) enrolled in science and engineering departments who meet the eligibility conditions may apply for the ANCHOR Project Academic Research Support Scholarship and/or the Fall 2026 Academic Excellence Scholarship, each worth KRW 2,000,000. Applicants must email all required documents as a single zip file, named with their student ID and English name, to the address given in the original notice. The deadline is 11 December 2026 for the Research Support Scholarship and 15 January 2027 for the Academic Excellence Scholarship.",
- "applies_to": "Foreign graduate students currently enrolled in science and engineering departments (master's, doctoral or integrated master's-doctoral program) who meet all of the following: admitted from Fall 2025 onward through the Global Special Admission; both the student and both parents hold foreign nationality; and graduated from a foreign university for their previous degree (graduates of Korean universities are excluded). These conditions are listed in a row shared by both scholarships. Applying is optional. The Academic Excellence Scholarship additionally requires a grade point average of 4.0 or higher. Science and engineering departments are asked to inform eligible students; the list of science and engineering departments is in Attachment 5.",
+ "title_en": "2026 ANCHOR Research Support and Academic Excellence Scholarships for International STEM Graduate Students",
+ "summary": "Eligible international graduate students in science and engineering departments may apply for the ANCHOR Project Group Academic Research Support Scholarship (KRW 2,000,000) and/or the Academic Excellence Scholarship for Fall 2026 (KRW 2,000,000, GPA 4.0 or above). Applicants must email all required documents as a single zip file named with their student ID number and English name. The Research Support Scholarship deadline is 11 December 2026, and the Academic Excellence Scholarship deadline is 15 January 2027; the email address is in the original notice.",
+ "applies_to": "Currently enrolled international graduate students (master's, doctoral and integrated master's-doctoral programs) in science and engineering departments who meet all of the following: admitted through the Global Special Admission track from the Fall 2025 semester onward; both the student and both parents hold foreign nationality; and graduated from a university outside Korea (graduates of Korean universities are excluded). The Academic Excellence Scholarship additionally requires a grade point average of 4.0 or above. The list of science and engineering departments is in Attachment 5, which was not read. This is a scholarship application; eligible students may apply.",
  "dates": [
   {
    "what": "Application deadline for the Academic Research Support Scholarship",
@@ -16,43 +16,48 @@
    "verified": true
   },
   {
-   "what": "Semester covered by the Academic Excellence Scholarship",
+   "what": "Semester whose grades are assessed for the Academic Excellence Scholarship",
    "when": "Fall 2026",
    "original_ko": "26학년도 2학기",
    "verified": true
   },
   {
-   "what": "Eligibility: admitted from this semester onward through the Global Special Admission (both scholarships)",
+   "what": "Eligibility: admission through the Global Special Admission track from this semester onward (both scholarships)",
    "when": "Fall 2025 onward",
    "original_ko": "2025학년도 2학기부터",
    "verified": true
   }
  ],
  "conditions": [
-  "You must meet all eligibility conditions; meeting only some of them does not qualify you.",
-  "You must have been admitted from Fall 2025 onward through the Global Special Admission.",
-  "You and both of your parents must hold foreign nationality.",
-  "You must have graduated from a foreign university; graduates of Korean universities are excluded.",
-  "The Academic Research Support Scholarship may be applied for only once during your period of enrollment.",
-  "The Academic Excellence Scholarship requires a grade point average of 4.0 or higher and may be applied for each semester.",
-  "All documents must be submitted together in one zip file named with your student ID and English name.",
-  "Applications are accepted by individual email only."
+  "All eligibility conditions must be met: admission through the Global Special Admission track from Fall 2025 onward, foreign nationality of both the student and both parents, and graduation from a university outside Korea.",
+  "Students who graduated from a Korean university are not eligible.",
+  "The Academic Research Support Scholarship may be applied for only once during the period of enrollment.",
+  "The Academic Excellence Scholarship requires a grade point average of 4.0 or above and may be applied for each semester.",
+  "All documents must be submitted together as one zip file named with the student ID number and English name.",
+  "Applications are accepted only by individual email from the student."
  ],
  "steps": [
-  "Check Attachment 5 (not read) to confirm that your department is a science and engineering department.",
-  "Academic Research Support Scholarship: Prepare the ANCHOR scholarship applicant personal details form (Attachment 3), the research support grant application form (Attachment 2), a certificate of entry and exit records (출입국사실증명서), a certificate of enrollment (재학증명서), copies of your Alien Registration Card and bankbook, and the personal information use consent form (Attachment 1).",
-  "Academic Research Support Scholarship: Put all documents into one zip file named with your student ID and English name, and email it to the address in the original notice by 11 December 2026.",
-  "Academic Excellence Scholarship: Prepare the ANCHOR scholarship applicant personal details form (Attachment 3), one transcript or personal grade report for the relevant semester (Fall 2026), a recommendation letter from your academic advisor (Attachment 4), a certificate of entry and exit records (출입국사실증명서), a certificate of enrollment (재학증명서), copies of your Alien Registration Card and bankbook, and the personal information use consent form (Attachment 1).",
-  "Academic Excellence Scholarship: Put all documents into one zip file named with your student ID and English name, and email it to the address in the original notice by 15 January 2027."
+  "Read the attachments, including the English guide table (ANCHOR_Scholarship_Guide_Table_EN) and Attachment 5 (list of science and engineering departments), to confirm eligibility; these attachments were not read for this translation.",
+  "Academic Research Support Scholarship: Prepare (1) the ANCHOR scholarship applicant personal information form [Attachment 3], (2) the Research Assistance Grant application form [Attachment 2], (3) a Certificate of Entry and Exit Records (출입국사실증명서), (4) a Certificate of Enrollment (재학증명서), (5) copies of your Alien Registration Card and bankbook, and (6) the personal information use consent form [Attachment 1].",
+  "Academic Research Support Scholarship: Put all documents into one zip file named with your student ID number and English name, and email it yourself to the address given in the original notice by 11 December 2026.",
+  "Academic Excellence Scholarship: Prepare (1) the ANCHOR scholarship applicant personal information form [Attachment 3], (2) one official transcript or personal grade report for the relevant semester (Fall 2026), (3) the advisor's recommendation letter [Attachment 4], (4) a Certificate of Entry and Exit Records (출입국사실증명서), (5) a Certificate of Enrollment (재학증명서), (6) copies of your Alien Registration Card and bankbook, and (7) the personal information use consent form [Attachment 1].",
+  "Academic Excellence Scholarship: Put all documents into one zip file named with your student ID number and English name, and email it yourself to the address given in the original notice by 15 January 2027."
  ],
- "translation": "2026 ANCHOR Project Group: Notice on Payment of the Academic Research Support Grant and Academic Excellence Scholarship for Foreign Graduate Students in Science and Engineering\n\nCategory: Academic Research Support Scholarship | Academic Excellence Scholarship (Fall 2026)\n\nPurpose: To expand scholarship support so that outstanding foreign talent in advanced and future industry fields can concentrate on study and research without financial burden, thereby achieving the project plan goals of \"increasing scholarship benefits for international students\" and \"increasing on-campus support programs for international students.\"\n\nEligible: Foreign graduate students enrolled in science and engineering (master's, doctoral, integrated master's-doctoral program).\n\nEligibility conditions (all of the following must be met):\n- Foreign graduate students admitted from Fall 2025 onward through the Global Special Admission (both parents and the student hold foreign nationality).\n- Graduated from a foreign university as their previous institution (graduates of Korean universities are excluded).\n\nBenefit:\n- Academic Research Support Scholarship: KRW 2,000,000. May be applied for once during the period of enrollment.\n- Academic Excellence Scholarship: KRW 2,000,000. Grade point average of 4.0 or higher (may be applied for each semester).\n\nRequired documents:\nAcademic Research Support Scholarship:\n① ANCHOR scholarship applicant personal details [Attachment 3]\n② Research support grant application form [Attachment 2]\n③ Certificate of entry and exit records (출입국사실증명서)\n④ Certificate of enrollment (재학증명서)\n⑤ Copies of Alien Registration Card and bankbook\n⑥ Personal information use consent form [Attachment 1]\n\nAcademic Excellence Scholarship:\n① ANCHOR scholarship applicant personal details [Attachment 3]\n② One transcript or personal grade report for the relevant semester\n③ Academic advisor's recommendation letter [Attachment 4]\n④ Certificate of entry and exit records (출입국사실증명서)\n⑤ Certificate of enrollment (재학증명서)\n⑥ Copies of Alien Registration Card and bankbook\n⑦ Personal information use consent form [Attachment 1]\n\n※ Submit all documents as a single zip file (file name: student ID + English name).\n\nHow to apply: Individual application by email from the student (the email address is given in the original notice).\n\nApplication period:\n- Academic Research Support Scholarship: by 11 December 2026.\n- Academic Excellence Scholarship: by 15 January 2027.\n\nRequest for cooperation: Science and engineering departments are asked to contact and inform foreign graduate students who meet the above eligibility so that they can apply for the scholarships.\n※ The list of science and engineering departments can be found in [Attachment 5].\n\n(Note: Attachments 1 to 5 were not included in the text and were not read. For enquiries, contact the department office; contact details are in the original notice.)",
+ "translation": "2026 ANCHOR Project Group Academic Research Support Grant and Academic Excellence Scholarship for International Graduate Students in Science and Engineering\n\nCategory: Academic Research Support Scholarship (학업연구지원 장학금) | Academic Excellence Scholarship (성적 우수 장학금) (Fall 2026)\n\nPurpose: To expand scholarship support so that outstanding international talent in advanced and future industry fields can concentrate on study and research without financial burden, thereby achieving the project plan goals of 'increasing scholarship benefits for international students' and 'expanding on-campus support programs for international students'.\n\nEligible students: International graduate students currently enrolled in science and engineering (master's, doctoral, and integrated master's-doctoral programs).\n\nEligibility requirements (all of the following must be met):\n- International graduate students admitted through the Global Special Admission track from Fall 2025 onward (both parents and the student hold foreign nationality)\n- Graduated from a university outside Korea as their previous institution (graduates of Korean universities are excluded)\n\nBenefit:\n- Academic Research Support Scholarship: KRW 2,000,000; may be applied for once during the period of enrollment.\n- Academic Excellence Scholarship: KRW 2,000,000; grade point average of 4.0 or above (may be applied for each semester).\n\nRequired documents:\nAcademic Research Support Scholarship:\n(1) ANCHOR scholarship applicant personal information [Attachment 3]\n(2) Research Assistance Grant application form (연구보조지원금 신청서) [Attachment 2]\n(3) Certificate of Entry and Exit Records (출입국사실증명서)\n(4) Certificate of Enrollment (재학증명서)\n(5) Copies of Alien Registration Card and bankbook\n(6) Personal information use consent form [Attachment 1]\n\nAcademic Excellence Scholarship:\n(1) ANCHOR scholarship applicant personal information [Attachment 3]\n(2) One transcript or personal grade report for the relevant semester\n(3) Advisor's recommendation letter [Attachment 4]\n(4) Certificate of Entry and Exit Records (출입국사실증명서)\n(5) Certificate of Enrollment (재학증명서)\n(6) Copies of Alien Registration Card and bankbook\n(7) Personal information use consent form [Attachment 1]\n\n※ All documents must be submitted as a single zip file (file name: student ID number + English name).\n\nApplication method: Individual application by the student via email (the address is given in the original notice).\n\nApplication period:\n- Academic Research Support Scholarship: by 11 December 2026.\n- Academic Excellence Scholarship: by 15 January 2027.\n\nRequest for cooperation: Science and engineering departments are asked to contact and inform international graduate students who meet the above requirements so that they can apply for the scholarship.\n※ The list of science and engineering departments can be found in [Attachment 5].\n\nAttachments (6) (their contents were not read):\n- ANCHOR_Scholarship_Guide_Table_EN (1).docx\n- Attachment 1 - ANCHOR personal information collection (Korean & English) (1).hwpx\n- Attachment 2 - Research Assistance Grant application form (1).docx\n- Attachment 3 - Student personal information (1).xlsx\n- Attachment 4 - Advisor's Recommendation Letter (Korean) (1).hwp\n- Attachment 5 - Science and engineering departments (2).xlsx",
  "id": 31596,
- "text_hash": "6e64dd00b1cc3e57",
+ "text_hash": "c57e36fcf72dc1e4",
  "images": 0,
- "attachments": [],
+ "attachments": [
+  "ANCHOR_Scholarship_Guide_Table_EN (1).docx",
+  "붙임1- ANCHOR-개인정보 수집 (kr&Eg) (1).hwpx",
+  "붙임2-연구보조지원금_신청서 (1).docx",
+  "붙임3- 학생 인적 사항 (1).xlsx",
+  "붙임4-Advisor’s Recommendation Letter(Korean) (1).hwp",
+  "붙임5-이공계 계열 학과 (2).xlsx"
+ ],
  "model": "claude-opus-5-5",
- "written": "2026-11-27",
+ "written": "2026-12-01",
  "prompt": 2,
  "titles": 0,
- "revised": false
+ "revised": true
 }

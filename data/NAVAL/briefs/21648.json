@@ -1,0 +1,52 @@
+{
+ "title_en": "Spring 2027 National Work-Study Scholarship: First-Round Student Application Period",
+ "summary": "Undergraduate students of Korean nationality who are enrolled, newly admitted or transferring for Spring 2027 and who wish to take part in the National Work-Study Scholarship Program may apply in the first round. Applications must be made on the Korea Student Aid Foundation (KOSAF) website (www.kosaf.go.kr) or mobile app between 09:00 on 24 November 2026 and 18:00 on 7 January 2027. Supporting documents and household member consent must be completed by 18:00 on 14 January 2027.",
+ "applies_to": "Optional (for those who wish to participate): students of Republic of Korea nationality who are Spring 2027 undergraduate enrolled students, or new or transfer students for Spring 2027, and who wish to take part in the National Work-Study Scholarship Program. Students who wish to do intensive work during the Spring 2027 summer vacation must also apply in this period. Students without Korean nationality are not included in the stated application target.",
+ "dates": [
+  {
+   "what": "First-round application period for the National Work-Study Scholarship (including students wishing to do intensive work during the summer vacation)",
+   "when": "From 09:00 on Tuesday 24 November 2026 to 18:00 on Thursday 7 January 2027",
+   "original_ko": "2026. 11. 24.(화) 9시 ~ 2027. 1. 7.(목) 18시까지",
+   "verified": true
+  },
+  {
+   "what": "Deadline for submitting documents and for household member consent",
+   "when": "By 18:00 on Thursday 14 January 2027",
+   "original_ko": "2027. 1. 14.(목) 18시까지",
+   "verified": true
+  },
+  {
+   "what": "Second-round application period (planned), for new or transfer students whose university affiliation is not yet determined during the first-round period",
+   "when": "Expected sometime between February and March 2027",
+   "original_ko": "2027. 2월 ~ 3월 중 예정",
+   "verified": true
+  }
+ ],
+ "conditions": [
+  "Only students of Republic of Korea nationality are included in the application target.",
+  "Students who wish to do intensive work during the Spring 2027 summer vacation must also apply within this first-round period.",
+  "Documents and household member consent must be completed by 18:00 on 14 January 2027.",
+  "New or transfer students whose university affiliation is not yet determined during the first-round period should use the second-round application period (expected February to March 2027) instead.",
+  "Students must meet KOSAF's basic requirements: a previous-semester grade of 70 points or higher and a student financial aid income bracket of '라' or lower for the relevant semester.",
+  "Meeting the basic requirements does not guarantee selection; students will be selected according to each institution's own selection criteria.",
+  "The number of students selected per institution and the application period for preferred work institutions will be announced separately at a later date."
+ ],
+ "steps": [
+  "Read the attached application manual (2027학년도 1학기 1차 국가근로장학금 학생 신청 매뉴얼.zip); its contents were not read for this translation.",
+  "Apply on the Korea Student Aid Foundation (KOSAF) website (www.kosaf.go.kr) or its mobile app between 09:00 on 24 November 2026 and 18:00 on 7 January 2027.",
+  "Submit the required documents and ensure household members give their consent by 18:00 on 14 January 2027.",
+  "Watch for the separate later announcement of the number of students selected per institution and the application period for preferred work institutions, and apply for a work institution when it opens."
+ ],
+ "translation": "Spring 2027 National Work-Study Scholarship Program: First-Round Student Application Period\n\nThe first-round student application period for the Spring 2027 National Work-Study Scholarship Program [국가근로장학사업] is announced as follows.\n\nA. Eligible applicants: Among Spring 2027 undergraduate enrolled students and new (transfer) students who hold Republic of Korea nationality, those who wish to participate in National Work-Study.\n※ Students who wish to do intensive work during the Spring 2027 summer vacation [하계방학 집중근로] must also apply within the period below.\n\nB. Application period: From 09:00 on Tuesday 24 November 2026 to 18:00 on Thursday 7 January 2027.\n※ Document submission and household member consent [가구원 동의] must be completed by 18:00 on Thursday 14 January 2027.\n\nC. How to apply: Apply on the Korea Student Aid Foundation (KOSAF, 한국장학재단) website (www.kosaf.go.kr) or mobile app.\n\nD. Other information\n- New (transfer) students whose university affiliation has not been determined within the application period should use the second application period (expected sometime between February and March 2027).\n- Students will be selected, from among those who meet KOSAF's basic requirements* for National Work-Study students, according to each institution's own selection criteria.\n* Basic requirements: a grade of 70 points or higher in the previous semester, and a student financial aid income bracket [학자금 지원구간] of '라' or lower for the relevant semester.\n- The number of students to be selected by each institution and the application period for preferred work institutions [희망근로기관] will be announced separately at a later date.\n\nE. Inquiries: KOSAF Call Center (the contact number is given in the original notice).\n\nAttachment (1 file): 2027학년도 1학기 1차 국가근로장학금 학생 신청 매뉴얼.zip (3 MB) – Spring 2027 First-Round National Work-Study Scholarship Student Application Manual. The contents of this attachment were not read.",
+ "id": 21648,
+ "text_hash": "62c8f5b1e0792b96",
+ "images": 1,
+ "attachments": [
+  "2027학년도 1학기 1차 국가근로장학금 학생 신청 매뉴얼.zip"
+ ],
+ "model": "claude-opus-5-5",
+ "written": "2026-12-01",
+ "prompt": 2,
+ "titles": 0,
+ "revised": false
+}

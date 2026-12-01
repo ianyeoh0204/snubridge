@@ -1,0 +1,50 @@
+{
+ "title_en": "Notice of the 2026 LISAthon: ADAPT Security Competition",
+ "summary": "Those who wish to take part in the 2026 LISAthon: ADAPT security competition must apply online through the competition website by Friday, 11 December 2026, 23:59. The preliminary round is held online on Sunday, 13 December 2026. The final round is held at the Oeam Auditorium Education Hall in Asan from 10:00 on Tuesday, 15 December, to 12:00 on Wednesday, 16 December 2026.",
+ "applies_to": "Anyone who wishes to take part in the competition; participation is voluntary. The notice text does not state who is eligible. Further details are in the attached poster, which was not read.",
+ "dates": [
+  {
+   "what": "Application deadline (online)",
+   "when": "Friday, 11 December 2026, 23:59",
+   "original_ko": "2026. 12. 11.(금) 23:59",
+   "verified": true
+  },
+  {
+   "what": "Preliminary round (online)",
+   "when": "Sunday, 13 December 2026",
+   "original_ko": "2026. 12. 13.(일)",
+   "verified": true
+  },
+  {
+   "what": "Final round (in person; overnight, runs for 24 hours)",
+   "when": "Tuesday, 15 December 2026, 10:00 to Wednesday, 16 December 2026, 12:00",
+   "original_ko": "2026. 12. 15.(화) 10:00 ~ 16.(수) 12:00",
+   "verified": true
+  }
+ ],
+ "conditions": [
+  "Applications are accepted online only, and the deadline is 11 December 2026, 23:59.",
+  "The final round runs for 24 hours as an overnight (one night, two days) event.",
+  "Further application details are in the attached poster (with a QR code), which was not read. Check the poster before you apply.",
+  "The website address in the notice appears garbled (\"https://schhsa℃rg\"). Confirm the correct address from the poster or with the organiser before you apply."
+ ],
+ "steps": [
+  "Read the attached poster \"[포스터] LISAthon ADAPT 2026(Final).png\" for details and the QR code. Its content was not read for this translation.",
+  "Go to the competition website given in the notice (written as \"https://schhsa℃rg\"; this address appears garbled) and click Apply to Participate [참가 신청].",
+  "Complete the online application by Friday, 11 December 2026, 23:59.",
+  "Preliminary round: take part online on Sunday, 13 December 2026.",
+  "Final round: attend in person at the Oeam Auditorium Education Hall [외암강당 교육관], 5 Gangdang-ro 115beon-gil, Asan-si, Chungcheongnam-do, from 10:00 on Tuesday, 15 December 2026 to 12:00 on Wednesday, 16 December 2026."
+ ],
+ "translation": "Title: Notice of the 2026 LISAthon ADAPT\n\nA. Competition name: 2026 LISAthon: ADAPT\n\nB. Purpose: To advance industry and strengthen security capabilities by finding security vulnerabilities in industrial environments and testing the ability to protect systems.\n\nC. Dates:\n(Preliminary round) Sunday, 13 December 2026 (online)\n(Final round) Tuesday, 15 December 2026, 10:00 to Wednesday, 16 December 2026, 12:00 (one night, two days; runs for 24 hours)\n\nD. Venue: (Final round) Oeam Auditorium Education Hall [외암강당 교육관] (5 Gangdang-ro 115beon-gil, Asan-si, Chungcheongnam-do)\n\nE. Application: Online (go to https://schhsa℃rg > click Apply to Participate [참가 신청]). Note: this web address appears garbled in the original notice.\n※ Application deadline: Friday, 11 December 2026, 23:59 [For details, see the attached poster (QR code)].\n\nF. Awards: Grand Prize, Top Excellence Award and Excellence Award, one team each; Encouragement Award, two teams.\n\nG. Host and organiser: System Security Laboratory (LISA), Soonchunhyang University.\n\nH. Enquiries: System Security Laboratory (LISA), Soonchunhyang University. The email address and telephone number are given in the original notice.\n\nAttachment (1 file): [포스터] LISAthon ADAPT 2026(Final).png (2 MB). The attachment is an image, and its content was not read for this translation.",
+ "id": 31601,
+ "text_hash": "f3cafec3100d101e",
+ "images": 1,
+ "attachments": [
+  "[포스터] LISAthon ADAPT 2026(Final).png"
+ ],
+ "model": "claude-opus-5-5",
+ "written": "2026-12-01",
+ "prompt": 2,
+ "titles": 0,
+ "revised": false
+}

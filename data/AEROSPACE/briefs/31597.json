@@ -1,6 +1,6 @@
 {
- "title_en": "Kyujanggak Institute for Korean Studies Special Exhibition",
- "summary": "The Kyujanggak Institute for Korean Studies is holding a special exhibition titled \"250 Years of Aspiration, 80 Years of the Path\" (250년의 뜻, 80년의 길). The exhibition runs from Tuesday 22 December 2026 to Friday 26 March 2027 in the exhibition hall on Basement Level 1 of the Kyujanggak Institute for Korean Studies (Building 103), open Monday to Friday, 10:00 to 17:00. This is an announcement only; the notice does not require any student to take action.",
+ "title_en": "Special Exhibition at the Kyujanggak Institute for Korean Studies",
+ "summary": "The Kyujanggak Institute for Korean Studies will hold a special exhibition titled \"The Meaning of 250 Years, the Path of 80 Years\" from 22 December 2026 to 26 March 2027. It will be in the exhibition hall on basement level 1 of the Kyujanggak Institute for Korean Studies (Building 103), open Monday to Friday, 10:00 to 17:00. This is an announcement only; the notice does not require any student to act.",
  "applies_to": "",
  "dates": [
   {
@@ -10,24 +10,30 @@
    "verified": true
   },
   {
-   "what": "Viewing hours",
+   "what": "Viewing hours during the exhibition period",
    "when": "Monday to Friday, 10:00 to 17:00",
    "original_ko": "월~금 10:00~17:00",
    "verified": true
   }
  ],
  "conditions": [
-  "Viewing hours are stated only for Monday to Friday, 10:00 to 17:00."
+  "Viewing hours are given only for Monday to Friday; the notice states no weekend viewing hours.",
+  "The notice states no admission fee, registration or booking requirement."
  ],
- "steps": [],
- "translation": "Kyujanggak Institute for Korean Studies Special Exhibition\n\nA. Exhibition title: 250 Years of Aspiration, 80 Years of the Path (250년의 뜻, 80년의 길)\n\nB. Exhibition period: Tuesday 22 December 2026 to Friday 26 March 2027\n\nC. Venue: Exhibition hall, Basement Level 1, Kyujanggak Institute for Korean Studies (Building 103)\n\nD. Viewing hours: Monday to Friday, 10:00 to 17:00",
+ "steps": [
+  "Optionally, see the attached promotional poster for details; its content was not read for this translation.",
+  "To attend, visit the exhibition hall on basement level 1 of the Kyujanggak Institute for Korean Studies (Building 103) between 22 December 2026 and 26 March 2027, Monday to Friday, 10:00 to 17:00."
+ ],
+ "translation": "Special Exhibition at the Kyujanggak Institute for Korean Studies\n\nA. Title of exhibition: The Meaning of 250 Years, the Path of 80 Years (250년의 뜻, 80년의 길)\n\nB. Exhibition period: Tuesday 22 December 2026 to Friday 26 March 2027\n\nC. Venue: Exhibition hall, basement level 1, Kyujanggak Institute for Korean Studies (Building 103)\n\nD. Viewing hours: Monday to Friday, 10:00 to 17:00\n\nAttachment (1 file): 2. Special exhibition promotional poster (web version) (1).jpg (5 MB). The content of this image was not read for this translation.",
  "id": 31597,
- "text_hash": "1b652751031515f8",
- "images": 0,
- "attachments": [],
+ "text_hash": "8a0e73c4af923685",
+ "images": 1,
+ "attachments": [
+  "2. 특별전 홍보 포스터(웹용) (1).jpg"
+ ],
  "model": "claude-opus-5-5",
- "written": "2026-11-30",
+ "written": "2026-12-01",
  "prompt": 2,
  "titles": 0,
- "revised": false
+ "revised": true
 }

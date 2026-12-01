@@ -1,0 +1,39 @@
+{
+ "title_en": "Application for a Professor's Commemorative Lecture (Deadline: Friday, December 4)",
+ "summary": "Faculty, graduate students and undergraduate students of the Department of Naval Architecture and Ocean Engineering who wish to attend a professor's commemorative lecture must apply through the application link in the original notice by Friday, December 4. The lecture will be held on Friday, December 11, 2026, at 9:50 a.m. in Building 34, Room 316, Seoul National University. Lunch will be provided to attendees after the lecture.",
+ "applies_to": "Faculty, graduate students and undergraduate students of the Department of Naval Architecture and Ocean Engineering (조선해양공학과) who wish to attend. Attendance is optional, but those who wish to attend must apply.",
+ "dates": [
+  {
+   "what": "Deadline to apply for attendance",
+   "when": "Friday, December 4, 2026",
+   "original_ko": "12월 4일(금)까지",
+   "verified": true
+  },
+  {
+   "what": "Date and start time of the commemorative lecture",
+   "when": "Friday, December 11, 2026, 9:50 a.m.",
+   "original_ko": "2026. 12. 11.(금) 오전 9시 50분",
+   "verified": true
+  }
+ ],
+ "conditions": [
+  "Those who wish to attend must apply through the link by Friday, December 4.",
+  "The lecture is open to faculty, graduate students and undergraduate students of the Department of Naval Architecture and Ocean Engineering.",
+  "Lunch will be provided to attendees after the lecture ends."
+ ],
+ "steps": [
+  "Apply for attendance by Friday, December 4, using the application link [참석 신청 바로가기] in the original notice (the link address was not included in the text provided).",
+  "Attend the lecture on Friday, December 11, 2026, at 9:50 a.m. in Building 34, Room 316, Seoul National University.",
+  "Stay after the lecture if you wish to receive the lunch provided to attendees."
+ ],
+ "translation": "Title: Application for a Professor's Commemorative Lecture (until Friday, 12/4)\n\nA commemorative lecture by a professor of the department (the professor's name is given in the original notice), entitled \"Standing on the Fundamentals, Building the Future Oneself\" (「기본을 딛고 스스로 미래를 만들다」), will be held as follows.\n\nThis commemorative lecture is an occasion to express our gratitude for the professor's dedication to education and research, and to share the experiences and insights gained over the course of the professor's academic journey.\n\nWe hope it will be a meaningful time to reflect on the professor's teaching and to consider together how each of us can shape our own path and future on the basis of learning that is faithful to the fundamentals.\n\nThose who wish to attend are asked to apply through the link below by Friday, December 4.\n\nWe ask all members of the department for their interest and participation.\n\n- Date and time: Friday, December 11, 2026, 9:50 a.m.\n- Venue: Seoul National University, Building 34, Room 316\n- Eligible attendees: Faculty, graduate students and undergraduate students of the Department of Naval Architecture and Ocean Engineering\n- How to apply: [Go to attendance application] ([참석 신청 바로가기]) (the link is in the original notice; its address was not included in the text provided)\n\n※ Lunch will be provided to attendees after the lecture ends.",
+ "id": 21646,
+ "text_hash": "6a91bea2cdb393c8",
+ "images": 1,
+ "attachments": [],
+ "model": "claude-opus-5-5",
+ "written": "2026-12-01",
+ "prompt": 2,
+ "titles": 0,
+ "revised": false
+}

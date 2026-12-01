@@ -1,5 +1,65 @@
 [
  {
+  "id": 21649,
+  "title_ko": "[홍보] 2026 제5회 대국민 K-water AI 경진대회 참가자 모집 안내",
+  "date": "2026-12-01",
+  "audience_ko": "공통",
+  "pinned": false,
+  "url": "https://naoe.snu.ac.kr/news/notice?md=v&bbsidx=21649",
+  "first_seen": "2026-12-01",
+  "title_history": []
+ },
+ {
+  "id": 21648,
+  "title_ko": "2027학년도 1학기 국가근로장학사업 1차 학생 신청 기간 안내",
+  "date": "2026-12-01",
+  "audience_ko": "학부",
+  "pinned": false,
+  "url": "https://naoe.snu.ac.kr/news/notice?md=v&bbsidx=21648",
+  "first_seen": "2026-12-01",
+  "title_history": []
+ },
+ {
+  "id": 21647,
+  "title_ko": "2027학년도 1학기 한국장학재단 학자금 지원구간 산정 신청 안내(대학원생 포함)",
+  "date": "2026-12-01",
+  "audience_ko": "공통",
+  "pinned": true,
+  "url": "https://naoe.snu.ac.kr/news/notice?md=v&bbsidx=21647",
+  "first_seen": "2026-12-01",
+  "title_history": []
+ },
+ {
+  "id": 21646,
+  "title_ko": "김태완 교수 기념 강연 신청 안내(~12/4(금) 까지)",
+  "date": "2026-11-30",
+  "audience_ko": "공통",
+  "pinned": true,
+  "url": "https://naoe.snu.ac.kr/news/notice?md=v&bbsidx=21646",
+  "first_seen": "2026-12-01",
+  "title_history": []
+ },
+ {
+  "id": 21645,
+  "title_ko": "2027-2028 중국 정부초청 장학생 선발 안내",
+  "date": "2026-11-30",
+  "audience_ko": "공통",
+  "pinned": false,
+  "url": "https://naoe.snu.ac.kr/news/notice?md=v&bbsidx=21645",
+  "first_seen": "2026-12-01",
+  "title_history": []
+ },
+ {
+  "id": 21644,
+  "title_ko": "[2026-2 박사학위논문 공개발표] 2026. 12. 4.(금) 시스템설계연구실(여인창)",
+  "date": "2026-11-30",
+  "audience_ko": "대학원",
+  "pinned": true,
+  "url": "https://naoe.snu.ac.kr/news/notice?md=v&bbsidx=21644",
+  "first_seen": "2026-12-01",
+  "title_history": []
+ },
+ {
   "id": 21643,
   "title_ko": "규장각한국학연구원 특별전 개최 안내",
   "date": "2026-11-30",
@@ -101,13 +161,18 @@
  },
  {
   "id": 21633,
-  "title_ko": "2027년도 창업가형 공학기술 혁신인재 선발 공고 안내",
+  "title_ko": "[기간연장] 2027년도 창업가형 공학기술 혁신인재 선발 공고 안내(~12/6(일)까지)",
   "date": "2026-11-23",
   "audience_ko": "학부",
   "pinned": false,
   "url": "https://naoe.snu.ac.kr/news/notice?md=v&bbsidx=21633",
   "first_seen": "2026-11-24",
-  "title_history": []
+  "title_history": [
+   {
+    "until": "2026-12-01",
+    "title_ko": "2027년도 창업가형 공학기술 혁신인재 선발 공고 안내"
+   }
+  ]
  },
  {
   "id": 21632,

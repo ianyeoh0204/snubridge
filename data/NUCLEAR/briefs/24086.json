@@ -1,38 +1,40 @@
 {
- "title_en": "Call for Applications: 2027 Entrepreneurial Engineering Innovation Talent Program",
- "summary": "Undergraduate students in the College of Engineering who will have 5 or more registered semesters as of Spring 2027 (third year and above) may apply for the 2027 Entrepreneurial Engineering Innovation Talent selection. Applicants must submit an application form and a startup idea proposal through the Google Form linked in the notice. Applications close at 23:59 on Monday, 30 November 2026, which is the same day this notice was posted.",
- "applies_to": "Undergraduate students currently enrolled in the College of Engineering who will have 5 or more registered semesters (third year and above) as of Spring 2027. Application is voluntary.",
+ "title_en": "2027 Entrepreneurial Engineering Innovation Talent Selection (Application Period Extended)",
+ "summary": "Undergraduate students of the College of Engineering who will have 5 or more registered semesters (3rd year or above) as of Spring 2027 may apply for the 2027 Entrepreneurial Engineering Innovation Talent program. Applicants must submit an application form and a startup idea proposal through the Google Form at https://forms.gle/AxXTppvhsYXHnHwK7. The extended deadline is 23:59 on Sunday, 6 December 2026.",
+ "applies_to": "Undergraduate students currently enrolled in the College of Engineering who will have 5 or more registered semesters (3rd year or above) as of Spring 2027. Application is voluntary; the notice does not state that it is mandatory.",
  "dates": [
   {
-   "what": "Application period. Submissions must be received by 23:59 on the closing date.",
-   "when": "From the date of the announcement until Monday, 30 November 2026, 23:59",
-   "original_ko": "공고일 ~ 2026. 11. 30.(월) 23:59분 제출분까지",
+   "what": "Application period (extended); submissions accepted from the announcement date until 23:59 on the closing day",
+   "when": "From the announcement date until 6 December 2026 (Sunday), 23:59",
+   "original_ko": "공고일 ~ 2026. 12. 6.(일) 23:59분 제출분까지",
    "verified": true
   }
  ],
  "conditions": [
-  "Only undergraduate students enrolled in the College of Engineering may apply.",
-  "Applicants must have 5 or more registered semesters (third year and above) as of Spring 2027.",
-  "Only submissions received by 23:59 on 30 November 2026 will be accepted.",
-  "The startup idea proposal template's file name instructs applicants to write their name on it when submitting."
+  "Only undergraduate students of the College of Engineering may apply.",
+  "Applicants must have 5 or more registered semesters (3rd year or above) as of Spring 2027.",
+  "Both the application form and the startup idea proposal must be submitted through the Google Form.",
+  "Only submissions received by 23:59 on 6 December 2026 are accepted.",
+  "The startup idea proposal must include your name when submitted, as stated in the attached template's file name."
  ],
  "steps": [
-  "Read the attached official announcement (2027년도 창업가형 공학기술 혁신인재 선발 공고문.pdf). Its contents were not read for this translation.",
+  "Read the attached announcement (2027년도 창업가형 공학기술 혁신인재 선발 공고문.pdf); its content was not included in the notice text and was not read for this translation.",
   "Download the attached startup idea proposal template (창업 아이디어 제안서 제출양식(제출시 성명기재).pptx) and complete it, writing your name on it.",
   "Prepare the application form (신청서).",
-  "Submit the application form and the startup idea proposal through the Google Form at https://forms.gle/AxXTppvhsYXHnHwK7 by 23:59 on Monday, 30 November 2026."
+  "Submit the application form and the startup idea proposal through the Google Form at https://forms.gle/AxXTppvhsYXHnHwK7 by 23:59 on Sunday, 6 December 2026.",
+  "For questions, contact the Seoul National University College of Engineering Innovation & Entrepreneurship Center; the contact details are in the original notice."
  ],
- "translation": "Title: Notice on the Call for Applications for the 2027 Entrepreneurial Engineering Innovation Talent Selection\n\nA. Announcement: Call for applications for the 2027 Entrepreneurial Engineering Innovation Talent selection.\n\nB. Eligibility: Undergraduate students currently enrolled in the College of Engineering with 5 or more registered semesters (third year and above) as of Spring 2027.\n\nC. How to apply: Submit the application form (신청서) and a startup idea proposal (창업 아이디어 제안서) via Google Form.\n - Link: https://forms.gle/AxXTppvhsYXHnHwK7\n\nD. Application period: From the date of the announcement until submissions received by 23:59 on Monday, 30 November 2026.\n\nE. Support provided: Living scholarship and startup activity funding, dedicated space for startup teams, opportunities to take part in summer/winter training programs, mentoring by a mentor group of alumni entrepreneurs, the possibility of earning a curriculum certification, and more.\n\nF. Inquiries: Seoul National University College of Engineering Innovation and Entrepreneurship Center (서울공대혁신창업센터). The contact phone number and email address are given in the original notice.\n\nAttachments (2):\n1. 2027년도 창업가형 공학기술 혁신인재 선발 공고문.pdf (Official announcement for the 2027 Entrepreneurial Engineering Innovation Talent selection, 87 KB)\n2. 창업 아이디어 제안서 제출양식(제출시 성명기재).pptx (Startup idea proposal submission template – write your name when submitting, 101 KB)\n\nNote: The contents of the attachments were not read for this translation.",
+ "translation": "Title: Notice of Selection of 2027 Entrepreneurial Engineering Innovation Talent (Period Extended)\n\nA. Announcement: Call for selection of 2027 Entrepreneurial Engineering Innovation Talent\n\nB. Eligibility: Undergraduate students currently enrolled in the College of Engineering with 5 or more registered semesters (3rd year or above) as of Spring 2027\n\nC. How to apply: Submit the application form (신청서) and the startup idea proposal (창업 아이디어 제안서) through the Google Form\n - Link: https://forms.gle/AxXTppvhsYXHnHwK7\n\nD. Application period: From the announcement date until submissions received by 23:59 on 6 December 2026 (Sunday)\n\nE. Support provided: Living scholarship and startup activity funding, dedicated space for startup teams, opportunities to participate in summer/winter training programs, mentoring by an alumni entrepreneur mentor group, possibility of earning a curricular certification, etc.\n\nF. Inquiries: Seoul National University College of Engineering Innovation & Entrepreneurship Center (서울공대혁신창업센터). The phone number and email address are given in the original notice.\n\nAttachments (2) — the content of these files was not included in the notice text and was not read:\n1. 2027년도 창업가형 공학기술 혁신인재 선발 공고문.pdf (2027 Entrepreneurial Engineering Innovation Talent Selection Announcement) (87 KB)\n2. 창업 아이디어 제안서 제출양식(제출시 성명기재).pptx (Startup Idea Proposal Submission Template — write your name when submitting) (101 KB)",
  "id": 24086,
- "text_hash": "07ca248fa1035acf",
+ "text_hash": "303268b2d3c772f8",
  "images": 1,
  "attachments": [
   "1.2027년도 창업가형 공학기술 혁신인재 선발 공고문.pdf",
   "2.창업 아이디어 제안서 제출양식(제출시 성명기재).pptx"
  ],
  "model": "claude-opus-5-5",
- "written": "2026-11-30",
+ "written": "2026-12-01",
  "prompt": 2,
- "titles": 0,
- "revised": false
+ "titles": 1,
+ "revised": true
 }

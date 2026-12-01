@@ -1,0 +1,47 @@
+{
+ "title_en": "2026 LISAthon: ADAPT Security Competition – Announcement and Call for Participants",
+ "summary": "Students who wish to take part in the 2026 LISAthon: ADAPT security competition, hosted by the System Security Research Lab (LISA) at Soonchunhyang University, must apply online by 23:59 on Friday, 11 December 2026. The preliminary round is held online on Sunday, 13 December 2026, and the final round is held in person at the Oeam Auditorium Education Hall, Asan, from 10:00 on 15 December to 12:00 on 16 December 2026. Further details are in an attached poster (with a QR code), which was not provided in the text and has not been read.",
+ "applies_to": "The notice does not state eligibility requirements. It invites interested participants; participation is optional, not mandatory.",
+ "dates": [
+  {
+   "what": "Online application deadline",
+   "when": "Friday, 11 December 2026, 23:59",
+   "original_ko": "2026. 12. 11.(금) 23:59",
+   "verified": true
+  },
+  {
+   "what": "Preliminary round (online)",
+   "when": "Sunday, 13 December 2026",
+   "original_ko": "(예선) 2026. 12. 13.(일) (온라인)",
+   "verified": true
+  },
+  {
+   "what": "Final round (in person, overnight event, stated as 1 night 2 days / 24-hour operation)",
+   "when": "Tuesday, 15 December 2026, 10:00 to Wednesday, 16 December 2026, 12:00",
+   "original_ko": "(본선) 2026. 12. 15.(화) 10:00 ~ 16.(수) 12:00 (1박2일 / 24人l간 운영)",
+   "verified": true
+  }
+ ],
+ "conditions": [
+  "Applications are accepted online only, and the deadline is 23:59 on 11 December 2026.",
+  "The final round is an overnight, in-person event (1 night, 2 days) at the Oeam Auditorium Education Hall in Asan.",
+  "The notice does not state how teams are selected for the final round; see the attached poster, which has not been read."
+ ],
+ "steps": [
+  "Read the attached poster (with QR code) for full details; its content was not provided in the text and has not been read.",
+  "Apply online by 23:59 on 11 December 2026: go to the competition website and click 'Apply to Participate' [참가 신청]. The web address is garbled in the original notice (it appears as 'https://schhsa℃rg'); use the QR code on the poster or confirm the address with the organiser.",
+  "Take part in the preliminary round online on Sunday, 13 December 2026.",
+  "Attend the final round in person at the Oeam Auditorium Education Hall (외암강당 교육관), 5 Gangdang-ro 115beon-gil, Asan, Chungcheongnam-do, from 10:00 on 15 December to 12:00 on 16 December 2026.",
+  "For questions, contact the System Security Research Lab (LISA) at Soonchunhyang University; the contact details are in the original notice."
+ ],
+ "translation": "Announcement of the 2026 LISAthon ADAPT Competition and Call for Participants\n\nA. Competition name: 2026 LISAthon: ADAPT (written in the original as 'LlSAthon')\n\nB. Purpose: To advance industry and strengthen security capabilities by discovering security vulnerabilities in industrial environments and verifying system protection skills.\n\nC. Dates:\n(Preliminary round) Sunday, 13 December 2026 (online)\n(Final round) Tuesday, 15 December 2026, 10:00 to Wednesday, 16 December 2026, 12:00 (1 night, 2 days / 24-hour operation)\n\nD. Venue: (Final round) Oeam Auditorium Education Hall [외암강당 교육관] (5 Gangdang-ro 115beon-gil, Asan, Chungcheongnam-do)\n\nE. Application: Online application (go to the website > click 'Apply to Participate' [참가 신청]). Note: the web address in the original notice is garbled and appears as 'https://schhsa℃rg'.\n※ Application deadline: Friday, 11 December 2026, 23:59 [For details, see the attached poster (QR code). The attachment was not included in the text and has not been read.]\n\nF. Awards: Grand Prize [대상], Top Excellence Award [최우수상] and Excellence Award [우수상], one team each; Encouragement Award [장려상], two teams.\n\nG. Host and organiser: System Security Research Lab (LISA), Soonchunhyang University\n\nH. Enquiries: System Security Research Lab (LISA), Soonchunhyang University. The contact email and phone number are given in the original notice.",
+ "id": 24097,
+ "text_hash": "dcd95e79dc78a24f",
+ "images": 1,
+ "attachments": [],
+ "model": "claude-opus-5-5",
+ "written": "2026-12-01",
+ "prompt": 2,
+ "titles": 0,
+ "revised": false
+}

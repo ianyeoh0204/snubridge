@@ -1,7 +1,7 @@
 {
  "title_en": "Fall 2026 Public Presentation of Doctoral Dissertation, Ship Resistance Performance Laboratory",
- "summary": "A public presentation for a Fall 2026 doctoral dissertation examination will be held on Wednesday, 2 December 2026 at 4:30 PM. It will take place in the Department of Naval Architecture and Ocean Engineering Seminar Room, Building 34, Room 419. All interested persons are invited to attend; attendance is voluntary.",
- "applies_to": "All interested persons are invited. Attendance is voluntary; the notice does not require anyone to attend.",
+ "summary": "A public presentation for a Fall 2026 doctoral dissertation examination will be held on Wednesday, 2 December 2026 at 4:30 PM. It takes place in the Department of Naval Architecture and Ocean Engineering Seminar Room, Building 34, Room 419. All interested persons are invited to attend; attendance is voluntary.",
+ "applies_to": "Anyone interested is invited to attend. The notice does not make attendance mandatory for any student.",
  "dates": [
   {
    "what": "Public presentation of the doctoral dissertation (open to all interested persons)",
@@ -12,16 +12,16 @@
  ],
  "conditions": [],
  "steps": [
-  "If you wish to attend, go to the Department of Naval Architecture and Ocean Engineering Seminar Room, Building 34, Room 419, on Wednesday, 2 December 2026, by 4:30 PM."
+  "If you wish to attend, go to the Department of Naval Architecture and Ocean Engineering Seminar Room, Building 34, Room 419, on Wednesday, 2 December 2026 by 4:30 PM."
  ],
- "translation": "[Fall 2026 Public Presentation of Doctoral Dissertation] Wednesday, 2 December 2026, Ship Resistance Performance Laboratory (candidate's name omitted)\n\nThe public presentation for a doctoral dissertation examination for the Fall Semester of the 2026 academic year (2026학년도 2학기) will be held as described below. All interested persons are warmly encouraged to attend.\n\n- Dissertation title: Learning a Compression Term Based on Physics-Informed Neural Networks for Sharp Phase-Interface Capturing (날카로운 상경계면 포착을 위한 물리 인지 인공신경망 기반 압축항 학습)\n- Name: [candidate's name omitted; see the original notice]\n- Laboratory (advisor): Ship Resistance Performance Laboratory (선박저항성능연구실) (advisor's name omitted; see the original notice)\n- Date and time / venue: Wednesday, 2 December 2026, 4:30 PM / Department of Naval Architecture and Ocean Engineering Seminar Room (조선해양공학과 세미나실), Building 34, Room 419",
+ "translation": "[Fall 2026 Public Presentation of Doctoral Dissertation] Wednesday, 2 December 2026, Ship Resistance Performance Laboratory (candidate's name given in the original notice)\n\nA public presentation for the Fall 2026 (2026학년도 2학기) doctoral dissertation examination will be held as follows. All interested persons are warmly encouraged to attend.\n\nDissertation title: Learning a Compression Term Based on Physics-Informed Neural Networks for Sharp Phase-Interface Capturing (날카로운 상경계면 포착을 위한 물리 인지 인공신경망 기반 압축항 학습)\n\nName: [the doctoral candidate; the name is given in the original notice]\n\nLaboratory (supervising professor): Ship Resistance Performance Laboratory (선박저항성능연구실) (the supervising professor's name is given in the original notice)\n\nDate, time and place: Wednesday, 2 December 2026, 4:30 PM / Department of Naval Architecture and Ocean Engineering Seminar Room, Building 34, Room 419 (34동 419호 조선해양공학과 세미나실)",
  "id": 21642,
- "text_hash": "ca0f550c89d3bee7",
+ "text_hash": "816bf5c396605a31",
  "images": 0,
  "attachments": [],
  "model": "claude-opus-5-5",
- "written": "2026-11-30",
+ "written": "2026-12-01",
  "prompt": 2,
  "titles": 0,
- "revised": false
+ "revised": true
 }

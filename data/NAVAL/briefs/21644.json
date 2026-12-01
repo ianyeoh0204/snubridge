@@ -1,0 +1,27 @@
+{
+ "title_en": "Fall 2026 Public Presentation of Doctoral Dissertation, System Design Laboratory",
+ "summary": "A public presentation for a Fall 2026 doctoral dissertation examination will be held on Friday, 4 December 2026, at 10:00. It will take place in the Department of Naval Architecture and Ocean Engineering Seminar Room, Building 34, Room 419. Anyone interested is invited to attend; attendance is voluntary.",
+ "applies_to": "Anyone interested in the presentation. The notice is an open invitation and does not state that attendance is mandatory for anyone.",
+ "dates": [
+  {
+   "what": "Public presentation of the doctoral dissertation (open to anyone interested)",
+   "when": "Friday, 4 December 2026, 10:00",
+   "original_ko": "2026년 12월 4일(금) 10:00",
+   "verified": true
+  }
+ ],
+ "conditions": [],
+ "steps": [
+  "If you wish to attend, go to the Department of Naval Architecture and Ocean Engineering Seminar Room, Building 34, Room 419, on Friday, 4 December 2026, at 10:00."
+ ],
+ "translation": "[Fall 2026 Public Presentation of Doctoral Dissertation] Friday, 4 December 2026, System Design Laboratory (presenter's name is given in the original notice)\n\nA public presentation for the Fall 2026 (2026학년도 2학기) doctoral dissertation examination will be held as described below. All who are interested are warmly encouraged to attend.\n\nDissertation title: Autonomous Navigation and Automatic Berthing Method for Unmanned Surface Vehicles Based on Deep Reinforcement Learning (심층 강화 학습 기반 무인 수상정의 자율 항법 및 자동 접안 방법)\n\nPresenter: [name omitted; see the original notice]\n\nLaboratory: System Design Laboratory (시스템설계연구실) (Advisor: [name omitted; see the original notice])\n\nDate and time: Friday, 4 December 2026, 10:00\n\nVenue: Department of Naval Architecture and Ocean Engineering Seminar Room (조선해양공학과 세미나실), Building 34, Room 419",
+ "id": 21644,
+ "text_hash": "cfa8ac48484e879a",
+ "images": 0,
+ "attachments": [],
+ "model": "claude-opus-5-5",
+ "written": "2026-12-01",
+ "prompt": 2,
+ "titles": 0,
+ "revised": false
+}

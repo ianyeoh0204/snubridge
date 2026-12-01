@@ -1,0 +1,42 @@
+{
+ "title_en": "Gwanak Campus 12th Training on the Use and Management of Laboratory Animals, 2026",
+ "summary": "All researchers who conduct animal experiments (undergraduate students, graduate students, researchers and others), except veterinarians and laboratory animal technicians, must complete training on the use and management of laboratory animals. The 12th session for university members is on 9 December 2026 (Wednesday), 13:00–16:30, and applications close on 2 December 2026 (Wednesday) at 16:00. The application method and location are given in the attached guide, which has not been read for this translation.",
+ "applies_to": "Mandatory for all researchers who conduct animal experiments, including undergraduate students, graduate students and researchers, except veterinarians and laboratory animal technicians. The 12th session is for university members (학교구성원).",
+ "dates": [
+  {
+   "what": "Application deadline for the 12th training session",
+   "when": "Until 2 December 2026 (Wednesday), 16:00",
+   "original_ko": "~ 2026.12.2.(수) 16:00",
+   "verified": true
+  },
+  {
+   "what": "12th training session (for university members)",
+   "when": "9 December 2026 (Wednesday), 13:00–16:30",
+   "original_ko": "12월 9일(수) 13:00 ~ 16:30",
+   "verified": true
+  }
+ ],
+ "conditions": [
+  "The training is mandatory for every researcher who conducts animal experiments.",
+  "Veterinarians and laboratory animal technicians are exempt.",
+  "The 12th session is for university members (학교구성원).",
+  "Applications close at 16:00 on 2 December 2026."
+ ],
+ "steps": [
+  "Read the attached guide (붙임 1. 2026년 관악캠퍼스 제12차 실험동물의 사용ㆍ관리 등에 관한 교육 안내.pdf) for details, including how and where to apply; its content was not read for this translation.",
+  "Apply for the 12th session as the attached guide instructs, by 16:00 on 2 December 2026 (Wednesday).",
+  "Attend the training on 9 December 2026 (Wednesday), 13:00–16:30, at the place stated in the attached guide."
+ ],
+ "translation": "Title: Guide to the 12th Training on the Use and Management of Laboratory Animals, Gwanak Campus, 2026 (12th session applications: until 16:00, Wednesday 2 December)\n\nAll researchers who conduct animal experiments (undergraduate students, graduate students, researchers and others), other than veterinarians and laboratory animal technicians, must complete training on the use and management of laboratory animals.\n\nAccordingly, the Laboratory Animal Resources Management Center (실험동물자원관리원) will provide training for researchers who conduct animal experiments, as described in the attachment. Those concerned are asked to take part. (Please see the attached guide for details.)\n\n* 12th training session (university members): Wednesday 9 December, 13:00–16:30\n  - Application period: until Wednesday 2 December 2026, 16:00\n\nAttachment (1 file)\nAttachment 1. 2026년 관악캠퍼스 제12차 실험동물의 사용ㆍ관리 등에 관한 교육 안내.pdf (223 KB) [Guide to the 12th Training on the Use and Management of Laboratory Animals, Gwanak Campus, 2026]. The content of this attachment was not read for this translation.",
+ "id": 31598,
+ "text_hash": "6fdc88adbbba808f",
+ "images": 0,
+ "attachments": [
+  "붙임 1. 2026년 관악캠퍼스 제12차 실험동물의 사용ㆍ관리 등에 관한 교육 안내.pdf"
+ ],
+ "model": "claude-opus-5-5",
+ "written": "2026-12-01",
+ "prompt": 2,
+ "titles": 0,
+ "revised": false
+}

@@ -1,0 +1,44 @@
+{
+ "title_en": "Spring 2027 Engineering Research Practice 1 and 2 (Laboratory Internship) Project Offerings",
+ "summary": "Interested undergraduate students of the Department of Electrical and Computer Engineering may take a graduate laboratory internship for credit through Engineering Research Practice 1 or 2 in Spring 2027. After an interview with the laboratory and confirmation of the internship, students must submit the Graduate Laboratory Internship Confirmation Form, signed or sealed by the professor, to the department office (Building 301, Room 319), in person or as a scanned copy, by Friday, 8 January 2027. Students must also register for the course separately during the course registration period to receive credit.",
+ "applies_to": "Undergraduate students of the Department of Electrical and Computer Engineering who wish to take a graduate laboratory internship in Spring 2027. Participation is voluntary. Engineering Research Practice 1 is in principle a third-year course, but students in other years may take it with the professor's approval. Engineering Research Practice 2 is open only to students who have completed Engineering Research Practice 1.",
+ "dates": [
+  {
+   "what": "Deadline to submit the signed or sealed Graduate Laboratory Internship Confirmation Form to the department office (scanned copy or in person)",
+   "when": "Friday, 8 January 2027",
+   "original_ko": "2027. 1.8(금)까지",
+   "verified": true
+  }
+ ],
+ "conditions": [
+  "The course is worth 1 credit, graded S/U, and runs for 15 weeks at 2 hours per week.",
+  "Internship period, required time commitment and other requirements may differ by laboratory; you must confirm them during the interview with the professor.",
+  "Ask the professor to sign only if you agree to the laboratory's required conditions, such as the time commitment.",
+  "Submitting the confirmation form is not enough: you must also register for the course during the course registration period, or you will not receive credit.",
+  "This course is separate from the fourth-year graduation project (Electrical Engineering Design Project); you may not take both courses on the same topic in the same semester.",
+  "Engineering Research Practice 1 is in principle for third-year students; students in other years may take it only with the professor's approval.",
+  "Engineering Research Practice 2 may be taken only by students who have completed Engineering Research Practice 1.",
+  "The form may be signed or sealed (stamped) by the professor in charge."
+ ],
+ "steps": [
+  "Read Attachment 1 (list of graduate laboratory internships offered, PDF). Its content was not read for this translation.",
+  "Choose a laboratory you are interested in and contact the teaching assistant in charge of that laboratory's project to arrange an interview.",
+  "At the interview, confirm the internship period, required time commitment and other requirements; proceed only if you agree to them.",
+  "If the internship is confirmed, complete Attachment 2, the Graduate Laboratory Internship Confirmation Form (대학원연구실 인턴실습 확인서, HWP file), and obtain the signature or seal of the professor in charge.",
+  "Submit the form to the department office (Building 301, Room 319) in person or as a scanned copy by email by Friday, 8 January 2027. The contact details are in the original notice.",
+  "Separately, register for Engineering Research Practice 1 or 2 (공학연구의 실습 1, 2) during the course registration period."
+ ],
+ "translation": "Spring 2027 Engineering Research Practice 1 and 2 (Laboratory Internship) [「공학연구의 실습 1,2(연구실 인턴)」] Project Offerings\n\nThe Department of Electrical and Computer Engineering operates a graduate laboratory internship program for undergraduate students, and since the second semester of 2012 the course 'Engineering Research Practice 1' [공학연구의 실습 1], covering internship practice, has been offered as a common course of the College of Engineering. The internship is an opportunity to experience research on a topic designated by a professor. For students who wish to go on to graduate school, it is also a way to become familiar in advance with the atmosphere of the graduate laboratory they hope to join and to build a close relationship with their prospective advisor and senior laboratory members. Students can experience world-class research trends in the graduate laboratories of the Department of Electrical and Computer Engineering at Seoul National University, which publishes research results of the highest international level, and can also receive credit (1 credit, S/U) by registering for 'Engineering Research Practice 1, 2'.\n\nIn this regard, course registration for 'Engineering Research Practice 1, 2 (Laboratory Internship)' for Spring 2027 is announced as follows. We encourage interested undergraduate students to apply.\n\n1. Credit: The course runs for 2 hours per week over 15 weeks and is recognised as 1 credit (graded S/U).\n\n2. Laboratory internship procedure\n① Refer to the list of graduate laboratory internships offered [Attachment 1].\n② After identifying a laboratory of interest, contact the teaching assistant in charge of that laboratory's project and have an interview.\n③ If the internship is confirmed after the interview, complete [Attachment 2] 'Graduate Laboratory Internship Confirmation Form' [대학원연구실 인턴실습 확인서], obtain the signature or seal of the professor in charge, and submit it to the department office as a scanned copy or in person by Friday, 8 January 2027 (2027. 1.8(금)). (The staff contact is given in the original notice.)\n\n4. Other important matters\n- The internship period, required time commitment and other requirements may differ by laboratory, so be sure to confirm them during your interview with the professor. Ask the professor for a signature only if you agree to the required conditions, such as the time commitment.\n- Separately from submitting the attached confirmation form, students must register for the course during the course registration period in order to receive credit (S/U).\n- This course is separate from the fourth-year graduation project (Electrical Engineering Design Project [전기공학설계프로젝트]), and a student may not take both courses on the same topic in the same semester.\n- 'Engineering Research Practice 1' is in principle a third-year course, but students in other years may take it if the professor approves.\n- 'Engineering Research Practice 2' [공학연구의 실습 2] may be taken only by students who have completed 'Engineering Research Practice 1'.\n\n5. Contact and inquiries: Department office (Building 301, Room 319). The contact details are in the original notice.\n\nAttachments (2)\n(Attachment 1) Spring 2027 Engineering Research Practice project offerings (PDF, 115 KB)\n[Attachment 2] Internship confirmation form template (2027.1) (HWP, 14 KB)\n\n(Note: The contents of the attachments were not read for this translation.)",
+ "id": 58266,
+ "text_hash": "3bda22da2a6c8333",
+ "images": 1,
+ "attachments": [
+  "(붙임1) 2027학년도 1학기 공학연구의 실습 과제제안.pdf",
+  "[붙임2] 인턴실습 확인서 양식(2027.1).hwp"
+ ],
+ "model": "claude-opus-5-5",
+ "written": "2026-12-01",
+ "prompt": 2,
+ "titles": 0,
+ "revised": false
+}

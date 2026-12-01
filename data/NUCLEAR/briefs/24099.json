@@ -1,0 +1,54 @@
+{
+ "title_en": "Administration of the 2027 Special Examination for Incoming Undergraduate Students",
+ "summary": "Incoming undergraduate students of the 2027 academic year are informed of the 2027 Special Examination in English, Mathematics, Physics, Chemistry and Writing. English and Mathematics take place on 13 February 2027 at 11 designated test sites nationwide, and Physics and Chemistry take place on 18 February 2027 at the Gwanak Campus. Writing is an online examination taken once, on either 22 February or 25 February 2027 from 14:00 to 16:30.",
+ "applies_to": "Incoming undergraduate students (freshmen) of the 2027 academic year. The notice does not state whether the examination is mandatory or whether any students are exempt; further details may be in the attached file, which was not read.",
+ "dates": [
+  {
+   "what": "English and Mathematics examinations, at 11 designated test sites nationwide, including Dangsanseo Middle School in Seoul",
+   "when": "Saturday, 13 February 2027",
+   "original_ko": "2027. 2. 13.(토)",
+   "verified": true
+  },
+  {
+   "what": "Physics and Chemistry examinations, at the Gwanak Campus",
+   "when": "Thursday, 18 February 2027",
+   "original_ko": "2027. 2. 18.(목)",
+   "verified": true
+  },
+  {
+   "what": "Writing examination (online), first of two date options; take it on only one of the two dates",
+   "when": "Monday, 22 February 2027, 14:00–16:30",
+   "original_ko": "2027. 2. 22.(월) 14:00~16:30",
+   "verified": true
+  },
+  {
+   "what": "Writing examination (online), second of two date options; take it on only one of the two dates",
+   "when": "Thursday, 25 February 2027, 14:00–16:30",
+   "original_ko": "2027. 2. 25.(목) 14:00~16:30",
+   "verified": true
+  }
+ ],
+ "conditions": [
+  "The Writing examination is taken only once; you must choose one of the two dates (22 February or 25 February 2027).",
+  "The Writing examination is held online, not at a test site.",
+  "The notice does not state test-site assignment, registration, entry times or exemptions; these may be in the attached file, which was not read."
+ ],
+ "steps": [
+  "Read the attached file \"2027학년도 학부 신입생 특별시험 안내_최종.pdf\" (2027 Special Examination for Incoming Undergraduate Students, Final) for full details; its content was not read for this translation.",
+  "Take the English and Mathematics examinations on Saturday, 13 February 2027 at your designated test site (one of 11 sites nationwide, including Dangsanseo Middle School in Seoul).",
+  "Take the Physics and Chemistry examinations on Thursday, 18 February 2027 at the Gwanak Campus.",
+  "Choose one of the two dates for the online Writing examination and take it once, either on Monday, 22 February 2027 or on Thursday, 25 February 2027, from 14:00 to 16:30."
+ ],
+ "translation": "Title: Administration of the 2027 Special Examination for Incoming Undergraduate Students\n\nWe announce the administration of the 2027 Special Examination for Incoming Undergraduate Students as follows.\n\n1. Name of examination: 2027 Special Examination for Incoming Undergraduate Students [2027학년도 학부 신입생 특별시험]\n\n2. Subjects: English, Mathematics, Physics, Chemistry, Writing\n\n3. Examination dates and test sites\n- English, Mathematics: Saturday, 13 February 2027 / 11 designated test sites nationwide, including Dangsanseo Middle School in Seoul\n- Physics, Chemistry: Thursday, 18 February 2027 / Gwanak Campus\n- Writing: Monday, 22 February 2027, 14:00–16:30, and Thursday, 25 February 2027, 14:00–16:30 (online examination; choose one of the two days and take the examination once)\n\nAttachment (1 file)\n★ 2027학년도 학부 신입생 특별시험 안내_최종.pdf (380 KB) [2027 Special Examination for Incoming Undergraduate Students, Final]\n\n(Note: The content of the attached file was not provided and has not been read or translated.)",
+ "id": 24099,
+ "text_hash": "ceb7097e0fd69f90",
+ "images": 0,
+ "attachments": [
+  "★ 2027학년도 학부 신입생 특별시험 안내_최종.pdf"
+ ],
+ "model": "claude-opus-5-5",
+ "written": "2026-12-01",
+ "prompt": 2,
+ "titles": 0,
+ "revised": false
+}

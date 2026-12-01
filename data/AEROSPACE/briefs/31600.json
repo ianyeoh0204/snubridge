@@ -1,0 +1,48 @@
+{
+ "title_en": "2027–2028 Chinese Government Scholarship: Call for Applications",
+ "summary": "Students who wish to apply for the 2027–2028 Chinese Government Scholarship for degree programs (bachelor's, master's, doctoral) or short-term training programs must first complete the online application at http://www.campuschina.org. They must then email the required documents to the National Institute for International Education (국립국제교육원). The deadline is 24:00 Korea time on Friday, 5 February 2027.",
+ "applies_to": "Anyone who wishes to apply for the 2027–2028 Chinese Government Scholarship for a regular degree program (bachelor's, master's or doctoral) or a short-term training program. Applying is voluntary. The notice states no other eligibility limits; these are in the selection guidelines (Attachment 1), which were not read for this translation.",
+ "dates": [
+  {
+   "what": "Application deadline: online application and emailed documents (Korea time)",
+   "when": "Friday, 5 February 2027, 24:00 (Korea time)",
+   "original_ko": "2027. 2. 5.(금) 24:00 까지 (한국 시간 기준)",
+   "verified": true
+  },
+  {
+   "what": "Scholarship period",
+   "when": "2027–2028",
+   "original_ko": "2027-2028",
+   "verified": true
+  }
+ ],
+ "conditions": [
+  "Twenty-five scholars will be selected.",
+  "The scholarship covers tuition, living expenses, insurance, dormitory fees and similar costs.",
+  "Airfare is not covered; recipients must pay it themselves.",
+  "An application is complete only when the online application has been submitted and the required documents have also been emailed to the National Institute for International Education.",
+  "Applicants must read the selection guidelines thoroughly before applying.",
+  "Detailed requirements are in the attached documents, which were not read for this translation; check them in the original notice."
+ ],
+ "steps": [
+  "Read the selection guidelines (Attachment 1) and the guide to the China Study-Abroad Management Information System (Attachment 2) attached to the original notice.",
+  "Check the list of required documents (Attachment 3) and prepare them, using the designated forms (Forms 1–4, Attachment 4) where required.",
+  "Complete the online application at http://www.campuschina.org.",
+  "Email the required documents to the National Institute for International Education (국립국제교육원) by 24:00 Korea time on Friday, 5 February 2027. The email address is given in the original notice."
+ ],
+ "translation": "2027–2028 Chinese Government Scholarship: Call for Applications\n\nA. Programs: Regular degree programs (bachelor's, master's and doctoral) and short-term training programs\n\nB. Number of scholars selected: 25\n\nC. Scholarship coverage: tuition, living expenses, insurance, dormitory fees, etc.\n* Airfare is at the recipient's own expense.\n\nD. How to apply: After completing the online application, email the required documents to the National Institute for International Education (국립국제교육원).\n1) Online application: http://www.campuschina.org\n2) Email: [the email address is given in the original notice]\n3) Application deadline: by 24:00 on Friday, 5 February 2027 (Korea time)\n※ For the selection guidelines and other details, refer to the attached documents.\n※ You must read the selection guidelines thoroughly before applying.\n\nAttachments (4) [the contents of the attachments were not read for this translation]\n(Attachment 1) 2027–2028 Chinese Government Scholarship Recruitment Guidelines (2027-2028 중국 정부초청 장학생 모집요강.pdf, 360 KB)\n(Attachment 2) Guide to Using the China Study-Abroad Management Information System (중국유학관리정보시스템 이용안내.pdf, 82 KB)\n(Attachment 3) 2027–2028 List of Documents to Be Submitted by Applicants (2027-2028 지원자 제출 자료 목록.pdf, 185 KB)\n(Attachment 4) Designated Forms for Required Documents, Forms 1–4 (제출서류 지정서식(서식 1~4).zip, 268 KB)",
+ "id": 31600,
+ "text_hash": "e1333f6c203a4faa",
+ "images": 0,
+ "attachments": [
+  "(붙임 1) 2027-2028 중국 정부초청 장학생 모집요강.pdf",
+  "(붙임 2) 중국유학관리정보시스템 이용안내.pdf",
+  "(붙임 3) 2027-2028 지원자 제출 자료 목록.pdf",
+  "(붙임 4) 제출서류 지정서식(서식 1~4).zip"
+ ],
+ "model": "claude-opus-5-5",
+ "written": "2026-12-01",
+ "prompt": 2,
+ "titles": 0,
+ "revised": false
+}
