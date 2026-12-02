@@ -1,0 +1,42 @@
+{
+ "title_en": "Notice of the 4th SNU Bio Symposium",
+ "summary": "Students and researchers interested in the life sciences, regardless of affiliation, may attend the 4th SNU Bio Symposium on Tuesday, 22 December 2026, from 11:00 to 20:00 at the Global Engineering Education Center, Building 38. Attendance is free, but pre-registration is required and must be completed between 21 November and 21 December 2026. The notice does not state how to register; the attached poster may contain this information but was not read.",
+ "applies_to": "Students, researchers and others interested in the life sciences, regardless of affiliation. Attendance is optional, but anyone who wishes to attend must pre-register.",
+ "dates": [
+  {
+   "what": "Pre-registration period (required for all attendees)",
+   "when": "Saturday, 21 November 2026 to Monday, 21 December 2026",
+   "original_ko": "2026. 11. 21.(토) ~ 12. 21.(월)",
+   "verified": true
+  },
+  {
+   "what": "Symposium date and time",
+   "when": "Tuesday, 22 December 2026, 11:00 to 20:00",
+   "original_ko": "2026. 12. 22.(화) 11:00 ~ 20:00",
+   "verified": true
+  }
+ ],
+ "conditions": [
+  "Pre-registration is required to attend.",
+  "Pre-registration closes on Monday, 21 December 2026.",
+  "Attendance is free of charge.",
+  "Participation is open regardless of affiliation."
+ ],
+ "steps": [
+  "Read the attached poster (SNU Bio Symposium event poster, PNG file); its content was not read for this translation, and the notice text does not state how to pre-register.",
+  "Pre-register between 21 November and 21 December 2026. If the registration method is unclear, contact the department office; contact details are in the original notice.",
+  "Attend the symposium on 22 December 2026 between 11:00 and 20:00 at the Global Engineering Education Center, Building 38."
+ ],
+ "translation": "Notice of the 4th SNU Bio Symposium\n\nA. Event: 4th SNU Bio Symposium (Beyond Intelligence, Toward Discovery)\n\nB. Date and time: Tuesday, 22 December 2026, 11:00 to 20:00\n\nC. Venue: Global Engineering Education Center, Building 38 (the venue text in the original notice appears to be cut off, so a room number may be missing)\n\nD. Organized by: School of Biological Sciences, College of Natural Sciences\n\nE. Programme: keynote address (by the Director of the IBS Center for Genome Engineering), special lecture (by a professor), poster session, oral presentations, industry booth tour, awards and prize draw, and dinner. (The speakers' names are given in the original notice.)\n\nF. Who may attend: students, researchers and others interested in the life sciences, regardless of affiliation\n\nG. Participation fee: free (pre-registration required)\n\nH. Pre-registration period: Saturday, 21 November 2026 to Monday, 21 December 2026\n\nAttachment (1 file): 4th SNU Bio Symposium event poster.png (1 MB). The content of this image was not read.",
+ "id": 31606,
+ "text_hash": "98d957e555633fe9",
+ "images": 1,
+ "attachments": [
+  "제4회 SNU Bio Symposium 행사 포스터.png"
+ ],
+ "model": "claude-opus-5-5",
+ "written": "2026-12-03",
+ "prompt": 2,
+ "titles": 0,
+ "revised": false
+}

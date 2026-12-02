@@ -1,0 +1,76 @@
+{
+ "title_en": "Spring 2027 Application for KOSAF Student Aid Support Bracket Assessment",
+ "summary": "Korean-national undergraduate and graduate students (current, new and transfer students) for Spring 2027 should obtain a student aid support bracket assessment from the Korea Student Aid Foundation (KOSAF). To do so, they apply for at least one of three KOSAF programs: Student Loan, National Scholarship or National Work Scholarship. First-round applications for the National Scholarship and National Work Scholarship run from 24 November 2026, 9:00 to 7 January 2027, 18:00, and the university uses the resulting bracket when selecting recipients of need-based scholarships.",
+ "applies_to": "Undergraduate and graduate students for Spring 2027 (2027학년도 1학기), including current students and new and transfer students, who hold Republic of Korea nationality. The notice does not state that the application is mandatory. However, the university uses the bracket to judge financial need for the scholarships listed in the notice. The National Scholarship and National Work Scholarship are for undergraduates only, and the Student Loan is for both undergraduates and graduate students.",
+ "dates": [
+  {
+   "what": "Student Loan pre-application opens (undergraduate and graduate students)",
+   "when": "From Tuesday 24 November 2026, 9:00",
+   "original_ko": "(사전신청) 2026. 11. 24.(화) 9시 ~",
+   "verified": true
+  },
+  {
+   "what": "Student Loan main application (undergraduate and graduate students)",
+   "when": "To be announced separately",
+   "original_ko": "(본신청) 별도 공지 예정",
+   "verified": true
+  },
+  {
+   "what": "National Scholarship first-round application period (undergraduates only)",
+   "when": "Tuesday 24 November 2026, 9:00 to Thursday 7 January 2027, 18:00",
+   "original_ko": "(1차)    2026. 11. 24.(화)  9시 ~ 2027. 1 7. (목) 18시",
+   "verified": true
+  },
+  {
+   "what": "National Scholarship second-round application (undergraduates only)",
+   "when": "To be announced separately",
+   "original_ko": "(2차) 별도 공지 예정",
+   "verified": true
+  },
+  {
+   "what": "National Work Scholarship first-round application period (undergraduates only)",
+   "when": "Tuesday 24 November 2026, 9:00 to Thursday 7 January 2027, 18:00 (the year is printed as \"026\" in the notice)",
+   "original_ko": "(1차)  026. 11. 24.(화)  9시 ~ 2027. 1 7. (목) 18시",
+   "verified": true
+  },
+  {
+   "what": "National Work Scholarship second-round application (undergraduates only)",
+   "when": "To be announced separately",
+   "original_ko": "(2차) 별도 공지 예정",
+   "verified": true
+  }
+ ],
+ "conditions": [
+  "Only students with Republic of Korea nationality are covered by this notice.",
+  "You must apply for at least one of the three KOSAF programs to receive a support bracket assessment.",
+  "When applying for the Student Loan, you must select \"Yes\" for the support bracket assessment at the academic information registration step.",
+  "The National Scholarship and National Work Scholarship are open to undergraduates only.",
+  "Apply for the National Work Scholarship only if you actually intend to work.",
+  "Assessment of a student's support bracket can take up to 8 weeks, so complete your application and household members' consent early.",
+  "Completing a Student Loan application does not provide a loan; no loan is made unless you also complete the \"loan execution\" (대출실행) procedure.",
+  "You may apply for more than one of the three programs.",
+  "The bracket cannot replace income documents for scholarships that separately require income-related documents."
+ ],
+ "steps": [
+  "Read the attached KOSAF application manuals; these were not read here, and the Student Loan manual is the Fall 2026 version because the Spring 2027 manual has not yet been released.",
+  "Apply through KOSAF for at least one program: Student Loan (undergraduate or graduate), National Scholarship (undergraduate) or National Work Scholarship (undergraduate), within its application period.",
+  "If applying for the Student Loan, select \"Yes\" for the student aid support bracket assessment at the academic information registration step.",
+  "Make sure your household members complete their consent as early as possible.",
+  "If you actually want a Student Loan, complete the \"loan execution\" (대출실행) procedure after your application.",
+  "For questions about using the application system, contact the KOSAF Customer Service Center; the contact number is in the original notice."
+ ],
+ "translation": "Spring 2027 Guide to Applying for the Korea Student Aid Foundation Student Aid Support Bracket Assessment\n\nTo judge \"financial circumstances,\" an important criterion in selecting recipients of on-campus and external scholarships, more objectively, our university uses the student aid support bracket (학자금 지원구간) assessment data of the Korea Student Aid Foundation (KOSAF). Students are therefore asked to read the following carefully, so that they can obtain their support bracket assessment promptly and receive scholarships in a timely manner.\n\nA. Eligible students: Undergraduate and graduate students, including current students and new and transfer students, for Spring 2027 who hold Republic of Korea nationality.\n\nB. How to apply for the support bracket assessment: Apply for at least one of the following KOSAF student aid programs.\n\n- Student Loan (학자금대출). Eligible: undergraduate and graduate students. Application period: pre-application from Tuesday 24 November 2026, 9:00; main application to be announced separately. Note: at the academic information registration step, you must select \"Yes\" for the support bracket assessment.\n\n- National Scholarship (국가장학금). Eligible: undergraduates. Application period: first round from Tuesday 24 November 2026, 9:00 to Thursday 7 January 2027, 18:00 (written in the notice as \"2027. 1 7.\"); second round to be announced separately.\n\n- National Work Scholarship (국가근로장학금). Eligible: undergraduates. Application period: first round from Tuesday 24 November 2026, 9:00 (the year is printed as \"026\" in the notice) to Thursday 7 January 2027, 18:00; second round to be announced separately. Note: only students who actually intend to work are recommended to apply.\n\n- Assessment of each student's support bracket takes up to 8 weeks, so students are encouraged to complete their own application and household members' consent early.\n- After completing a Student Loan application, no loan is actually made unless the \"loan execution\" (대출실행) procedure is carried out.\n- You may apply for more than one of the three programs.\n\nC. Scholarships that use the bracket: Scholarships with a high degree of need for financial support, such as the on-campus Customized (맞춤형), Overseas Study (해외수학), Teaching and Research Support (강의연구지원) and Good Talent (선한인재) scholarships, and the new scholarship for low-income graduate students established in Spring 2027. (However, the bracket cannot replace documents for scholarships that separately require income-related documents.)\n\nD. Questions about using the application system: KOSAF Customer Service Center (the contact number is in the original notice).\n\nAttachments (3), not read here:\n1. Student Loan application and execution manual (refer to the Fall 2026 manual, as the Spring 2027 manual has not yet been released).zip (14 MB)\n2. Spring 2027 first-round National Scholarship student application manual.zip (6 MB)\n3. Spring 2027 first-round National Work Scholarship student application manual.zip (3 MB)",
+ "id": 24101,
+ "text_hash": "3d93765dcbe6acd5",
+ "images": 0,
+ "attachments": [
+  "1. 학자금대출 신청 및 실행 매뉴얼(2027-1학기 매뉴얼 배포 전으로 2026-2학기 매뉴얼 참고).zip",
+  "2. 2027학년도 1학기 1차 국가장학금 학생 신청 매뉴얼.zip",
+  "3. 2027학년도 1학기 1차 국가근로장학금 학생 신청 매뉴얼.zip"
+ ],
+ "model": "claude-opus-5-5",
+ "written": "2026-12-03",
+ "prompt": 2,
+ "titles": 0,
+ "revised": false
+}
