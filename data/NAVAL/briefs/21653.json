@@ -1,0 +1,46 @@
+{
+ "title_en": "HD Hyundai 2027 'Future Builders' Recruitment: Lunch Briefing and Consultation (10 December 2026)",
+ "summary": "HD Hyundai will hold a recruitment lunch briefing and a recruitment consultation session at Seoul National University on Thursday, 10 December 2026; attendance is optional for interested students. The lunch briefing is in Engineering Building 301, Room 118, from 12:30 to 13:30 and requires advance registration through the online link; the consultation session is in the first-floor lobby of Engineering Building 301 from 10:00 to 17:00. Separately, currently enrolled master's and doctoral students expecting to graduate in February or August 2027, August 2028 or February 2029 may apply for the 'Future Builders' recruitment through the online application link.",
+ "applies_to": "Optional, for interested students. The 'Future Builders' recruitment is open only to currently enrolled master's and doctoral students who expect to graduate in February 2027, August 2027, August 2028 or February 2029. The notice does not limit who may attend the lunch briefing or the consultation session.",
+ "dates": [
+  {
+   "what": "Recruitment consultation session (Engineering Building 301, 1st-floor lobby)",
+   "when": "Thursday, 10 December 2026, 10:00–17:00",
+   "original_ko": "2026년 12월 10일 (목) / 채용상담회 : 공학관 301동 1층 로비 (10:00~17:00)",
+   "verified": false
+  },
+  {
+   "what": "Recruitment lunch briefing (Engineering Building 301, Room 118); advance registration required",
+   "when": "Thursday, 10 December 2026, 12:30–13:30",
+   "original_ko": "2026년 12월 10일 (목) / 런치설명회 : 공학관 301동 118호 (12:30~13:30)",
+   "verified": false
+  }
+ ],
+ "conditions": [
+  "Only currently enrolled master's and doctoral students expecting to graduate in February 2027, August 2027, August 2028 or February 2029 are eligible to apply.",
+  "Advance registration is required for the lunch briefing.",
+  "All lunch briefing attendees will receive a hamburger set.",
+  "All consultation session attendees will receive two souvenir items.",
+  "Successful applicants receive a signing bonus on joining: at least KRW 3.5 million for doctoral degree holders and at least KRW 2.5 million for master's degree holders.",
+  "The application page is protected by the password 1227.",
+  "The notice does not state an application deadline.",
+  "Detailed recruitment fields are given in the recruitment announcement and the linked page; the announcement document was not included in the notice text and was not read."
+ ],
+ "steps": [
+  "Review the recruitment fields at https://m.site.naver.com/2lDpP and in the recruitment announcement (not included in the notice text).",
+  "To attend the lunch briefing, register in advance at https://m.site.naver.com/2mcK5.",
+  "Attend the lunch briefing on 10 December 2026, 12:30–13:30, in Engineering Building 301, Room 118.",
+  "Visit the consultation session on 10 December 2026, between 10:00 and 17:00, in the first-floor lobby of Engineering Building 301.",
+  "If eligible, apply at https://m.site.naver.com/2lDq6 using the password 1227."
+ ],
+ "translation": "2027 HD Hyundai 'Future Builders Recruitment' Seoul National University Lunch Briefing and Recruitment Consultation Session (12/10)\n\nWe announce the 2027 HD Hyundai lunch briefing and recruitment consultation session at Seoul National University as follows. Interested students are encouraged to participate.\n\n■ 2027 HD Hyundai Recruitment Lunch Briefing and Recruitment Consultation Session / Thursday, 10 December 2026\n▶ Lunch briefing: Engineering Building 301, Room 118 (12:30–13:30)\n▶ Recruitment consultation session: Engineering Building 301, 1st-floor lobby (10:00–17:00)\n- A hamburger set will be given to every briefing attendee.\n- Two kinds of souvenirs will be given to every consultation session attendee.\n☞ Advance registration for the lunch briefing: https://m.site.naver.com/2mcK5\n\n■ 2027 HD Hyundai 'Future Builders Recruitment'\n▶ Eligibility: currently enrolled master's and doctoral students expecting to graduate in February/August 2027, August 2028 or February 2029\n▶ Benefits for selected candidates:\n- Signing bonus paid on joining the company\n- Doctoral degree: KRW 3.5 million or more\n- Master's degree: KRW 2.5 million or more\n☞ Apply (master's/doctoral) (*password 1227): https://m.site.naver.com/2lDq6\n☞ View recruitment fields: https://m.site.naver.com/2lDpP\n\n※ Please refer to the recruitment announcement and the links for detailed recruitment fields. (The recruitment announcement was not included in the notice text and was not read.)",
+ "id": 21653,
+ "text_hash": "cce88a3d68115507",
+ "images": 1,
+ "attachments": [],
+ "model": "claude-opus-5-5",
+ "written": "2026-12-04",
+ "prompt": 2,
+ "titles": 0,
+ "revised": false
+}

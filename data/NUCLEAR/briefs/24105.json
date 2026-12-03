@@ -1,0 +1,38 @@
+{
+ "title_en": "4th SNU Bio Symposium (Beyond Intelligence, Toward Discovery)",
+ "summary": "Students and researchers interested in the life sciences, from any institution, may attend the 4th SNU Bio Symposium. Attendance is free, but pre-registration is required between 21 November and 21 December 2026. The symposium takes place on Tuesday, 22 December 2026, from 11:00 to 20:00 on the 5th floor of the Global Engineering Education Center (GECE), Building 38.",
+ "applies_to": "Students, researchers and others interested in the life sciences, regardless of affiliation. Attendance is optional; anyone who wishes to attend must pre-register.",
+ "dates": [
+  {
+   "what": "Pre-registration period for all attendees",
+   "when": "Saturday, 21 November 2026 to Monday, 21 December 2026",
+   "original_ko": "2026. 11. 21.(토) ~ 12. 21.(월)",
+   "verified": true
+  },
+  {
+   "what": "Symposium date and time",
+   "when": "Tuesday, 22 December 2026, 11:00 to 20:00",
+   "original_ko": "2026. 12. 22.(화) 11:00 ~ 20:00",
+   "verified": true
+  }
+ ],
+ "conditions": [
+  "Pre-registration is required to attend.",
+  "Attendance is free of charge.",
+  "Attendance is open to anyone interested in the life sciences, regardless of affiliation."
+ ],
+ "steps": [
+  "Pre-register for the symposium between 21 November and 21 December 2026. The notice does not state how or where to register; please contact the department office (contact details are in the original notice).",
+  "Attend the symposium on Tuesday, 22 December 2026, between 11:00 and 20:00, on the 5th floor of the Global Engineering Education Center (GECE), Building 38."
+ ],
+ "translation": "4th SNU Bio Symposium\n\nA. Event: 4th SNU Bio Symposium (Beyond Intelligence, Toward Discovery)\n\nB. Date and time: Tuesday, 22 December 2026, 11:00 to 20:00\n\nC. Venue: 5th floor, Global Engineering Education Center (GECE), Building 38\n\nD. Organised by: School of Biological Sciences, College of Natural Sciences\n\nE. Main programme: keynote address (by the director of the IBS Center for Genome Engineering), special lecture (by a professor), poster session, oral presentations, industry booth tour, awards and prize draw, dinner\n\nF. Who may attend: students, researchers and others interested in the life sciences (regardless of affiliation)\n\nG. Participation fee: free (pre-registration is required)\n\nH. Pre-registration period: Saturday, 21 November 2026 to Monday, 21 December 2026\n\n(Speakers' names are given in the original notice. The notice does not state how to pre-register.)",
+ "id": 24105,
+ "text_hash": "d2c40c5e73eadee7",
+ "images": 1,
+ "attachments": [],
+ "model": "claude-opus-5-5",
+ "written": "2026-12-04",
+ "prompt": 2,
+ "titles": 0,
+ "revised": false
+}

@@ -1,0 +1,38 @@
+{
+ "title_en": "Fall 2026 Course Evaluation",
+ "summary": "Students enrolled in undergraduate and graduate courses in Fall 2026 are asked to complete the course evaluation from Friday, 11 December to Monday, 28 December 2026. Evaluations are completed through the My SNU portal or the Seoul National University mobile app. Students who have not completed the evaluation cannot view their grades until the evaluation period ends.",
+ "applies_to": "Students taking undergraduate or graduate courses in Fall 2026. All such courses are covered except Graduate Thesis Research (대학원 논문연구). The notice encourages participation and does not state that it is mandatory. However, students must participate to view their grades during the evaluation period.",
+ "dates": [
+  {
+   "what": "Course evaluation period for all Fall 2026 undergraduate and graduate courses (except Graduate Thesis Research)",
+   "when": "Friday, 11 December 2026 to Monday, 28 December 2026",
+   "original_ko": "2026. 12. 11.(금) ~ 12. 28.(월)",
+   "verified": true
+  }
+ ],
+ "conditions": [
+  "Graduate Thesis Research (대학원 논문연구) courses are not evaluated.",
+  "During the evaluation period, you can view your grades only after you have taken part in the course evaluation.",
+  "After the evaluation period ends, you can view your grades whether or not you took part.",
+  "Item 4 of the notice, the main content of the course evaluation, has no text in the notice; its content may be in the attachments, which were not read."
+ ],
+ "steps": [
+  "Read Attachment 1 (course evaluation guide for students) and Attachment 2 (evaluation questionnaire) if needed; these attachments were not read for this translation.",
+  "Between 11 and 28 December 2026, log in to the My SNU portal (포털 마이스누) or the Seoul National University mobile app (서울대학교 모바일 앱).",
+  "Go to Academic Administration (학사행정) ⇒ Classes/Grades (수업/성적) ⇒ Grades (성적) ⇒ Course Evaluation (강의평가).",
+  "Complete the evaluation for each of your Fall 2026 courses, except Graduate Thesis Research."
+ ],
+ "translation": "Fall 2026 Course Evaluation\n\nThe course evaluation for Fall 2026 will be conducted as follows. All students taking courses are encouraged to participate.\n\n1. Period: Friday, 11 December 2026 to Monday, 28 December 2026 (2026. 12. 11.(금) ~ 12. 28.(월))\n\n2. Method: the My SNU portal (포털 마이스누) or the Seoul National University mobile app (서울대학교 모바일 앱)\n - My SNU portal / Seoul National University mobile app ⇒ Academic Administration (학사행정) ⇒ Classes/Grades (수업/성적) ⇒ Grades (성적) ⇒ Course Evaluation (강의평가)\n\n3. Courses evaluated: all undergraduate and graduate courses (excluding Graduate Thesis Research (대학원 논문연구))\n\n4. Main content of the course evaluation (no further text is given under this item in the notice)\n\n5. Note: You must take part in the course evaluation in order to view your grades. However, after the evaluation period ends, grades can be viewed regardless of participation.\n\nAttachment 1. Course evaluation guide (for students), 1 copy.\nAttachment 2. Course evaluation questionnaire\n\nAttached files (2):\n[Attachment 1] Course evaluation program guide (for students) (강의평가 프로그램 안내(학생용).hwp, 3 MB)\n[Attachment 2] Course evaluation questionnaire (강의평가 문항지.hwpx, 55 KB)\n\n(The attached files were not read; their content is not included in this translation.)",
+ "id": 58284,
+ "text_hash": "0e4ea4d381518ec1",
+ "images": 1,
+ "attachments": [
+  "[붙임1] 강의평가 프로그램 안내(학생용).hwp",
+  "[붙임2] 강의평가 문항지.hwpx"
+ ],
+ "model": "claude-opus-5-5",
+ "written": "2026-12-04",
+ "prompt": 2,
+ "titles": 0,
+ "revised": false
+}

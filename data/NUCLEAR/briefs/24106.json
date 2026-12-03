@@ -1,0 +1,45 @@
+{
+ "title_en": "2027 Basic E-Learning Course on Neutron Scattering and Imaging",
+ "summary": "Interested people, including university and graduate students, may apply for a free basic e-learning course on neutron scattering and imaging run by the Nuclear Training and Education Center of the Korea Atomic Energy Research Institute. To apply, email the completed course registration form (Attachment 2) and the personal information consent form (Attachment 3) to the address given in the original notice during the application period, 1 to 30 December 2026. The course is taken online, at any time between 10 February and 9 April 2027.",
+ "applies_to": "Optional and open to all; participation is not mandatory. The stated target participants are people working in neutron-related industries in Korea, staff of government-funded research institutes, and university and graduate students, among others. There is no limit on the number of participants.",
+ "dates": [
+  {
+   "what": "Application period: submit the application forms by email",
+   "when": "Wednesday 1 December 2026 to Wednesday 30 December 2026 (as stated in the notice)",
+   "original_ko": "2026. 12. 01(수) ~ 12. 30(수)",
+   "verified": true
+  },
+  {
+   "what": "Course period: the e-learning course may be taken at any time within this period",
+   "when": "Wednesday 10 February 2027 to Friday 9 April 2027",
+   "original_ko": "2027. 02. 10(수) ~ 04. 09(금)/(기간 중 수시)",
+   "verified": true
+  }
+ ],
+ "conditions": [
+  "The course is free of charge.",
+  "There is no limit on the number of participants.",
+  "Applications are made by emailing both Attachment 2 and Attachment 3; further details are on the Nuclear Training and Education Center website."
+ ],
+ "steps": [
+  "Read Attachment 1 (course information sheet) and the Nuclear Training and Education Center website for details. The attachments were not read for this translation.",
+  "Complete Attachment 2, the course registration form [수강신청서].",
+  "Complete Attachment 3, the consent form for the collection and use of personal information [개인정보 수집 및 이용에 관한 동의서].",
+  "Email both forms to the contact address given in the original notice between 1 and 30 December 2026.",
+  "Take the course online (planned to use Moodle) at any time between 10 February and 9 April 2027."
+ ],
+ "translation": "The Nuclear Training and Education Center of the Korea Atomic Energy Research Institute announces the '2027 Basic E-Learning Course on Neutron Scattering and Imaging' as follows. Your participation is welcome.\n\nA. Course title: 2027 Basic E-Learning Course on Neutron Scattering and Imaging\n\nB. Course period: Wednesday 10 February 2027 to Friday 9 April 2027 (at any time during this period)\n\nC. Target participants: people working in neutron-related industries in Korea, staff of government-funded research institutes, university and graduate students, etc. (※ No limit on the number of participants)\n\nD. Course fee: free\n\nE. Application period: Wednesday 1 December 2026 to Wednesday 30 December 2026 (dates and weekdays as stated in the notice)\n\nF. Location: e-learning (planned to use Moodle)\n\nG. How to apply: send the files [Attachment 2] and [Attachment 3] to the email address listed below.\n※ For details, see the Nuclear Training and Education Center website.\n\nH. Contact: Nuclear Training and Education Center (the contact person's name, phone number and email address are given in the original notice).\n\nAttachments (3) — their contents were not read for this translation:\n[Attachment 1] 2027 Basic E-Learning Course on Neutron Scattering and Imaging – information sheet (.hwp, 159 KB)\n[Attachment 2] 2027 Basic E-Learning Course on Neutron Scattering and Imaging – course registration form [수강신청서] (the file name includes an example name) (.hwp, 86 KB)\n[Attachment 3] 2027 Basic E-Learning Course on Neutron Scattering and Imaging – consent form for the collection and use of personal information [개인정보 수집 및 이용에 관한 동의서] (.hwp, 108 KB)",
+ "id": 24106,
+ "text_hash": "2ef37968cf51a08f",
+ "images": 0,
+ "attachments": [
+  "[붙임1]_2027년도_중성자 산란영상 기초 이러닝 교육_안내문.hwp",
+  "[붙임2]_2027년도_중성자 산란영상 기초 이러닝 교육_수강신청서(성명 김파동).hwp",
+  "[붙임3]_2027년도_중성자 산란영상 기초 이러닝 교육_개인정보 수집 및 이용에 관한 동의서.hwp"
+ ],
+ "model": "claude-opus-5-5",
+ "written": "2026-12-04",
+ "prompt": 2,
+ "titles": 0,
+ "revised": false
+}

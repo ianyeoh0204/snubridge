@@ -1,0 +1,27 @@
+{
+ "title_en": "Guide to Using the yes24 Crema Club Korean E-Book Subscription Service",
+ "summary": "The Central Library provides members of Seoul National University with access to the yes24 Crema Club, a subscription service offering unlimited use of Korean e-books supplied by yes24. Eligible members who wish to use it must sign up for a yes24 account and then register the Seoul National University pass, either through the library homepage or through the link on the library's Crema Club guide page. No deadline is stated, and use is optional.",
+ "applies_to": "Members of Seoul National University (membership-based). Graduates may not use the service. Use is optional, not mandatory.",
+ "dates": [],
+ "conditions": [
+  "The service is membership-based and is available only to members of Seoul National University.",
+  "Graduates may not use the service.",
+  "A yes24 account is required before the Seoul National University pass can be registered."
+ ],
+ "steps": [
+  "Sign up for a yes24 account at www.yes24.com.",
+  "Register the Seoul National University pass by one of two routes. Either go to the library homepage and select Search Materials (자료검색) → E-Books (전자책) → yes24 Crema Club (「yes24 크레마클럽」) → \"Register Pass\" (\"이용권 등록\"), or open the link posted on the Crema Club guide page (https://lib.snu.ac.kr/cremaclub/).",
+  "Use the yes24 Crema Club e-book service.",
+  "For questions, contact the Academic Information Development Division (학술정보개발과) of the Central Library. Its contact details are given in the original notice."
+ ],
+ "translation": "Guide to Using the Korean Subscription E-Book Service \"yes24 Crema Club\"\n\nTo support education and academic research at our university, the Central Library provides the Korean e-book subscription service \"yes24 Crema Club\". All members are encouraged to make full use of it.\n\n1. Platform: \"yes24 Crema Club\" (「yes24 크레마클럽」)\n※ A platform offering unlimited use of Korean e-books provided by yes24.\n\n2. Eligible users: Members of Seoul National University (membership-based; graduates may not use the service).\n\n3. How to use: Sign up for yes24 (www.yes24.com), then register the Seoul National University pass (이용권) to use the service.\n- Library homepage → Search Materials (자료검색) → E-Books (전자책) → yes24 Crema Club (「yes24 크레마클럽」) → \"Register Pass\" (\"이용권 등록\")\n- Or open the link posted on the Crema Club guide page (https://lib.snu.ac.kr/cremaclub/).\n\n4. Inquiries: Academic Information Development Division (학술정보개발과), Central Library. The phone number and email address are given in the original notice.",
+ "id": 21655,
+ "text_hash": "139561f048cfea82",
+ "images": 1,
+ "attachments": [],
+ "model": "claude-opus-5-5",
+ "written": "2026-12-04",
+ "prompt": 2,
+ "titles": 0,
+ "revised": false
+}

@@ -1,0 +1,41 @@
+{
+ "title_en": "Call for Participants: 2026 5th K-water AI Competition for the Public",
+ "summary": "Korea Water Resources Corporation (K-water) is holding the 2026 5th K-water AI Competition for the Public, in which participants develop an AI agent that identifies hazards in photographs of industrial sites and presents the reasoning for its judgement and accident-prevention measures. Interested students may take part, individually or in teams of up to five, by applying online on the competition website by Sunday, 6 December 2026, 23:59. Models must be submitted by Sunday, 13 December 2026, 10:00.",
+ "applies_to": "Interested students (participation is voluntary, not mandatory). Participants may enter individually or as a team of no more than five people.",
+ "dates": [
+  {
+   "what": "Deadline for participation applications (online, on the competition website)",
+   "when": "Sunday, 6 December 2026, 23:59",
+   "original_ko": "2026. 12. 6.(일) 23:59",
+   "verified": true
+  },
+  {
+   "what": "Deadline for model submission",
+   "when": "Sunday, 13 December 2026, 10:00",
+   "original_ko": "2026. 12. 13.(일) 10:00",
+   "verified": true
+  }
+ ],
+ "conditions": [
+  "Participation is either individual or in a team of no more than five people.",
+  "There is no participation fee.",
+  "The notice does not state what happens if a deadline is missed."
+ ],
+ "steps": [
+  "Decide whether to participate individually or as a team of no more than five people.",
+  "Apply online on the competition website (https://hackathon.imaginationgroup.co.kr/kwater/) by Sunday, 6 December 2026, 23:59.",
+  "Develop an AI agent that identifies hazards in photographs of industrial sites and presents the reasoning for its judgement and accident-prevention measures.",
+  "Submit your model by Sunday, 13 December 2026, 10:00; the notice does not state the submission method, so check the competition website.",
+  "For questions, contact the competition secretariat (Imagination Group Co., Ltd. [주식회사 상상력집단]); the contact details are in the original notice."
+ ],
+ "translation": "Call for Participants: 2026 5th K-water AI Competition for the Public\n\nKorea Water Resources Corporation (K-water) is holding the \"2026 5th K-water AI Competition for the Public\" [2026 제5회 대국민 K-water AI 경진대회], in which participants develop an AI agent that identifies hazards in photographs of industrial sites and presents the reasoning for its judgement and accident-prevention measures, and is recruiting participants. Interested students are encouraged to take part.\n\nA. Competition overview\n1) Participation: individually or as a team of no more than five people (no participation fee)\n2) Prizes: total prize money of KRW 5,000,000 (Grand Prize KRW 3,000,000; Excellence Prize KRW 1,500,000; Merit Prize KRW 500,000)\n\nB. Key schedule and how to apply\n1) Participation application deadline: Sunday, 6 December 2026, 23:59\n2) Model submission deadline: Sunday, 13 December 2026, 10:00\n3) How to apply: apply online on the competition website (https://hackathon.imaginationgroup.co.kr/kwater/)\n\nC. Enquiries: Competition Secretariat (Imagination Group Co., Ltd. [주식회사 상상력집단]); the contact person and telephone number are given in the original notice.",
+ "id": 24104,
+ "text_hash": "4acf8f090d2e4d07",
+ "images": 1,
+ "attachments": [],
+ "model": "claude-opus-5-5",
+ "written": "2026-12-04",
+ "prompt": 2,
+ "titles": 0,
+ "revised": false
+}

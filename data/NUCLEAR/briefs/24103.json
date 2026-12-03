@@ -1,0 +1,62 @@
+{
+ "title_en": "SeAH Haiam Scholarship Foundation 35th Scholar Recommendation, Academic Year 2027",
+ "summary": "Third-year students majoring in basic science or engineering who plan to enter graduate school and meet the eligibility requirements may apply for recommendation as 35th SeAH Haiam Scholarship Foundation scholars for academic year 2027. Applicants must complete the Excel recommendation list in Attachment 2 and submit it by email by 17:00 on Monday, 7 December 2026. The email address is given in the original notice.",
+ "applies_to": "Optional; for interested students who meet all of the following: enrolled as third-year students as of Spring 2027 (2027-1학기), majoring in basic science or engineering; outstanding students with a clear vision of becoming scientists who plan to enter graduate school after graduation (students studying with the goal of employment are excluded); student financial aid income bracket (학자금지원구간) 8 or below for Fall 2026; cumulative GPA of 3.5/4.5 or higher across all semesters; planning to take 12 or more credits in Spring 2027; and willing to participate actively in the Foundation's network activities.",
+ "dates": [
+  {
+   "what": "Deadline to submit the completed recommendation list (Attachment 2, Excel) by email",
+   "when": "Monday, 7 December 2026, 17:00",
+   "original_ko": "2026. 12. 7.(월) 17:00시까지",
+   "verified": true
+  },
+  {
+   "what": "Notification of the final recommended candidates to the departments",
+   "when": "Wednesday, 9 December 2026, 11:00",
+   "original_ko": "2026. 12. 9.(수) 11:00",
+   "verified": true
+  },
+  {
+   "what": "Semester for which applicants must be third-year enrolled students and must plan to take 12 or more credits",
+   "when": "Spring 2027",
+   "original_ko": "2027-1학기",
+   "verified": true
+  },
+  {
+   "what": "Semester whose student financial aid income bracket must be 8 or below",
+   "when": "Fall 2026",
+   "original_ko": "2026-2학기",
+   "verified": true
+  }
+ ],
+ "conditions": [
+  "Each department may recommend at most 1 student; the College of Engineering plans to recommend 3 students.",
+  "Students studying with the goal of employment are excluded.",
+  "If more than 3 students apply in the College of Engineering, eligible applicants are ranked by a combined score of income bracket and cumulative GPA across all semesters.",
+  "Ties are broken in this order: income bracket, then GPA of the previous semester, then credits completed in the previous semester.",
+  "Students selected as final recommended candidates must submit additional application documents.",
+  "Scholarship payment stops if the student takes a leave of absence.",
+  "The scholarship is 3,000,000 KRW per semester for living expenses, provided continuously for 4 semesters within the regular semesters."
+ ],
+ "steps": [
+  "Read the attachments to the original notice (Foundation request letter, application forms, personal information consent form and recommendation list); their contents were not read for this translation.",
+  "Complete the Excel recommendation list form (Attachment 2, 장학생 추천명단.xlsx).",
+  "Submit the completed recommendation list by email by 17:00 on Monday, 7 December 2026; the email address is in the original notice.",
+  "Wait for the final recommended candidates to be notified to the departments at 11:00 on Wednesday, 9 December 2026.",
+  "If selected as a final recommended candidate, submit the additional application documents required."
+ ],
+ "translation": "Recommendation for the 35th SeAH Haiam Scholarship Foundation Scholars, Academic Year 2027\n\nWe announce the recommendation of the 35th SeAH Haiam Scholarship Foundation scholars for academic year 2027 as below. Interested students are encouraged to apply.\n\nA. Number of recommendations: at most 1 per department ※ The College of Engineering plans to recommend 3 students.\n\nB. Eligibility\n1) Third-year enrolled students as of Spring 2027 (2027-1학기) majoring in basic science or engineering\n2) Outstanding students with a clear vision of becoming scientists who are planning to enter graduate school after graduation\n※ Students studying with the goal of employment are excluded.\n3) Student financial aid income bracket (학자금지원구간) 8 or below for Fall 2026 (2026-2학기)\n4) Cumulative GPA across all semesters of 3.5/4.5 or higher\n5) Planning to take 12 or more credits in Spring 2027\n6) Willing to participate actively in the Foundation's network activities\n\nC. Scholarship amount: living expenses of 3,000,000 KRW per semester (provided continuously for 4 semesters within the regular semesters)\n\nD. Selection procedure\n1) Deadline and method: Complete the Excel recommendation list form [Attachment 2] and submit it by email by 17:00 on Monday, 7 December 2026 (2026. 12. 7.(월) 17:00시까지). The email address is given in the original notice.\n※ If applications exceed the College of Engineering's recommendation quota (3 students), applicants meeting the basic eligibility requirements will be evaluated by the combined score of income bracket and cumulative GPA across all semesters. In the event of a tie, candidates will be selected by evaluating, in order, income bracket, then GPA of the previous semester, then credits completed in the previous semester.\n2) Notification of final recommended candidates to departments: Wednesday, 9 December 2026, 11:00\n3) Final recommended candidates must submit additional application documents.\n\nE. Other: Scholarship payment stops in the case of a leave of absence.\n\nAttachments (4) (not read for this translation):\n1-1. 2027 35th SeAH Haiam Scholarship application forms (2027년도 제35기 세아해암 장학생 신청 서식.zip)\n1-2. Consent form for the collection, use and provision of personal information (Scholarship and Welfare Division, external foundations) (개인정보 수집·이용 및 제공 동의서(장학복지과_교외재단).hwp)\n1. (Seoul National University) Request for recommendation of 2027 35th SeAH Haiam scholarship candidates, SeAH Haiam Scholarship Foundation (PDF)\n2. Scholar recommendation list (장학생 추천명단.xlsx)",
+ "id": 24103,
+ "text_hash": "95bcb61b547a37a7",
+ "images": 0,
+ "attachments": [
+  "1-1. 2027년도 제35기 세아해암 장학생 신청 서식.zip",
+  "1-2. 개인정보 수집·이용 및 제공 동의서(장학복지과_교외재단).hwp",
+  "1. (서울대학교) 2027년도 제35기 세아해암 장학생 대상자 추천 요청__세아해암학술장학재단_261118.pdf",
+  "2. 장학생 추천명단.xlsx"
+ ],
+ "model": "claude-opus-5-5",
+ "written": "2026-12-04",
+ "prompt": 2,
+ "titles": 0,
+ "revised": false
+}
