@@ -43,5 +43,6 @@
  "model": "claude-opus-5-5",
  "written": "2026-11-13",
  "prompt": 2,
- "revised": false
+ "revised": false,
+ "stale": "2026-12-08"
 }

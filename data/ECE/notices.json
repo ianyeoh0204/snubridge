@@ -1,5 +1,15 @@
 [
  {
+  "id": 58292,
+  "title_ko": "2027학년도 1학기 등록, 복학, 재입학 및 휴학 안내",
+  "date": "2026-12-08",
+  "audience_ko": "학부&대학원",
+  "pinned": true,
+  "url": "https://ece.snu.ac.kr/community/academics?md=v&bbsidx=58292",
+  "first_seen": "2026-12-08",
+  "title_history": []
+ },
+ {
   "id": 58284,
   "title_ko": "2026학년도 2학기 강의평가 실시 안내",
   "date": "2026-12-03",
@@ -161,13 +171,18 @@
  },
  {
   "id": 58134,
-  "title_ko": "2026학년도 2학기 대학원생 연구윤리 교육 기간 연장 안내(~10월 31일까지)",
+  "title_ko": "2026학년도 2학기 대학원생 연구윤리 교육 기간 연장 안내(~12월 31일까지)",
   "date": "2026-10-13",
   "audience_ko": "대학원",
   "pinned": false,
   "url": "https://ece.snu.ac.kr/community/academics?md=v&bbsidx=58134",
   "first_seen": "2026-11-11",
-  "title_history": []
+  "title_history": [
+   {
+    "until": "2026-12-08",
+    "title_ko": "2026학년도 2학기 대학원생 연구윤리 교육 기간 연장 안내(~10월 31일까지)"
+   }
+  ]
  },
  {
   "id": 58128,
