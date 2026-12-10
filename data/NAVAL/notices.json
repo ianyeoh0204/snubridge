@@ -1,5 +1,55 @@
 [
  {
+  "id": 21665,
+  "title_ko": "2026학년도 전기(2027년 2월) 졸업자 대상  [서울대학교 교과인증과정]이수 신청 안내",
+  "date": "2026-12-10",
+  "audience_ko": "공통",
+  "pinned": false,
+  "url": "https://naoe.snu.ac.kr/news/notice?md=v&bbsidx=21665",
+  "first_seen": "2026-12-10",
+  "title_history": []
+ },
+ {
+  "id": 21664,
+  "title_ko": "[공과대학] 외국인 학부생 한국어능력시험(TOPIK) 응시료 지원 안내 (~1/1)",
+  "date": "2026-12-10",
+  "audience_ko": "학부",
+  "pinned": false,
+  "url": "https://naoe.snu.ac.kr/news/notice?md=v&bbsidx=21664",
+  "first_seen": "2026-12-10",
+  "title_history": []
+ },
+ {
+  "id": 21663,
+  "title_ko": "2026학년도 겨울방학 외국인 글쓰기지도 프로그램 안내",
+  "date": "2026-12-10",
+  "audience_ko": "대학원",
+  "pinned": false,
+  "url": "https://naoe.snu.ac.kr/news/notice?md=v&bbsidx=21663",
+  "first_seen": "2026-12-10",
+  "title_history": []
+ },
+ {
+  "id": 21662,
+  "title_ko": "[2026-2 박사학위논문 공개발표] 2026. 12. 17.(목) 내항조종연구실(고동형)",
+  "date": "2026-12-09",
+  "audience_ko": "대학원",
+  "pinned": true,
+  "url": "https://naoe.snu.ac.kr/news/notice?md=v&bbsidx=21662",
+  "first_seen": "2026-12-10",
+  "title_history": []
+ },
+ {
+  "id": 21661,
+  "title_ko": "[2026-2 박사학위논문 공개발표] 2026. 12. 17.(목) 내항조종연구실(송진호)",
+  "date": "2026-12-09",
+  "audience_ko": "대학원",
+  "pinned": true,
+  "url": "https://naoe.snu.ac.kr/news/notice?md=v&bbsidx=21661",
+  "first_seen": "2026-12-10",
+  "title_history": []
+ },
+ {
   "id": 21660,
   "title_ko": "2027학년도 제14기 운해장학재단 장학생 추천 안내",
   "date": "2026-12-09",
@@ -71,13 +121,18 @@
  },
  {
   "id": 21652,
-  "title_ko": "2027학년도 제35기 세아해암학술장학재단 장학생 추천 안내",
+  "title_ko": "2027학년도 제35기 세아해암학술장학재단 장학생 추천 안내 [기한연장 ~12/11(금)까지)]",
   "date": "2026-12-02",
   "audience_ko": "학부",
   "pinned": false,
   "url": "https://naoe.snu.ac.kr/news/notice?md=v&bbsidx=21652",
   "first_seen": "2026-12-02",
-  "title_history": []
+  "title_history": [
+   {
+    "until": "2026-12-10",
+    "title_ko": "2027학년도 제35기 세아해암학술장학재단 장학생 추천 안내"
+   }
+  ]
  },
  {
   "id": 21651,
